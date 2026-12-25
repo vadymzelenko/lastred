@@ -8,7 +8,7 @@ with sync_playwright() as p:
     pg.route('**/*googleapis*/**',lambda r:r.abort())
     pg.goto('http://localhost:8123/glava1.html');pg.wait_for_timeout(1500);S=[]
     def shot(n):pg.screenshot(path=f'z/{n}.png');S.append(n)
-    shot('0card');pg.evaluate("setLang('ru')");pg.click('#cb button');pg.wait_for_timeout(1900);shot('1sych')
+    shot('0card');pg.evaluate("""()=>{window.SOLVED=[];setInterval(()=>{if(!PZ)return;const Z=ZG[PZ.id],A=PZ.api;if(PZ.id=='ryba'){if(!A.st||A.st=='b')Z.down(A)}else if(!A.dn){A.dn=1;if(PZ.id=='zapahi')setTimeout(()=>{for(const[j,b]of[[0,0],[1,1],[2,5]]){Z.down(A,...Z.home(j));const q=Z.bx(b);Z.move(A,q[0],q[1]);Z.up(A,q[0],q[1])}SOLVED.push('zapahi')},500);if(PZ.id=='uzly')setTimeout(()=>{A.S.n=[[20,20],[120,20],[120,120],[20,120],[50,50],[90,50],[90,90],[50,90]];A.h=0;Z.up(A);SOLVED.push('uzly')},500)}},120)}""");pg.evaluate("setLang('ru')");pg.click('#cb button');pg.wait_for_timeout(1900);shot('1sych')
     log=[]
     def talk(ch=0,mx=60):
         for _ in range(mx):
@@ -33,7 +33,7 @@ with sync_playwright() as p:
     for n,(x,y) in dict(well=(338,250),forge=(500,262),pond=(420,470),oak=(170,425),graves=(430,140),martah=(322,362)).items():
         pg.evaluate("([x,y])=>{me.x=x;me.y=y}",[x,y]);pg.wait_for_timeout(250);shot('v_'+n)
     use('tim',2);shot('4x');pg.evaluate("void run(()=>T.tim())");pg.wait_for_timeout(900);shot('5tim');talk()
-    use('hob',1);use('hob',0);use('iva');use('iva');use('marta',0);use('tim',0);use('lut');use('oak');use('iva',0);use('bowl');use('dog',0);use('stone');pg.wait_for_timeout(600);shot('6dog')
+    use('hob',1);use('hob',0);use('iva');use('iva');use('marta',0);use('tim',0);use('lut');use('lut');pg.wait_for_timeout(30000);talk();use('oak');use('iva',0);use('bowl');use('dog',0);use('stone');pg.wait_for_timeout(600);shot('6dog')
     print('step',pg.evaluate('[F.step,F.skyDone,F.two,F.dog,K.length]'))
     use('marta');goto(73,188,'hut');use('sych');print('step',pg.evaluate('F.step'))
     pg.evaluate("void run(()=>T.hatch())");pg.wait_for_timeout(200);
@@ -68,7 +68,8 @@ with sync_playwright() as p:
         face(d);
         if i==len(P)-1:shot('9jar')
         c('u')
-    pg.wait_for_timeout(1500);talk();print('step',pg.evaluate('[F.step,F.crown,place,busy]'))
+    pg.wait_for_timeout(2600);talk();pg.wait_for_timeout(1500);talk();print('step',pg.evaluate('[F.step,F.crown,place,busy,SOLVED,F.smell]'))
+    pg.evaluate('void run(()=>T.chest())');pg.wait_for_timeout(600);talk();pg.wait_for_timeout(2200);talk();print('chest',pg.evaluate('[F.chest,SOLVED,F.fish]'))
     use('sych',0);goto(147,186,'village');use('marta');pg.wait_for_timeout(300);print('paint',pg.evaluate("$('pnt').hidden"))
     bx=pg.eval_on_selector('#pcv','e=>{const b=e.getBoundingClientRect();return[b.left,b.top,b.width]}');q=bx[2]/128
     pg.mouse.move(bx[0]+25*q,bx[1]+10*q);pg.mouse.down()

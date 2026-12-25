@@ -14,18 +14,8 @@ window.MUSIC1 = {
   end:     {file:'music/4-lepestok.mp3', vol:.8}
 };
 
-window.KNOTS = {
-  gray:   'Серая хворь забирает сначала цвета, потом имена, потом лица. У меня она началась с руки.',
-  mirror: 'В зеркале у Сыча отразились два шлема. Второй стоял у меня за плечом.',
-  jars:   'У Сыча на полке банки: лук, вайда, марена. На лекарства не похоже.',
-  glove:  'Мою перчатку сделал Хоб. Для королевской стражи. Значит, я служил короне.',
-  cellar: 'В погребе у Сыча семь пустых бочек. На дне последней нацарапана корона.',
-  sky:    'Небо у каждого своё. Тим записал все ответы, и мой тоже.',
-  two:    'Ива и Лют были мужем и женой. Дуб это помнит, а они нет.',
-  grave:  'На маленьком камне нацарапан барабан. Мне стало тяжело, и я не знаю почему.',
-  poppy:  'На двери Марты нарисован мак. На одну секунду он стал красным.',
-  flower: 'Хворь снимает только красный цветок. Марта помнит, что мак рисовал мельник.'
-};
+window.CHAPTER=1;window.STEPS=10;window.TITLE=['Глава 1','Подзолье'];window.NORTH=()=>F.step>=10;
+window.FRESH=()=>{F={step:0,touch:0};K=[];place='hut';me.x=44;me.y=130;me.d=3};
 
 const T = {
 // ---------- изба ----------
@@ -119,12 +109,26 @@ async shelf(){
 async stove(){ touch('stove'); sfx('fire',.4); await note('Печь тёплая. Огонь чёрно-белый, но греет по-старому.'); },
 async bed(){ touch('bed'); await note('Одеяло в клетку. На подушке вмятина от шлема. Никто не догадался его снять. Или не смог.'); },
 async table(){ touch('table'); await note('Свеча, миска, бумажка. На бумажке список: «мука, соль, не забыть». Что не забыть, не написано.'); },
-async chest(){ touch('chest'); await note('Сундук заперт. Изнутри слабо пахнет скошенной травой.'); },
+async chest(){
+  touch('chest');
+  if(F.chest) return note('Сундук открыт. Внутри только запах скошенной травы.');
+  await note('Сундук обвязан верёвкой. Изнутри слабо пахнет скошенной травой.');
+  if(F.step<2) return note('Пальцы ещё не слушаются. Узлы подождут.');
+  const a = await ask('','Узлы затянуты крепко, но не со зла.',['Распутать','Не сейчас']);
+  if(a || !await puzzle('uzly')) return;
+  F.chest = 1; sfx('creak',.4);
+  await note('Внутри лежит детский платок. На уголке метка: «И.». Нитка когда-то была цветная, это видно даже сейчас.');
+  knot('scarf');
+  if(F.step<10) await say('sych','Положи. Это от прошлых жильцов.');
+  if(F.crown) await say('knight','Та же буква, что и на бочке.');
+  F.scarf = 1;
+},
 async hatch(){
   if(F.step<7) return say('sych','Туда рано.');
   if(F.step>7) return note('Люк закрыт. Из щелей тянет сырой землёй и чем-то ещё, почти знакомым.');
   await note('Люк поддаётся. Вниз ведут пять ступенек.');
-  await cellar();
+  await dungeon(CELLAR,1,1,1);
+  music('hut');
   F.step = 8;
   await note('Ты выбираешься наверх с банкой сажи. Ступенек было шесть.');
 },
@@ -137,6 +141,13 @@ async lastBarrel(){
   F.crown = 1; knot('cellar');
 },
 async soot(){ await note('Банка сажи. Чёрное в чёрном. Крышка завязана бантиком.'); },
+async niche(){
+  await note('В стене ниша, закрытая доской. На доске три круглых следа от банок. Рядом полка: лук, вайда, марена.');
+  if(!await puzzle('zapahi')) return false;
+  sfx('creak',.5); F.smell = 1;
+  await note('Доска отъезжает сама. Каждая банка знала свою бочку. Это не аптека и не погреб.');
+  await T.soot(); return true;
+},
 // ---------- Марта ----------
 async marta(){
   if(F.step==2){
@@ -251,6 +262,11 @@ async iva(){
 async lut(){
   if(F.oak && !F.two) return T.tell('lut');
   if(!F.lut){ F.lut=1; await say('lut','Тихо. Рыбу спугнёшь.'); await say('knight','Пруд сухой.'); await say('lut','Вот потому и не клюёт. Я-то думал, дело во мне.'); return say('lut','Соседка из того дома чай на двоих накрывает. Я бы зашёл, да неловко. Мы же не знакомы. Кажется.'); }
+  if(!F.fish){
+    const a = await ask('lut','Садись, порыбачим. Только громко не думай.',['Порыбачить','В другой раз']);
+    if(a==0 && await puzzle('ryba')){ F.fish=1; await say('lut','Сапог, ложка и пуговица. Хороший улов. На пуговице герб, видишь? Стёрся. Как и мы.'); await say('lut','Я эту пуговицу помню. То есть помню, что её стоит помнить.'); }
+    return;
+  }
   if(F.two==1) return say('lut','Женат! Сорок лет! А я ей каждый день «разрешите представиться». Она, поди, думала, это я ухаживаю. А я и ухаживал.');
   return say('lut', F.two==2 ? 'Знаешь, я сегодня первый поздоровался. Вдруг подружимся.' : 'Если увидишь рыбу, скажи, что я не сержусь.');
 },
@@ -312,3 +328,31 @@ quests(){ const q=[];
   if(F.dogSeen||F.bowl) q.push(['Пёс без имени', tr(F.dog?'Уголь идёт за тобой':F.bowl?'Позвать пса по имени':'Узнать, как его зовут'),F.dog]);
   return q; }
 };
+Object.assign(T,{async north(){ // конец главы
+  hideD();sfx('drum',.8);await note('Серое расступается. Впереди дорога, поле и крыло мельницы. Ветра нет, а крыло движется.');
+  if(F.dog)await note('Уголь садится у последнего камня. Дальше он не пойдёт. Но подождёт.');
+  $('fade').className='on';hideD();await wait(500);amb(0);music('end');F.end=1;me.y=70;save();chrome(false);
+  title(['Конец главы 1',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 2, «Мельница»')}.`,[['Глава 2. Мельница',()=>nextChapter(2)],['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);$('fade').className='';await new Promise(()=>{})}
+});
+// погреб Сыча: # стена, цифры бочки, J ниша с сажей
+const CELLAR={map:['#########','#...#..J#','###.#.###','#...#...#','#.###.#.#','#.......#','#########'],tex:'stone',mus:'cellar',
+ B:{'3,1':0,'3,3':1,'1,4':2,'3,5':3,'6,5':4,'5,3':5,'6,1':9},
+ things(){const L=[];for(const k in this.B){const[x,y]=k.split(',').map(Number),M=this.map;L.push([x+.5+(M[y][x+1]=='#'?.22:M[y][x-1]=='#'?-.22:0),y+.5+(M[y-1][x]=='#'?-.24:.24),'barrel',.62])}if(!ce.jar)L.push([7.5,1.4,'jar',.3]);return L},
+ async step(k,c){if(k in this.B&&!ce.seen[k]){ce.seen[k]=1;this.B[k]==9?await T.lastBarrel():await note(T.barrels[this.B[k]])}
+  if(c=='J'&&!ce.jar&&await T.niche()){ce.jar=1;sfx('chime',.25);ce.lock=1;ce.done()}},
+ look(c,k){return ce.x==7&&ce.y==1?['Ниша',()=>this.step('7,1','J')]:null}};
+/* ---------- дверь ---------- */
+const poppy=(x,y)=>{ // 1 линия, 2 лепесток, 0 фон
+ const u=x-64,v=y-44,r=Math.hypot(u,v*1.08),a=Math.atan2(v,u),R=25+4.5*Math.cos(4*a+.5)+1.6*Math.sin(9*a);
+ if(r<6.5)return 1;if(r<9.5&&Math.sin(a*11)>.2)return 1;if(Math.abs(r-R)<1.25)return 1;if(r<R){if(r>11&&Math.abs(Math.sin(2*a+.25))<.055*18/r+.02)return 1;return 2}
+ const sx=64+7*Math.sin((y-68)*.045);if(y>68&&y<119&&Math.abs(x-sx)<1.5)return 1;for(const[cx,cy,t]of[[80,88,-.65],[50,99,.65]]){const q=(x-cx)*Math.cos(t)+(y-cy)*Math.sin(t),w=-(x-cx)*Math.sin(t)+(y-cy)*Math.cos(t),e=Math.hypot(q/15,w/(5.2+1.2*Math.sin(q*1.1)));if(Math.abs(e-1)<.15||e<1&&Math.abs(w)<.7)return 1}return 0};
+async function paint(){hideD();const c=$('pcv'),g=c.getContext('2d'),A=new Uint8Array(16384),X0=22,X1=106;let red=0,cnt=0,tot=0,down=0,lx=0,ly=0,end;mus.p?.then(s=>s.vol(.12,2));
+ for(let y=6;y<124;y++)for(let x=X0;x<X1;x++)tot++;
+ const drawP=()=>{const I=g.createImageData(128,128),D=I.data;for(let y=0;y<128;y++)for(let x=0;x<128;x++){let q=0;if(x<X0||x>=X1||y<6||y>=124){q=(x==X0-1||x==X1||y==5||x==X0-4||x==X1+3)&&y>4?1:ditherDot(x,y,.20)?1:0;if(x>X0-4&&x<X1+3&&y<5)q=1}
+   else if(A[y*128+x]){const p=poppy(x,y);q=p==1?(red&&Math.hypot(x-64,y-44)>10&&y<76?2:0):p==2&&red?2:1}
+   else{const b=(x-X0)%14;q=b==0?0:ditherDot(x,y,.16+.14*h2((x-X0)/14|0,y>>4)+.12*(h2(x>>1,y>>3)>.8))?1:0}
+   const j=(y*128+x)*4,C=q==2?[214,36,40]:q?[250,250,250]:[40,38,35];D[j]=C[0];D[j+1]=C[1];D[j+2]=C[2];D[j+3]=255}g.putImageData(I,0,0)};
+ const dab=(x,y)=>{for(let j=-9;j<10;j++)for(let i=-9;i<10;i++){const X=x+i|0,Y=y+j|0;if(X>=X0&&X<X1&&Y>=6&&Y<124&&Math.hypot(i,j)<8.5+h2(X,Y>>2)*1.5&&!A[Y*128+X]){A[Y*128+X]=1;cnt++}}};
+ const mv=e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*128,y=(e.clientY-b.top)/b.height*128;if(down){const l=Math.hypot(x-lx,y-ly),n=Math.max(1,Math.ceil(l/4));for(let i=1;i<=n;i++)dab(lx+(x-lx)*i/n,ly+(y-ly)*i/n);drawP();if(cnt>tot*.3)$('ptx').textContent=tr('Под краской проступают линии');if(cnt>tot*.65)$('ptx').textContent=tr('Это цветок');if(cnt>tot*.9&&end){const f=end;end=null;f()}}lx=x;ly=y};
+ $('ptx').textContent=tr('Води кистью по двери');$('pnt').hidden=false;drawP();await new Promise(r=>{end=r;c.onpointerdown=e=>{down=1;c.setPointerCapture(e.pointerId);const b=c.getBoundingClientRect();lx=(e.clientX-b.left)/b.width*128;ly=(e.clientY-b.top)/b.height*128;mv(e)};c.onpointermove=mv;c.onpointerup=c.onpointercancel=()=>down=0});
+ c.onpointermove=c.onpointerdown=null;A.fill(1);$('ptx').textContent='';drawP();mus.p?.then(s=>s.vol(0,.8));await wait(1500);red=1;drawP();sfx('chime',1);await wait(1500);red=0;drawP();await wait(1300);$('pnt').hidden=true;mus.p?.then(s=>s.vol(MUS.village.vol,3))}
