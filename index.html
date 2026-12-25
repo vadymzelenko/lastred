@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Последний красный</title>
+<meta name="claude:search" content="Игра «Последний красный»: пролог на шесть минут и играбельная первая глава. Последний рыцарь ходит по селу, говорит с жителями, решает задания и ищет красный цветок в мире без цвета. Крупная пиксельная графика в двух цветах, 1-bit adventure, pixel art RPG, visual novel.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:dark;--p:#fafafa;--i:#282623;--r:#d62428}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--i);color:var(--p);font:500 24px/1.3 Alegreya,Georgia,serif;display:flex;flex-direction:column;overflow:hidden;-webkit-tap-highlight-color:transparent}
+#stage{flex:none;position:relative;display:grid;place-items:center;cursor:pointer}
+canvas{display:block;image-rendering:pixelated}
+#title{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:400 min(13.5vw,9vh)/1 "Ruslan Display",serif;pointer-events:none;padding-bottom:12%;opacity:0;transition:opacity 1.2s}
+#title.on{opacity:1}
+#title span{display:block}#sub{flex:1;min-height:0;overflow:auto;padding:12px 18px 4px;text-align:center;max-width:680px;width:100%;margin:0 auto;text-wrap:balance}
+#fin{padding-top:8px}iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:var(--i)}#go{display:grid;gap:14px;justify-items:center}#gb{display:grid;gap:10px;width:min(300px,78vw)}#gb button{font-size:22px;min-height:50px}#lg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:min(300px,78vw)}#lg button{font-size:18px;padding:2px 4px;min-height:44px}#lg [aria-pressed=true]{background:var(--p);color:var(--i)}@media(max-height:560px){#go{gap:8px}#go p{display:none}#gb{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));width:min(560px,90vw)}}
+#go p{margin:0;max-width:44ch}
+button,.file{font:inherit;font-size:20px;color:var(--p);background:var(--i);border:3px solid var(--p);min-height:46px;padding:6px 14px;cursor:pointer;border-radius:0;display:inline-grid;place-items:center}
+button.main{background:var(--p);color:var(--i);font-size:25px;padding:8px 30px}
+@media(hover:hover){button:hover,.file:hover{background:var(--p);color:var(--i)}button.main:hover{background:var(--i);color:var(--p)}}
+button:focus-visible,.file:focus-within,#seek:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+#bar{flex:none;display:flex;align-items:center;gap:8px;padding:6px 12px max(10px,env(safe-area-inset-bottom));max-width:900px;width:100%;margin:0 auto}
+#bar button{border:0;padding:0 8px;min-width:44px;min-height:44px;font-size:17px}
+#bar svg{width:22px;height:22px;display:block;fill:currentColor}
+#seek{flex:1;height:44px;position:relative;cursor:pointer;touch-action:none}
+#seek i{position:absolute;top:16px;height:12px;background:#6a6660}
+#seek b{position:absolute;top:16px;height:12px;left:0;background:var(--p)}
+#seek s{position:absolute;top:13px;width:3px;height:18px;background:var(--i)}
+#clock{font-size:16px;min-width:5.6em;text-align:right;font-variant-numeric:tabular-nums}
+dialog{border:3px solid var(--p);background:var(--i);color:var(--p);padding:18px;width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow-y:auto;font-size:18px}
+dialog::backdrop{background:#000a}
+dialog h2{font-size:28px;line-height:1.05;margin:0 0 6px}dialog p{margin:0 0 12px;font-size:17px}
+.row{border-top:2px solid var(--p);padding:12px 0;display:grid;gap:8px}
+.row div{display:flex;flex-wrap:wrap;gap:8px}.row small{font-size:16px;overflow-wrap:anywhere}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+[hidden]{display:none!important}
+@media(max-aspect-ratio:2/3){#stage{margin-top:7vh}#sub{font-size:27px;padding-top:22px}}
+@media(max-width:520px){#clock i{display:none}#clock{min-width:2.6em}}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="cv" width="128" height="128" role="img" aria-label="Кадр катсцены"></canvas><div id="title"><span data-t="Последний">Последний</span><span data-t="красный">красный</span></div></div>
+<div id="sub"><div id="go"><p data-t="Пролог, шесть минут. Лучше со звуком."></p><div id="gb"><button class="main ch" id="cont" data-t="Продолжить" hidden></button><button class="main" id="start" data-t="Смотреть"></button><button class="ch" id="skip" data-t="Сразу к главе 1"></button></div><div id="lg"></div></div><div id="fin" hidden><button class="main ch" data-t="Глава 1. Подзолье"></button></div><div id="line" aria-live="polite"></div></div>
+<div id="bar"><button id="play" aria-label="Пауза или продолжить"><svg viewBox="0 0 22 22"><path d="M5 3h4v4h4v4h4v0h-4v4H9v4H5z"/></svg></button><div id="seek" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="360"></div><span id="clock">0:00</span><button id="mus" hidden>Музыка</button></div>
+<dialog id="dlg"><h2>Музыка</h2><p>Выбери свой файл (mp3, wav, ogg), и он сразу зазвучит в этом акте. Выбор хранится в этом браузере. Чтобы заменить трек для всех, положи файл в папку music под тем же именем.</p><div id="rows"></div><button id="close">Закрыть</button></dialog>
+<script src="lang.js"></script>
+<script src="story.js"></script>
+<script src="art.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),N=128,cv=$('cv'),cx=cv.getContext('2d'),PAL=[[40,38,35],[250,250,250],[214,36,40]];
+const img=cx.createImageData(N,N),out=new Uint8Array(N*N),prev=new Uint8Array(N*N);
+let at=0;for(const s of STORY){s.at=at;at+=s.len}const DUR=at;
+const FPS=[9,12,9,8,7,7,8,8,8,14,12,8,8,10,8,9,8],DEL=[0,0,0,0,0,2];
+/* ---- кадры ---- */
+const FR=[],busy=[];const kc=document.createElement('canvas');kc.width=kc.height=N;const kg=kc.getContext('2d',{willReadFrequently:true});
+function load(i){if(i>=ART.length||busy[i])return busy[i];return busy[i]=(async()=>{const a=ART[i],F=new Uint8Array(N*N*a.n);let f=0;for(const b of a.png){const m=new Image();m.src='data:image/png;base64,'+b;await m.decode();for(let y=0;y<m.height;y+=N,f++){kg.drawImage(m,0,-y);const d=kg.getImageData(0,0,N,N).data;for(let j=0;j<N*N;j++)F[f*N*N+j]=d[j*4]>140?1:0}}FR[i]=F})()}
+function drop(i){for(const k in FR)if(Math.abs(k-i)>2){delete FR[k];delete busy[k]}}
+function frame(i,t){const a=ART[i],f=Math.max(0,Math.floor((t-(DEL[i]||0))*FPS[i]));return f<a.act?f:a.act+(f-a.act)%(a.n-a.act)}
+/* ---- частицы поверх кадра ---- */
+const rnd=n=>{const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)},put=(x,y,c)=>{x|=0;y|=0;if(x>=0&&y>=0&&x<N&&y<N)out[y*N+x]=c},inv=(x,y)=>{x|=0;y|=0;if(x>=0&&y>=0&&x<N&&y<N&&out[y*N+x]<2)out[y*N+x]^=1},cl=(x,a,b)=>x<a?a:x>b?b:x,ss=(a,b,x)=>{x=cl((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+function dust(t,n,vx,vy){for(let i=0;i<n;i++){const s=5+rnd(i)*9,x=((rnd(i+50)*N+t*s*vx)%N+N)%N,y=(rnd(i+99)*N+t*s*vy)%N;inv(x,y);if(i%5==0)inv(x+1,y)}}
+function smoke(x0,y0,t,h,w,c){for(let i=0;i<h;i++){const g=i/h,x=x0+Math.sin(i*.16-t*1.3+x0)*(1+g*w)+g*g*w*1.6;for(let k=-2;k<=2;k++)if(Math.abs(k)<=1+g*2&&rnd((i-Math.floor(t*9))*5+k*3+x0*7)>.34+g*.6)put(x+k,y0-i,c)}}
+function petal(x,y,s,a,flip){const ca=Math.cos(a),sa=Math.sin(a),h=Math.max(.22,Math.abs(flip));for(let j=-s-1;j<=s+1;j++)for(let i=-s-1;i<=s+1;i++){let u=(i*ca+j*sa)/s,v=(-i*sa+j*ca)/s/h;const w=.92*Math.pow(Math.max(0,1-u*u),.62)*(.62+.38*u);if(Math.abs(v)<w&&u>-1&&u<1){const notch=u>.72&&Math.abs(v)<(u-.72)*.7;if(notch)continue;const sh=v>w*.35&&((Math.round(x)+i+Math.round(y)+j)&1)||v>w*.86;put(x+i,y+j,sh?0:2)}}}
+function over(i,t){
+ if(i==0)for(let k=0;k<5;k++){const x=(t*5+k*9+(k&1)*5)%170-20,y=12+k%3*5+Math.sin(t+k)*2,f=Math.sin(t*9+k)>0?1:-1;inv(x,y);inv(x-1,y-f);inv(x+1,y-f);inv(x-2,y-f);inv(x+2,y-f)}
+ if(i==1)smoke(106,82,t,34,5,1);
+ if(i==3)dust(t,90,.8,1.6);
+ if(i==4){const p=t/24,k=ss(.18,.35,p)*(1-ss(.96,1.03,p));for(let q=0;q<190*k;q++){const l=(rnd(q)+t*(.22+.2*rnd(q+7)))%1,r=(1-l)**1.4*(60+70*rnd(q+31)),a=rnd(q+60)*6.283+l*2.2,x=89+Math.cos(a)*r,y=17+Math.sin(a)*r;inv(x,y);if(q%3==0)inv(x+1,y);if(q%6==0){inv(x,y+1);inv(x+1,y+1)}}}
+ if(i==7)dust(t,46,1.3,1);if(i==8)dust(t,24,-.6,.8);if(i==9)dust(t,40,-2.6,.7);if(i==10)dust(t,34,1.6,.7);if(i==12)dust(t,10,.5,.7);
+ if(i==13){const q=cl((t-3)/14,0,1.1),e=q+.10*Math.sin(q*6.283);petal(142-e*168,34+Math.sin(t*1.1)*9+e*26,10,t*1.3,Math.cos(t*2.3))}
+ if(i==14)for(const[x,y]of[[66,72],[93,67],[117,71]])smoke(x,y,t,44,6,1);
+ if(i==15)smoke(66,121,t,30,5,1);
+ if(i==16){const q=Math.min(1,t/3.6),x=64+Math.sin(q*9)*24*(1-q),y=-10+q*98;petal(x,y,10,t<3.6?t*1.5:5.4,t<3.6?.35+.6*Math.abs(Math.cos(t*2)):.95)}
+}
+/* ---- звук ---- */
+let AC,master,mode='';const buf=new Map(),own=new Map();
+function audio(){if(!AC){AC=new(window.AudioContext||webkitAudioContext)();master=AC.createGain();master.connect(AC.destination)}AC.resume()}
+const DB=()=>new Promise((r,j)=>{const q=indexedDB.open('knight-music',1);q.onupgradeneeded=()=>q.result.createObjectStore('f');q.onsuccess=()=>r(q.result);q.onerror=j});
+async function db(m,k,v){try{const d=await DB();return await new Promise((r,j)=>{const o=d.transaction('f',m=='get'?'readonly':'readwrite').objectStore('f'),q=m=='get'?o.get(k):m=='put'?o.put(v,k):o.delete(k);q.onsuccess=()=>r(q.result);q.onerror=j})}catch{}}
+// источник звука: буфер, если файл читается, иначе обычный <audio> (когда страница открыта с диска)
+function get(key,file){if(!buf.has(key))buf.set(key,(async()=>{try{const b=file?await file.arrayBuffer():await(await fetch(key)).arrayBuffer();return{b:await AC.decodeAudioData(b)}}catch{return{u:file?URL.createObjectURL(file):key}}})());return buf.get(key)}
+class Snd{constructor(key,file,vol,loop){this.v=vol;this.loop=loop;this.dead=0;this.p=get(key,file)}
+ async play(off,fade){const s=await this.p;if(this.dead)return;off+=(performance.now()-this.t0)/1000*(playing?1:0);
+  if(s.b){const n=this.n=AC.createBufferSource(),g=this.g=AC.createGain();n.buffer=s.b;n.loop=this.loop;g.gain.setValueAtTime(fade?0:this.v,AC.currentTime);if(fade)g.gain.linearRampToValueAtTime(this.v,AC.currentTime+fade);n.connect(g).connect(master);if(this.loop||off<s.b.duration)n.start(0,off%s.b.duration)}
+  else{const a=this.a=new Audio(s.u);a.loop=this.loop;a.volume=this.v;a.onloadedmetadata=()=>{if(off>.3)a.currentTime=off%a.duration};if(playing)a.play().catch(()=>{});els.add(a);a.onended=()=>els.delete(a)}}
+ start(off,fade){this.t0=performance.now();this.play(off,fade);return this}
+ stop(f=.05){this.dead=1;if(this.g){const t=AC.currentTime;this.g.gain.cancelScheduledValues(t);this.g.gain.setValueAtTime(this.g.gain.value,t);this.g.gain.linearRampToValueAtTime(0,t+f);try{this.n.stop(t+f+.05)}catch{}}if(this.a){const a=this.a,v=a.volume,t0=performance.now(),k=setInterval(()=>{const q=(performance.now()-t0)/1000/f;if(q>=1){a.pause();els.delete(a);clearInterval(k)}else a.volume=v*(1-q)},50)}}}
+const els=new Set();let mNow=-1,mSnd=null,lNow=[],shots=[];
+function sync(T,jump){ // музыка и фон по времени
+ if(!AC)return;const m=MUSIC.findIndex(k=>T>=k.from&&T<k.to);
+ if(m!=mNow||jump){mSnd?.stop(jump?.12:2);mNow=m;mSnd=m<0?null:new Snd(own.has(m)?'own'+m+own.get(m).name+own.get(m).size:MUSIC[m].file,own.get(m),MUSIC[m].vol??.8,true).start(T-MUSIC[m].from,jump?.15:.6);if(m>=0){const nx=MUSIC[m+1];if(nx)setTimeout(()=>get(own.has(m+1)?'own'+(m+1)+own.get(m+1).name+own.get(m+1).size:nx.file,own.get(m+1)),4000)}}
+ LOOPS.forEach(([f,a,b,v],i)=>{const on=T>=a&&T<b;if(jump&&lNow[i]){lNow[i].stop(.1);lNow[i]=null}if(on&&!lNow[i])lNow[i]=new Snd(f,null,v,true).start(0,1.2);if(!on&&lNow[i]){lNow[i].stop(1.5);lNow[i]=null}});
+}
+function cues(a,b){for(const[c,f,v]of CUES)if(c>a&&c<=b){const s=new Snd(f,null,v,false).start(0,0);shots.push(s);if(shots.length>14)shots.shift()}}
+/* ---- показ ---- */
+let T=0,playing=false,begun=false,cur=-1,mix=1,lineNow='',ck='';
+const sceneAt=t=>{let i=STORY.length-1;while(i&&STORY[i].at>t)i--;return i};
+function text(i,t){const L=STORY[i].text.map(tr);if(!L.length)return'';const w=L.map(s=>s.length+22),S=w.reduce((a,b)=>a+b),d=STORY[i].len-.8;let a=.4;for(let k=0;k<L.length;k++){const l=w[k]/S*d;if(t>=a&&t<a+l-.25)return L[k].slice(0,Math.ceil((t-a)*46));a+=l}return''}
+function paint(){const i=sceneAt(T),t=T-STORY[i].at;
+ if(i!=cur){prev.set(out);mix=cur<0?1:0;cur=i;load(i);load(i+1);drop(i);$('title').className=''}
+ if(i<ART.length){if(!FR[i])return false;const f=frame(i,t);out.set(FR[i].subarray(f*N*N,(f+1)*N*N))}else out.fill(0);
+ if(begun)over(i,t);
+ const D=img.data;for(let k=0;k<N*N;k++){let c=out[k];if(mix<1&&((k*2654435761>>>0)%997)/997>mix)c=prev[k];const p=PAL[c],j=k*4;D[j]=p[0];D[j+1]=p[1];D[j+2]=p[2];D[j+3]=255}
+ cx.putImageData(img,0,0);
+ if(begun){const s=text(i,t);if(s!=lineNow)$('line').textContent=lineNow=s;$('title').className=i==16&&t>2.2?'on':'';$('fin').hidden=!(i==16&&t>4.5)}
+ $('fill').style.width=T/DUR*100+'%';$('seek').setAttribute('aria-valuenow',Math.round(T));{const k=fmt(T);if(k!=ck)$('clock').innerHTML=(ck=k)+'<i style="font-style:normal"> / '+fmt(DUR)+'</i>'};return true}
+const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function chapter(hash){playing=false;icon();mSnd?.stop(.3);mNow=-1;lNow.forEach((l,k)=>{l?.stop(.2);lNow[k]=null});shots.forEach(s=>s.stop());els.forEach(a=>a.pause());if(AC)setTimeout(()=>AC.suspend(),400);const f=document.createElement('iframe');f.src='glava1.html'+(hash||'');f.title='Глава 1. Подзолье';f.allow='autoplay';f.onload=()=>{f.contentWindow?.focus()};document.body.append(f)}
+document.querySelectorAll('.ch').forEach(b=>b.onclick=()=>chapter(b.id=='cont'?'#c':''));
+try{if(localStorage.getItem('krasny-1')){$('cont').hidden=false;$('start').className='';size()}}catch{}
+addEventListener('lang',()=>$('lg').replaceChildren(...LANGS.map((l,i)=>{const b=document.createElement('button');b.textContent=['Русский','Polski','English'][i];b.lang=l;b.setAttribute('aria-pressed',l==LANG);b.onclick=()=>setLang(l);return b})));
+function icon(){$('play').firstElementChild.innerHTML=playing?'<path d="M4 3h5v16H4zM13 3h5v16h-5z"/>':'<path d="M5 2h4v3h4v3h4v6h-4v3H9v3H5z"/>'}
+function play(on){if(on&&!begun)return start();if(on&&T>=DUR-.05){seek(0)}playing=on;icon();if(AC)on?AC.resume():AC.suspend();els.forEach(a=>on?a.play().catch(()=>{}):a.pause())}
+function start(){audio();begun=true;$('go').hidden=true;size();playing=true;icon();sync(T,true)}
+function seek(t){T=cl(t,0,DUR-.01);shots.forEach(s=>s.stop());shots=[];if(begun)sync(T,true);paint()}
+$('start').onclick=start;$('play').onclick=()=>play(!playing);$('stage').onclick=()=>play(!playing);
+$('seek').innerHTML='<i style="left:0;right:0"></i><b id="fill"></b>'+STORY.slice(1).map(s=>`<s style="left:calc(${s.at/DUR*100}% - 1px)"></s>`).join('');
+{let dn=0;const k=$('seek'),go=e=>{const b=k.getBoundingClientRect();seek((e.clientX-b.left)/b.width*DUR)};k.onpointerdown=e=>{dn=1;k.setPointerCapture(e.pointerId);if(!begun)start();go(e)};k.onpointermove=e=>dn&&go(e);k.onpointerup=k.onpointercancel=()=>dn=0}
+addEventListener('keydown',e=>{if(e.code=='KeyM'&&!$('dlg').open&&!document.querySelector('iframe'))return $('mus').click();if($('dlg').open||e.ctrlKey||e.metaKey)return;const i=sceneAt(T);if(e.code=='Space'&&e.target.tagName!='BUTTON'){e.preventDefault();play(!playing)}if(e.code=='ArrowRight')seek(STORY[Math.min(i+1,16)].at);if(e.code=='ArrowLeft')seek(T-STORY[i].at>2?STORY[i].at:STORY[Math.max(0,i-1)].at)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)play(false)});
+/* ---- своя музыка ---- */
+let test=null;
+function rows(){$('rows').innerHTML=MUSIC.map((m,i)=>`<div class="row"><b></b><small></small><div><label class="file">Выбрать файл<input type="file" accept="audio/*" id="f${i}"></label><button data-t="${i}">Послушать</button><button data-r="${i}" ${own.has(i)?'':'hidden'}>Вернуть мою версию</button></div></div>`).join('');
+ [...$('rows').children].forEach((r,i)=>{const m=MUSIC[i];r.children[0].textContent=`${m.name}, ${fmt(m.from)}–${fmt(m.to)}`;r.children[1].textContent=own.has(i)?'Твой файл: '+own.get(i).name:'Сейчас: '+m.file;r.querySelector('[data-r]').textContent='Вернуть исходный';
+  $('f'+i).onchange=async e=>{const f=e.target.files[0];if(!f)return;own.set(i,f);await db('put',i,f);rows();hear(i)};
+  r.querySelector('[data-t]').onclick=()=>test?.i==i?hush():hear(i);r.querySelector('[data-r]').onclick=async()=>{own.delete(i);await db('del',i);hush();rows()}})}
+function hush(){test?.s.stop(.2);test=null;document.querySelectorAll('[data-t]').forEach(b=>b.textContent='Послушать')}
+function hear(i){audio();hush();playing=true;const f=own.get(i);test={i,s:new Snd(f?'own'+i+f.name+f.size:MUSIC[i].file,f,MUSIC[i].vol??.8,true).start(0,.1)};playing=false;const b=document.querySelector(`[data-t="${i}"]`);if(b)b.textContent='Стоп'}
+let was=false;$('mus').onclick=()=>{was=playing;playing=false;icon();mSnd?.stop(.2);mNow=-1;lNow.forEach((l,k)=>{l?.stop(.2);lNow[k]=null});rows();$('dlg').showModal()};
+$('close').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{hush();if(begun){sync(T,true);play(was);if(!was)setTimeout(()=>AC.suspend(),50)}};
+/* ---- размеры и цикл ---- */
+function size(){const d=devicePixelRatio||1,w=innerWidth,h=innerHeight,s=Math.min(w,Math.max(120,h-(begun?(h<560?130:h<760?176:190):h<560?188:($('cont').hidden?350:410)+(h>660?45:0))));cv.style.width=cv.style.height=Math.max(1,Math.floor(s*d/N))*N/d+'px'}
+addEventListener('resize',size);size();icon();
+Promise.all(MUSIC.map(async(_,i)=>{const f=await db('get',i);if(f)own.set(i,f)}));
+let l=0,acc=0;function loop(n){requestAnimationFrame(loop);const dt=Math.min(.25,(n-l)/1000);l=n;if(document.hidden)return;
+ if(playing&&FR[sceneAt(T)]!==undefined||playing&&sceneAt(T)==16){const a=T;T+=dt;if(T>=DUR){T=DUR-.01;playing=false;icon()}cues(a,T);sync(T,false)}
+ acc+=dt;if(acc<.045)return;if(mix<1)mix=Math.min(1,mix+acc*1.6);acc=0;paint()}
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

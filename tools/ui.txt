@@ -1,0 +1,87 @@
+Дед Сыч|Dziad Puszczyk|Old Howlet
+Рыцарь|Rycerz|Knight
+Тим|Tim|Tim
+Хоб|Hob|Hob
+Ива|Iwa|Iva
+Лют|Lut|Lute
+Кровать|Łóżko|Bed
+Полка|Półka|Shelf
+Зеркало|Lustro|Mirror
+Печь|Piec|Stove
+Стол|Stół|Table
+Сундук|Skrzynia|Chest
+Люк|Klapa|Hatch
+Вёдра|Wiadra|Buckets
+Дверь пекарни|Drzwi piekarni|Bakery door
+Наковальня|Kowadło|Anvil
+Старый дуб|Stary dąb|Old oak
+Пёс|Pies|Dog
+Миска|Miska|Bowl
+Камни|Kamienie|Stones
+Маленький камень|Mały kamień|Small stone
+Указатель|Drogowskaz|Signpost
+Телега|Wóz|Cart
+Стог|Stóg|Haystack
+Окно Ивы|Okno Iwy|Iva's window
+Погладить|Pogłaskać|Pet him
+Куда? Сначала ведро. На улице вёдра тяжелее.|Dokąd? Najpierw wiadro. Na dworze wiadra są cięższe.|Where to? The bucket first. Buckets are heavier outside.
+Дальше|Dalej|Next
+Узелок: |Węzełek: |Knot: 
+Води кистью по двери|Prowadź pędzel po drzwiach|Move the brush over the door
+Под краской проступают линии|Spod farby wychodzą linie|Lines are showing through the paint
+Это цветок|To kwiat|It's a flower
+Серое расступается. Впереди дорога, поле и крыло мельницы. Ветра нет, а крыло движется.|Szare się rozstępuje. Przed tobą droga, pole i skrzydło młyna. Wiatru nie ma, a skrzydło się porusza.|The grey parts. Ahead are a road, a field and the sail of a mill. There is no wind, but the sail is moving.
+Уголь садится у последнего камня. Дальше он не пойдёт. Но подождёт.|Węgielek siada przy ostatnim kamieniu. Dalej nie pójdzie. Ale poczeka.|Cinder sits down by the last stone. He won't go any further. But he'll wait.
+Конец главы 1|Koniec rozdziału 1|End of chapter 1
+Дальше глава 2, «Мельница»|Dalej rozdział 2, „Młyn”|Next is chapter 2, "The Mill"
+Вернуться в село|Wrócić do wsi|Back to the village
+Начать главу заново|Zacząć rozdział od nowa|Restart the chapter
+Глава 1|Rozdział 1|Chapter 1
+Подзолье|Popielno|Underash
+Продолжить|Kontynuuj|Continue
+Начать|Zacznij|Start
+Новая игра|Nowa gra|New game
+Сохранения|Zapisy|Saves
+Сохранить|Zapisz|Save
+Загрузить|Wczytaj|Load
+Удалить|Usuń|Delete
+Автосохранение|Autozapis|Autosave
+Ячейка|Miejsce|Slot
+Пусто|Puste|Empty
+Изба|Izba|The hut
+Село|Wieś|The village
+Узелки|Węzełki|Knots
+Задания|Zadania|Tasks
+Главное|Główne|Main
+Ещё не завязано: |Jeszcze niezawiązane: |Not tied yet: 
+Закрыть|Zamknij|Close
+Меню|Menu|Menu
+Пауза|Pauza|Paused
+Язык|Język|Language
+Звук|Dźwięk|Sound
+Включён|Włączony|On
+Выключен|Wyłączony|Off
+Код сохранения|Kod zapisu|Save code
+Код переносит игру на другой телефон или компьютер. Скопируй его там, где играл, и вставь там, где хочешь продолжить.|Kod przenosi grę na inny telefon lub komputer. Skopiuj go tam, gdzie grałeś, i wklej tam, gdzie chcesz grać dalej.|The code moves your game to another phone or computer. Copy it where you played, then paste it where you want to go on.
+Скопировать код|Kopiuj kod|Copy the code
+Скопировано|Skopiowano|Copied
+Вставь код сюда|Wklej kod tutaj|Paste the code here
+Загрузить по коду|Wczytaj z kodu|Load from code
+Код не подходит. Проверь, что он вставлен целиком.|Kod nie pasuje. Sprawdź, czy wklejono go w całości.|That code doesn't work. Check that you pasted all of it.
+Сохранено|Zapisano|Saved
+Игра сохраняется сама после каждого разговора и перехода. Ячейки нужны, чтобы вернуться к своему выбору.|Gra zapisuje się sama po każdej rozmowie i przejściu. Miejsca służą do tego, żeby wrócić do swojego wyboru.|The game saves itself after every talk and every move. Slots let you go back to a choice.
+Заменить|Zastąp|Replace
+Точно?|Na pewno?|Sure?
+Действие|Działanie|Action
+Ходить: левый круг или стрелки. Действие: правая кнопка или пробел.|Chodzenie: lewe koło lub strzałki. Działanie: prawy przycisk lub spacja.|Walk: left pad or arrow keys. Action: right button or space.
+Пролог|Prolog|Prologue
+Пролог, шесть минут. Лучше со звуком.|Prolog, sześć minut. Najlepiej z dźwiękiem.|The prologue, six minutes. Best with sound.
+Смотреть|Oglądaj|Watch
+Сразу к главе 1|Od razu do rozdziału 1|Skip to chapter 1
+Глава 1. Подзолье|Rozdział 1. Popielno|Chapter 1. Underash
+Последний|Ostatnia|The last
+красный|czerwień|red
+Загрузка|Wczytywanie|Loading
+Повернуть налево|W lewo|Turn left
+Повернуть направо|W prawo|Turn right
+Шаг вперёд|Krok naprzód|Step forward

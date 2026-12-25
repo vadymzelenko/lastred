@@ -1,0 +1,334 @@
+0|Welmar|Velmar
+1|Było sobie miasto Welmar. Piękne, gwarne i bardzo z siebie dumne.|Once there was a city called Velmar. Handsome, noisy and very proud of itself.
+2|Dachy miało rude, rzekę błękitną, a ogrody tak zielone, że oczy odpoczywały.|Its roofs were russet, its river was blue, and its gardens so green they rested your eyes.
+3|Teraz te słowa nic ci nie mówią. Nie szkodzi. Słuchaj dalej.|Those words mean nothing to you now. Never mind. Keep listening.
+4|Farbiarnia|The dye works
+5|Welmar żył z farb. Tu barwiono tkaniny dla całego świata.|Velmar lived by its dyes. Cloth was coloured here for the whole world.
+6|Żółty warzono z łupin cebuli, niebieski z ziela. A za czerwony płacono złotem.|Yellow was boiled from onion skins, blue from a herb. But red was paid for in gold.
+7|Mówiono tak: póki w Welmarze schną tkaniny, świat nie wyblaknie.|People used to say: while cloth hangs drying in Velmar, the world will not fade.
+8|Królowa|The queen
+9|Miastem rządziła Ilwa. Nazywano ją Barwną Królową.|The city was ruled by Ilva. They called her the Queen of Colours.
+10|Znała z imienia każdy odcień. I każde dziecko w mieście.|She knew every shade by name. And every child in the city.
+11|Kochano ją. Zapamiętaj to. Dalej trudno będzie w to uwierzyć.|She was loved. Remember that. It will be hard to believe later on.
+12|Zima|Winter
+13|A potem przyszła zima, o której się u nas nie mówi.|Then came a winter that we don't talk about here.
+14|Ja też nie powiem. Powiem tylko, że śnieg był tego dnia bardzo biały.|I won't either. I'll only say that the snow that day was very white.
+15|Kradzież|The theft
+16|Nazajutrz królowa wyszła na balkon i podniosła rękę.|Next morning the queen stepped onto her balcony and raised a hand.
+17|I barwy poszły do niej. Z tkanin, z trawy, z oczu.|And the colours went to her. Out of the cloth, out of the grass, out of people's eyes.
+18|Niebieski szedł lekko. Zielony czepiał się liści. Żółty zgasł ostatni.|Blue went easily. Green clung to the leaves. Yellow was the last to go out.
+19|Pod wieczór świat był już taki, jakim go znasz.|By evening the world was the way you know it.
+20|Szara niemoc|The grey sickness
+21|Z początku wszyscy uznali, że to nic strasznego. Wielka rzecz, barwy.|At first everyone decided it was no great loss. Only colours, after all.
+22|Ale na barwach trzymała się cała reszta. Po nich ludzie zapomnieli imion.|But everything else was hanging on them. After the colours, people forgot names.
+23|Po imionach zapomnieli twarzy. Matka spotykała syna i grzecznie mówiła „dzień dobry”.|After the names, they forgot faces. A mother would meet her son and politely wish him good day.
+24|To właśnie jest szara niemoc.|That is the grey sickness.
+25|Okna|Windows
+26|Welmaru nikt nie podbił. Zapomniano go, dom po domu.|Nobody conquered Velmar. It was forgotten, house by house.
+27|Człowiek wychodził po wodę i nie pamiętał, dokąd wracać.|A man would go out for water and not remember where to come back to.
+28|I pewnego wieczoru w mieście nie zapaliło się ani jedno okno.|And one evening, not a single window in the city was lit.
+29|Ruiny|Ruins
+30|Minęły lata. Albo jeden bardzo długi dzień, teraz już nie dojdziesz.|Years went by. Or one very long day, there's no telling now.
+31|Kamienie runęły. Zrobiło się cicho.|The stones fell. It grew quiet.
+32|I w tej ciszy ktoś zaczął bić w bęben.|And in that quiet, someone began to beat a drum.
+33|Przebudzenie|Waking
+34|Pod łukiem leżał rycerz. Ostatni z tych, którzy przysięgali koronie.|Under the arch lay a knight. The last of all who had sworn to the crown.
+35|Przespał koniec świata i otworzył oczy.|He had slept through the end of the world, and he opened his eyes.
+36|Swojego imienia nie pamiętał. A bęben poznał od razu.|He could not recall his own name. But he knew the drum at once.
+37|Droga|The road
+38|Wstał i poszedł za bębnem. Nie było za czym innym iść.|He got up and walked towards the beat. There was nothing else to walk towards.
+39|Spalone pole ciągnęło się przez dzień. I przez jeszcze jeden.|The burnt field went on for a day. And another day.
+40|Bęben nie przybliżał się i nie oddalał.|The drum came no closer, and fell no further behind.
+41|Szyld|The sign
+42|Przy drodze stała karczma bez dachu. Szyld skrzypiał, ale nic na nim nie było.|By the road stood an inn with no roof. Its sign creaked, but there was nothing on it.
+43|Słowa odeszły razem z tymi, którzy umieli je czytać.|The words had left along with those who could read them.
+44|Studnia|The well
+45|Przy studni schylił się, żeby się napić.|At the well he bent down to drink.
+46|Z wody spojrzał na niego hełm. A potem drugi, zza ramienia.|A helmet looked up at him from the water. Then another one, over his shoulder.
+47|Rycerz się odwrócił. Nikogo. Tylko ślady, i wszystkie jego własne.|The knight turned round. No one. Only footprints, and every one of them his own.
+48|Ręka|The hand
+49|Pod wieczór lewa ręka przestała go słuchać.|By evening his left hand had stopped obeying him.
+50|Herb na rękawicy bladł jak rysunek na deszczu.|The crest on his gauntlet was fading like a drawing in the rain.
+51|Tak zaczyna się niemoc. Tracisz swoje i już ci nie żal.|That is how the sickness starts. You lose what is yours, and you no longer mind.
+52|Płatek|The petal
+53|I wtedy przeleciało obok coś, czego na świecie już nie ma.|And then something flew past that no longer exists in this world.
+54|Nie wiedział, jak to się nazywa. Po prostu nie mógł oderwać wzroku.|He didn't know what it was called. He just couldn't look away.
+55|Czerwony.|Red.
+56|Dym|Smoke
+57|Biegł za nim, póki miał siły. Potem szedł. Potem się czołgał.|He ran after it while he had the strength. Then he walked. Then he crawled.
+58|Ostatnie, co zobaczył, to dym nad dachami.|The last thing he saw was smoke above the rooftops.
+59|Gdzie dym, tam ludzie. A gdzie ludzie, tam ktoś cię w końcu podniesie.|Where there's smoke, there are people. And where there are people, someone is bound to pick you up.
+60|Puszczyk|Howlet
+61|I tak to wszystko było. No, prawie. Gdzieś tam skłamałem.|And that's just how it was. Well, almost. I fibbed somewhere in there.
+62|Gdzie dokładnie, sam się potem domyślisz.|Where exactly, you'll work out for yourself.
+63|O, otworzył oczy. Leż, leż. Ręka myśli, że jej nie ma.|Oh, your eyes are open. Lie still, lie still. Your hand thinks it isn't there.
+64|Tytuł|Title
+65|Akt 1. Welmar|Act 1. Velmar
+66|Akt 2. Kradzież|Act 2. The theft
+67|Akt 3. Ostatni rycerz|Act 3. The last knight
+68|Akt 4. Płatek|Act 4. The petal
+69|Szara niemoc zabiera najpierw barwy, potem imiona, potem twarze. U mnie zaczęła się od ręki.|The grey sickness takes colours first, then names, then faces. With me it began in the hand.
+70|W lustrze u Puszczyka odbiły się dwa hełmy. Drugi stał za moim ramieniem.|Howlet's mirror showed two helmets. The second stood just behind my shoulder.
+71|Na półce u Puszczyka stoją słoje: cebula, urzet, marzanna. Na leki to nie wygląda.|Jars on Howlet's shelf: onion, woad, madder. They don't look like medicine.
+72|Moją rękawicę zrobił Hob. Dla królewskiej straży. Czyli służyłem koronie.|Hob made my gauntlet. For the royal guard. So I served the crown.
+73|W piwnicy u Puszczyka stoi siedem pustych beczek. Na dnie ostatniej wydrapano koronę.|There are seven empty barrels in Howlet's cellar. A crown is scratched in the bottom of the last one.
+74|Każdy ma swoje niebo. Tim zapisał wszystkie odpowiedzi, moją też.|Everyone has a sky of their own. Tim wrote down all the answers, mine too.
+75|Iwa i Lut byli małżeństwem. Dąb to pamięta, a oni nie.|Iva and Lute were husband and wife. The oak remembers it. They don't.
+76|Na małym kamieniu wydrapano bęben. Zrobiło mi się ciężko i nie wiem dlaczego.|A drum is scratched on the small stone. It made my heart heavy, and I don't know why.
+77|Na drzwiach Marty namalowano mak. Na jedną sekundę stał się czerwony.|There is a poppy painted on Martha's door. For one second it turned red.
+78|Niemoc zdejmuje tylko czerwony kwiat. Marta pamięta, że mak malował młynarz.|Only a red flower lifts the sickness. Martha remembers that the miller painted the poppy.
+79|Nie ruszaj się. Ręka myśli, że jej nie ma. Zaraz ją przekonamy, że jest.|Don't move. Your hand thinks it isn't there. We're about to talk it round.
+80|Gdzie ja jestem?|Where am I?
+81|W Popielnie. Ostatnia wieś. Albo pierwsza, zależy, z którego końca wszystko się skończyło.|In Underash. The last village. Or the first, depending which end it all ended from.
+82|Powiedz no, jaka jest trawa?|Tell me, what is grass like?
+83|Miękka|Soft
+84|Szara|Grey
+85|Nie pamiętam|I don't remember
+86|No właśnie. Wszyscy tak mówią. A ona była jeszcze jakaś.|There. That's what they all say. But it used to be something else as well.
+87|To widzisz teraz. A ja pytam, jaka jest.|That's what you see now. I'm asking what it is.
+88|Uczciwy. Uczciwi chorują dłużej. Za to zdrowieją.|Honest. The honest ones are sick for longer. But they do get better.
+89|Masz niemoc, rycerzu. Szarą. Najpierw zapomnisz barw, potem imion, potem twarzy. U ciebie zaczęło się od ręki.|You have the sickness, knight. The grey one. First you'll forget colours, then names, then faces. With you it began in the hand.
+90|Miecz oddałem kowalowi. Nie ma tu na kogo nim machać.|I gave your sword to the smith. There's nobody here to swing it at.
+91|Pochodź, podotykaj rzeczy. Ręka przypomina sobie rękami. A potem podnieś wiadro. Podniesiesz, znaczy, że będziesz żył.|Walk about, touch things. A hand remembers by handling. Then lift the bucket. If you can lift it, you'll live.
+92|No, teraz wiadro. Lewe. Prawego nie ruszaj, ona się obraża.|Right, the bucket now. The left one. Leave the right one be, she takes offence.
+93|Dotknij jeszcze czegoś. Półki, lustra, pieca. Z piecem ostrożnie, on pamięta tylko ogień.|Touch something else. The shelf, the mirror, the stove. Careful with the stove, all it remembers is fire.
+94|Marta mieszka na południe od studni. Dom z wielkim kominem. Trafisz po zapachu, jeśli nos masz jeszcze przy sobie.|Martha lives south of the well. The house with the big chimney. Follow the smell, if you've still got your nose about you.
+95|Pędzel, mówisz, zginął? Tim przy studni widzi wszystko. Mały jest, nie ma na co więcej patrzeć.|The brush is missing, you say? Tim by the well sees everything. He's little, he has nothing better to look at.
+96|Hob nie jest zły. Po prostu boi się głośniej niż inni.|Hob's not a bad man. He's just frightened louder than the rest.
+97|Znalazłeś pędzel? To nieś, zanim Marta minie własny dom.|Found the brush? Then take it to her, before Martha walks past her own house.
+98|Sadzy jej trzeba. No pewnie. Sadza z mlekiem, co rano.|Soot, she needs. Of course. Soot and milk, every morning.
+99|Skąd u znachora farba?|Why would a healer have paint?
+100|Skąd u rycerza pytania? Masz tu klucz.|Why would a knight have questions? Here, take the key.
+101|Sadza stoi w najdalszym kącie. Weź słoik i wracaj. Na beczki nie patrz.|The soot's in the far corner. Take the jar and come back. Don't look at the barrels.
+102|Co jest w beczkach?|What's in the barrels?
+103|Kapusta.|Cabbage.
+104|Klapa jest w kącie izby. Licz stopnie. Jest ich pięć, ale czasem sześć.|The hatch is in the corner of the room. Count the steps. There are five of them, but sometimes six.
+105|Znalazłeś sadzę? No i dobrze. Co tak patrzysz?|Found the soot? Good. Why are you looking at me like that?
+106|W beczkach nie ma kapusty|There's no cabbage in the barrels
+107|Nic|Nothing
+108|Mówiłem przecież, nie patrz.|I did tell you not to look.
+109|…Kiedyś była kapusta. Siedem gatunków. Idź, Marta czeka.|…There was cabbage once. Seven kinds. Go on, Martha's waiting.
+110|I słusznie. Mniej widzisz, dłużej pamiętasz. Idź.|Quite right. The less you see, the longer you remember. Off you go.
+111|Zanieś sadzę Marcie. I daj jej się nie spieszyć.|Take the soot to Martha. And let her take her time.
+112|Droga na północ się otworzyła. Słyszysz bęben? Za nim idź.|The north road has opened. Hear the drum? Walk towards it.
+113|Na drzwiach był kwiat. Na sekundę zrobił się inny.|There was a flower on the door. For a second it turned different.
+114|Jaki inny?|Different how?
+115|Puszczyk upuszcza wiadro. Woda rozlewa się po podłodze. Pierwszy raz nie przeprasza wiadra.|Howlet drops the bucket. Water spreads across the floor. For the first time, he doesn't apologise to the bucket.
+116|Kto cię nauczył tego słowa?|Who taught you that word?
+117|Kto?|Who?
+118|Nikt. Poznałem go|Nobody. I recognised it
+119|Płatek. Przeleciał obok|A petal. It flew past me
+120|Marta|Martha
+121|Poznałeś. Czyli nie wszystko z ciebie wyciekło.|Recognised it. So it hasn't all drained out of you.
+122|Leciał, powiadasz. Czyli gdzieś jeszcze rośnie.|Flew past, you say. So somewhere it's still growing.
+123|Marta powiedziała „mak”. A „czerwony” powiedziałeś ty.|Martha said "poppy". It was you who said "red".
+124|Dym przytrzyma twoją niemoc, ale jej nie wyleczy. Zdejmuje ją tylko czerwony kwiat. Żywy.|Smoke will hold your sickness back, but it won't cure it. Only a red flower lifts it. A living one.
+125|Myślałem, że już ich nie ma. Jeśli ktoś wie, gdzie rośnie, to ten, kto go malował.|I thought there were none left. If anyone knows where it grows, it's the man who painted it.
+126|Młynarz.|The miller.
+127|Młyn jest na północy, za szarym. Mąki przynieś przy okazji. Chleb sam się nie upiecze.|The mill is north, beyond the grey. Bring some flour while you're at it. Bread won't bake itself.
+128|I, rycerzu… Co do beczek. Wrócisz, opowiem. Może.|And, knight… About the barrels. When you're back, I'll tell you. Maybe.
+129|A trawa, nawiasem mówiąc, była zielona. Nie tylko miękka. Zapamiętaj na razie tak, słowem.|The grass, by the way, was green. Not only soft. Remember it as a word, for now.
+130|A trawa, nawiasem mówiąc, była zielona. Szara jest dopiero teraz.|The grass, by the way, was green. It's only grey now.
+131|A trawa, nawiasem mówiąc, była zielona. No, teraz i ty znasz to słowo.|The grass, by the way, was green. There, now you know the word too.
+132|Gdzieś nad polem bije bęben.|Somewhere over the fields a drum is beating.
+133|Stefan i pani Halina. Stoją obok siebie, ale nie rozmawiają.|Stephen and Mrs Agatha. They stand side by side, but they aren't speaking.
+134|Poznajcie się. To jest Stefan. A to pani Halina, ona ma charakterek.|Let me introduce you. This is Stephen. And this is Mrs Agatha, she has a temper.
+135|Palce kładą się na pałąku, ale się nie zaciskają. Ręka musi najpierw przypomnieć sobie coś lżejszego.|Your fingers rest on the handle but won't close. The hand needs to remember something lighter first.
+136|Palce kładą się na pałąku. Powoli, jeden po drugim, zaciskają się. Wiadro odrywa się od podłogi.|Your fingers rest on the handle. Slowly, one by one, they close. The bucket leaves the floor.
+137|O! Stefan, patrz, podniósł! Pani Halino, proszę nie być zazdrosną.|Oh! Stephen, look, he did it! Mrs Agatha, don't be jealous.
+138|Dym niemoc przytrzyma, ale na pusty żołądek dym nie trzyma. Chleb piecze u nas Marta.|Smoke holds the sickness back, but smoke won't hold on an empty stomach. Martha bakes our bread.
+139|Porozmawiaj z nią. Co rano maluje drzwi. Zapytaj po co. Sama chciałaby wiedzieć.|Have a talk with her. She paints her door every morning. Ask her why. She'd like to know herself.
+140|Szkło jest ciemne. Teraz jesteś w nim tylko ty. Sprawdzasz dwa razy.|The glass is dark. There's only you in it now. You check twice.
+141|Lustro zasłonięto szmatą.|The mirror is covered with a cloth.
+142|Zdjąć szmatę|Pull the cloth off
+143|Nie ruszać|Leave it alone
+144|W szkle jest hełm. Za nim, w głębi, drugi taki sam. Odwracasz się. W izbie są tylko Puszczyk i wiadra.|There's a helmet in the glass. Behind it, deeper in, another just like it. You turn round. Only Howlet and the buckets are in the room.
+145|Niepotrzebnie zdjąłeś. To nie przed tobą było zasłonięte.|You shouldn't have. It wasn't covered because of you.
+146|Słoje w trzech rzędach. Napisy się starły, ale coś da się odczytać: „cebula”, „urzet”, „marzanna”.|Three rows of jars. The labels have worn away, but you can make out a few: "onion", "woad", "madder".
+147|Zioła. Na kaszel. Odstaw na miejsce.|Herbs. For coughs. Put it back.
+148|Piec jest ciepły. Ogień czarno-biały, ale grzeje po staremu.|The stove is warm. The fire is black and white, but it heats the way it always did.
+149|Koc w kratę. Na poduszce wgniecenie po hełmie. Nikt nie wpadł na to, żeby go zdjąć. Albo nie potrafił.|A chequered blanket. There's a helmet-shaped dent in the pillow. Nobody thought of taking it off. Or nobody could.
+150|Świeca, miska, karteczka. Na karteczce lista: „mąka, sól, nie zapomnieć”. Czego nie zapomnieć, nie napisano.|A candle, a bowl, a scrap of paper. It's a list: "flour, salt, don't forget". It doesn't say what not to forget.
+151|Skrzynia jest zamknięta. Ze środka słabo pachnie skoszoną trawą.|The chest is locked. A faint smell of cut grass comes from inside.
+152|Tam za wcześnie.|Too soon for that.
+153|Klapa jest zamknięta. Ze szpar ciągnie mokrą ziemią i czymś jeszcze, prawie znajomym.|The hatch is shut. The gaps smell of damp earth and of something else, almost familiar.
+154|Klapa ustępuje. W dół prowadzi pięć stopni.|The hatch gives way. Five steps lead down.
+155|Wychodzisz na górę ze słoikiem sadzy. Stopni było sześć.|You climb back up with the jar of soot. There were six steps.
+156|Beczka. Pusta. Pachnie łupiną cebuli i słońcem.|A barrel. Empty. It smells of onion skins and sunshine.
+157|Beczka. Pusta. Pachnie rzeką, w której jeszcze się kąpano.|A barrel. Empty. It smells of a river people still swam in.
+158|Beczka. Pusta. Pachnie skoszoną trawą. Ręka sama chce pogładzić brzeg.|A barrel. Empty. It smells of cut grass. Your hand reaches out to stroke the rim.
+159|Beczka. Pusta. Pachnie dojrzałą śliwką.|A barrel. Empty. It smells of ripe plums.
+160|Beczka. Pusta. Pachnie dymem jesiennych ognisk.|A barrel. Empty. It smells of autumn bonfires.
+161|Beczka. Pusta. Pachnie gliną i ciepłą cegłą.|A barrel. Empty. It smells of clay and warm brick.
+162|Ta beczka nie pachnie niczym. Na dnie coś wydrapano. Podnosisz świecę.|This barrel smells of nothing. Something is scratched in the bottom. You bring the candle closer.
+163|Korona. Mała, dziecinna, krzywa. Obok dwie litery: „I” i „P”.|A crown. Small, crooked, drawn by a child. Two letters beside it: "I" and "H".
+164|Słoik sadzy. Czarne w czarnym. Wieczko zawiązano na kokardkę.|A jar of soot. Black within black. The lid is tied with a bow.
+165|Proszę nie stać na progu. To znaczy, proszę stać. To przecież mój próg?|Don't stand on the doorstep. I mean, do. It is my doorstep, isn't it?
+166|Codziennie maluję drzwi. Jak nie pomaluję, wieczorem przejdę obok. A pędzel zginął.|I paint my door every day. If I don't, I'll walk right past it in the evening. And the brush is gone.
+167|Drzwi są w połowie białe. Czyli w połowie moje.|The door is half white. So I suppose it's half mine.
+168|Na jaki kolor pani maluje?|What colour do you paint it?
+169|Po co je pani maluje?|Why do you paint it?
+170|Znajdę pędzel|I'll find the brush
+171|No i pan zapytał. Zwykle nikt nie pyta. Na kolor sadzy. Ale wciąż mi się wydaje, że pod spodem coś jest.|There, you asked. Usually nobody does. The colour of soot. But I keep thinking there's something underneath.
+172|Żeby były. Wie pan, kiedy codziennie robi się to samo, to ono pamięta za człowieka.|So that it's there. You know, when you do the same thing every day, it does the remembering for you.
+173|Tak od razu? Musiał pan być dobrym człowiekiem. Albo rycerzem. To co innego.|Just like that? You must have been a good man. Or a knight. It isn't the same thing.
+174|Rano rozmawiałam przy studni z Timem. Pędzel jeszcze był. Albo to było wczoraj.|I was talking to Tim by the well this morning. I still had the brush. Or that was yesterday.
+175|I chleb proszę wziąć. Nie, tak po prostu. Chleb to nie zapłata, chleb to chleb.|And take some bread. No, for nothing. Bread isn't a trade, bread is bread.
+176|Pędzel! Mój. O tu, wgniecenie od palca, widzi pan? Palec też mój.|The brush! It's mine. See the dent here, from a finger? The finger's mine too.
+177|Oj. A farby nie ma. Maluję sadzą z mlekiem. Mleko mam, a sadzę daje mi Puszczyk.|Oh. But there's no paint. I use soot and milk. The milk I've got. The soot comes from Howlet.
+178|Za każdym razem mruczy. Jakby od siebie odrywał.|He grumbles every time. As if he were tearing it off himself.
+179|Przyniósł pan! Chwileczkę, rozmieszam. O, już.|You brought it! Wait, let me stir it. There.
+180|Wie pan co, niech pan sam pomaluje. Ręce mi dziś drżą. Wydaje mi się, że drzwi się denerwują.|You know what, you paint it. My hands are shaking today. I think the door is nervous.
+181|Mak.|A poppy.
+182|To się nazywało mak.|It was called a poppy.
+183|Namalował mi go mąż. Młynarz. Poszedł do młyna po mąkę i powiedział: „Zaraz wracam”.|My husband painted it for me. The miller. He went to the mill for flour and said, "I won't be long."
+184|Dawno poszedł?|Has he been gone long?
+185|Dawno|A long time
+186|Czeka na mąkę|He's waiting for the flour
+187|Znajdę go|I'll find him
+188|Tak. Mój chleb smakuje już inaczej.|Yes. My bread doesn't taste the same any more.
+189|On zawsze czeka do ostatniego worka. To on. Na pewno on.|He always waits for the last sack. That's him. That's him all right.
+190|Proszę mu powiedzieć, że drzwi pomalowane. Zrozumie. Mam nadzieję, że zrozumie.|Tell him the door is painted. He'll understand. I hope he'll understand.
+191|Mak… Przepraszam. O co pan pytał?|A poppy… I'm sorry. What did you ask?
+192|Chciał pan czegoś?|Did you want something?
+193|Jakie było niebo?|What was the sky like?
+194|Niebo? Jak skórka chleba, jeśli patrzeć wieczorem. A rano jak mąka. Nie. Mąka była biała, a niebo nie.|The sky? Like the crust on a loaf, if you looked in the evening. And in the morning like flour. No. Flour was white, and the sky wasn't.
+195|Przeszłam dziś obok drzwi i je poznałam. Wyobraża pan sobie?|I walked past the door today and I knew it was mine. Can you imagine?
+196|Szuka pan pędzla? Proszę zapytać Tima przy studni.|Looking for the brush? Ask Tim, by the well.
+197|Hob jest dobry. Zrobił mi zawiasy do drzwi. Albo to nie on.|Hob is a good man. He made the hinges for my door. Or it wasn't him.
+198|Puszczyk trzyma sadzę w piwnicy. Mówi, że tam chłodno. Po co sadzy chłód?|Howlet keeps the soot in his cellar. He says it's cool down there. Why would soot need to be cool?
+199|Chleb jeszcze ciepły. To wiem na pewno.|The bread is still warm. That much I know for certain.
+200|Drzwi z makiem. Czarne linie na białym. Patrzysz dłużej niż trzeba, ale on już się nie zmienia.|The door with the poppy. Black lines on white. You look longer than you need to, but it doesn't change again.
+201|Drzwi piekarni. Farba w stu warstwach. Pod odłażącym brzegiem widać cienką linię. Łodyga? Pęknięcie?|The bakery door. A hundred coats of paint. A thin line shows under the peeling edge. A stem? A crack?
+202|Jesteś cały żelazny czy tylko z wierzchu?|Are you iron all through, or just on the outside?
+203|Nie wiem.|I don't know.
+204|Uczciwie. Zapisuję.|That's honest. I'm writing it down.
+205|Urodziłem się, kiedy wszystko już było takie. Wszyscy mówią: „szkoda, że nie widziałeś nieba”. A jakie ono było?|I was born when it was all like this already. Everyone says, "You should have seen the sky." But what was it like?
+206|No? Jakie?|Well? What was it like?
+207|Jak zimna woda|Like cold water
+208|Jak wielkie milczenie|Like a great silence
+209|Wysokie. Wyższe niż wszystko, co pamiętam|High. Higher than anything I remember
+210|Zimna woda… na górze? I nie spadała? Zapisuję.|Cold water… up there? And it didn't fall down? I'm writing it down.
+211|A jakiego rozmiaru milczenie? Dobra. Piszę „wielkie”.|What size of silence? All right. I'll put "great".
+212|Wyższe niż studnia, gdyby ją odwrócić? Zapisuję.|Higher than the well, if you turned it upside down? I'm writing it down.
+213|Mam już jedenaście odpowiedzi i każda inna. Zapytaj jeszcze Martę, Hoba i babcię Iwę. Mnie mówią „później”.|I've got eleven answers already, and they're all different. Ask Martha, Hob and Granny Iva too. They just tell me "later".
+214|Chcesz jeszcze czegoś?|Do you need anything else?
+215|Wziąłeś pędzel Marty?|Did you take Martha's brush?
+216|Ładny zeszyt|Nice notebook
+217|Zrobił go Lut. Powiedział: „pisz, póki się litery nie skończą”. Pędzel? Jaki pędzel? Nic nie mówiłem o pędzlu!|Lute made it. He said, "Write, while there are still letters left." Brush? What brush? I never said anything about a brush!
+218|Wziąłem. Tylko żeby namalować niebo. Ale przecież nie wiem, jakie.|I took it. Only to paint the sky. But I don't know what it looks like.
+219|A potem przyszedł Hob i powiedział „dawaj”. On jest duży, więc dałem. Jest w kuźni, na wschodzie.|Then Hob came and said, "Give it here." He's big, so I did. He's in the forge, to the east.
+220|Wszyscy troje powiedzieli? Dyktuj. „Jak skórka chleba”. „Nie pamiętam i nie tęsknię”. „Jak mamina chustka”.|All three of them told you? Go on, I'm writing. "Like the crust on a loaf." "Don't remember, don't miss it." "Like my mother's shawl."
+221|I jeszcze twoja. Razem piętnaście. I każda inna.|And yours. That makes fifteen. And they're all different.
+222|Wiesz, co myślę? Może ono naprawdę było codziennie inne. Dlatego się kłócą.|You know what I think? Maybe it really was different every day. That's why they argue.
+223|Szukam teraz słowa, które pasuje do wszystkich piętnastu. Na razie mam tylko „łał”.|Now I'm looking for one word that fits all fifteen. So far I've only got "wow".
+224|Marta, Hob i babcia Iwa. Trzeba ich zapytać, zanim zdążą powiedzieć „później”.|Martha, Hob and Granny Iva. You have to ask before they manage to say "later".
+225|Jak zobaczysz niebo przede mną, zawołaj.|If you see the sky before I do, call me.
+226|Wziąłem. I jeszcze raz wezmę.|I took it. And I'll take it again.
+227|Domaluje się do tego, że sobie przypomni. A za nią wszyscy.|She'll go on painting till she remembers. And then everyone else will.
+228|Chodzisz w żelazie. Powiedz mi, o co była wojna?|You go about in iron. So tell me, what was the war about?
+229|O kolor na sztandarach|The colour on the banners
+230|Oddaj pędzel. To jej drzwi|Give the brush back. It's her door
+231|No właśnie. I ja nie pamiętam. I dobrze mi z tym.|There you are. I don't remember either. And I'm better for it.
+232|Hob długo milczy. Młot w jego ręce sam opada.|Hob says nothing for a long while. The hammer sinks in his hand by itself.
+233|Mój syn był pod niebieskim. A może pod zielonym. Teraz już się nie dowiesz. Może to i lepiej.|My son marched under the blue. Or maybe the green. There's no telling now. Maybe it's for the best.
+234|Jej. Tu masz rację, żelazny.|Hers. You're right about that, iron man.
+235|Zabieraj. Tylko potem nie mów, że nie ostrzegałem.|Take it. Just don't say later that I never warned you.
+236|Stój. Pokaż rękę. Lewą.|Wait. Show me your hand. The left one.
+237|Moja robota. Widzisz ten nit? Takie dawałem tylko straży królowej. Przybocznej.|My work. See that rivet? I only used those for the queen's guard. Her own guard.
+238|Służyłem królowej?|I served the queen?
+239|Rękawica służyła. A ty sam sobie przypominaj. Albo nie przypominaj. Taka moja rada.|The gauntlet did. The rest you'll have to remember yourself. Or don't. That's my advice.
+240|Gdzie mój miecz?|Where is my sword?
+241|Czego chcesz? Gwoździ? Nikomu nie trzeba gwoździ.|What do you want? Nails? Nobody ever needs nails.
+242|No?|Well?
+243|Nie pamiętam. I nie tęsknię.|Don't remember. Don't miss it.
+244|…Powiedz małemu, że się zastanowię.|…Tell the boy I'll think about it.
+245|Teraz to zawiasy. Do drzwi. Dobre żelazo, długo będzie otwierać.|It's hinges now. For doors. Good iron, it'll be opening things for years.
+246|Co tak patrzysz? Powiesz, po co ci on, to przekuję z powrotem. Nie powiesz? No właśnie.|What's that look for? Tell me what you need it for and I'll forge it back. You can't? That's what I thought.
+247|Słyszałem o drzwiach. Podobno sobie przypomniała. I nic. Niebo nie spadło. Na razie.|Heard about the door. They say she remembered. And nothing happened. The sky didn't fall. Yet.
+248|Gwóźdź do gwoździa. Dzień do dnia. Nie przeszkadzaj.|Nail by nail. Day by day. Don't get in my way.
+249|Na kowadle leży zawias. Po zagięciu widać, czym był wcześniej.|There's a hinge on the anvil. From the curve you can tell what it used to be.
+250|Kowadło jest ciepłe. Obok skrzynka gwoździ. Bardzo dużo gwoździ.|The anvil is warm. Beside it is a box of nails. A great many nails.
+251|Dzień dobry, kochanieńki. My się chyba nie znamy? No to się poznamy.|Hello, dear. We haven't met, have we? Well, now we have.
+252|U mnie zawsze nakryte dla dwojga. Nie wiem, dla kogo ta druga filiżanka. Ręka sama stawia.|I always lay the table for two. I don't know who the second cup is for. My hand puts it there by itself.
+253|A nad stawem siedzi sąsiad, Lut. Miły człowiek. Codziennie się poznajemy. I codziennie żartuje o rybach.|There's a neighbour who sits by the pond, Lute. A nice man. We meet for the first time every day. And every day he jokes about the fish.
+254|Jak chustka mojej mamy, kochanieńki. Wkładała ją od święta.|Like my mother's shawl, dear. She wore it on holidays.
+255|Och. Przypomniałam sobie mamę. Poczekaj, posiedzę chwilę.|Oh. I've just remembered my mother. Wait, let me sit a moment.
+256|Znowu żartował o rybach. Ale teraz wiem, że to mój mąż żartuje. To zupełnie inna ryba.|He made the fish joke again. But now I know it's my husband joking. That's a different fish altogether.
+257|Sąsiad powiedział dziś, że mam znajome ręce. Dziwak.|My neighbour told me today that my hands look familiar. Funny man.
+258|Dzień dobry, kochanieńki. My się chyba nie znamy?|Hello, dear. We haven't met, have we?
+259|Cicho. Rybę spłoszysz.|Hush. You'll scare the fish.
+260|Staw jest suchy.|The pond is dry.
+261|To dlatego nie bierze. A ja myślałem, że to przeze mnie.|So that's why they're not biting. And here I thought it was me.
+262|Sąsiadka z tamtego domu nakrywa herbatę dla dwojga. Zaszedłbym, ale głupio. Przecież się nie znamy. Chyba.|The lady in that house lays tea for two. I'd drop in, but it's awkward. We've never met. I think.
+263|Żonaty! Czterdzieści lat! A ja jej codziennie „pani pozwoli, że się przedstawię”. Pewnie myślała, że się zalecam. A ja się zalecałem.|Married! Forty years! And every day I've been saying, "Allow me to introduce myself." She must have thought I was courting her. And I was.
+264|Wiesz, dziś pierwszy się ukłoniłem. Może się zaprzyjaźnimy.|You know, today I said hello first. We might end up friends.
+265|Jak zobaczysz rybę, powiedz, że się nie gniewam.|If you see a fish, tell it I'm not angry.
+266|„Iwa + Lut”. Dąb milczy. Ty też.|"Iva + Lute". The oak says nothing. Neither do you.
+267|„Iwa + Lut”. Litery zarosły korą, ale się trzymają.|"Iva + Lute". Bark has grown over the letters, but they're holding on.
+268|Stary dąb. Na pniu wycięto serce, a w nim litery. Kora prawie je zakryła.|An old oak. There's a heart carved in the trunk, with letters inside. The bark has almost closed over them.
+269|„Iwa + Lut. Na zawsze”.|"Iva + Lute. For ever."
+270|Przyniosłeś coś, kochanieńki? Twarz masz… to znaczy hełm. Taki poważny.|Have you brought something, dear? Your face looks… I mean your helmet. So serious.
+271|Czego stoisz? Mów, póki ryba nie słyszy.|What are you standing there for? Speak up, while the fish can't hear.
+272|Na dębie wycięto „Iwa + Lut”|The oak has "Iva + Lute" carved on it
+273|Przemilczeć|Say nothing
+274|Później|Later
+275|Nic nie mówisz. Jutro poznają się od nowa. Może to wcale nie takie złe.|You say nothing. Tomorrow they'll meet all over again. Maybe that isn't so bad.
+276|Iwa i Lut… Iwa to ja.|Iva and Lute… Iva is me.
+277|Więc to dla niego ta filiżanka.|So that's who the cup is for.
+278|Na zawsze? Tak tam jest napisane?|For ever? Is that what it says?
+279|No, to jestem spóźniony na herbatę. O ładnych… parę lat.|Well then, I'm late for tea. By a good… many years.
+280|Wieczorem usiądą na jednej ławce. W milczeniu. Ale już we dwoje.|This evening they'll sit on the same bench. In silence. But together.
+281|Węgielek merda ogonem. Swoje imię pamięta najmocniej w całej wsi.|Cinder wags his tail. He remembers his name better than anyone in the village.
+282|Pies patrzy na ciebie i czeka.|The dog looks at you and waits.
+283|Węgielek!|Cinder!
+284|Burek!|Rover!
+285|Rycerz!|Knight!
+286|Pies grzecznie się odwraca. To nie jego.|The dog politely turns away. That isn't his.
+287|Pies podskakuje. Węgielek! Obiega cię trzy razy i chyba uznaje, że teraz ty też jesteś jego.|The dog jumps up. Cinder! He runs round you three times and seems to decide that now you're his, too.
+288|Czarny pies. Podchodzi, wącha rękawicę, czeka. Pewnie czeka, aż go zawołają. A jak, nikt nie pamięta.|A black dog. He comes up, sniffs your gauntlet and waits. He must be waiting to be called. But nobody remembers his name.
+289|Stara miska. Na dnie wydrapano: „Węgielek”. Węgla do miski się nie wsypuje. Czyli to imię.|An old bowl. Scratched in the bottom: "Cinder". Nobody puts cinders in a bowl. So it must be a name.
+290|Kamień bez imienia. Kiedyś było tu napisane, kogo pamiętać. Teraz to tylko kamień, który pamięta.|A stone with no name. It once said who to remember. Now it's just a stone that remembers.
+291|Ten kamień jest mniejszy od innych. Wydrapano na nim bęben. Niezdarnie, jakby gwoździem.|This stone is smaller than the others. A drum is scratched on it. Clumsily, as if with a nail.
+292|Daleko stukają pałeczki. Stoisz i nie możesz odejść. Komuś coś obiecałeś.|Far away, drumsticks are tapping. You stand there and can't walk off. You promised someone something.
+293|Mały kamień. Bęben. Już tu byłeś. Nie, byłeś tu już wcześniej.|The small stone. The drum. You've been here already. No, you've been here before that.
+294|Studnia. W wodzie odbija się hełm. Jeden. Na wszelki wypadek czekasz.|The well. A helmet is reflected in the water. Just one. You wait a little, to be sure.
+295|Woda jest zimna. Tim mówi, że na dnie leży kawałek nieba, ale nie pozwala go wyjąć.|The water is cold. Tim says there's a piece of sky at the bottom, but he won't let anyone fish it out.
+296|Drogowskaz. Wszystkie strzałki są puste. Na jednej ktoś napisał kredą: „tam”.|A signpost. All the arms are blank. On one, someone has chalked "that way".
+297|Wóz z sianem. Jedno koło patrzy na północ, jakby miało odjechać.|A hay cart. One wheel points north, as if it had been about to leave.
+298|Stóg siana. Gdy się położysz, pachnie czymś, czego nazwy nie pamiętasz. Czymś krótkim i ciepłym.|A haystack. If you lie down, it smells of something whose name you can't recall. Something short and warm.
+299|Na stole przy oknie stoją dwie filiżanki. Jedna ciepła. Druga zawsze czysta.|Two cups on the table by the window. One is warm. The other is always clean.
+300|Znowu łaziłeś w szare? Tam nic nie ma. Sprawdzałem. Chyba.|Been wandering in the grey again? There's nothing there. I've checked. I think.
+301|To już trzeci rycerz, którego tak tracę. Albo pierwszy. Nie chodź tam.|That's the third knight I've lost that way. Or the first. Don't go in there.
+302|Szare nie jest złe. Po prostu nie wie, że jesteś.|The grey isn't wicked. It just doesn't know you exist.
+303|Jeszcze do pieca byś wlazł. Tam przynajmniej ciepło.|You might as well climb in the stove. At least it's warm in there.
+304|Świat rozsypuje się na kropki. Kropka, jeszcze kropka. Nie pamiętasz, która z nich to ty.|The world crumbles into dots. A dot, and another dot. You can't remember which of them is you.
+305|Porozmawiać z tym, kto cię leczy|Talk to the man who is healing you
+306|Podnieść wiadro|Lift the bucket
+307|Podotykać rzeczy w izbie|Touch things in the hut
+308|Znaleźć Martę. Jej dom stoi na południe od studni|Find Martha. Her house is south of the well
+309|Zapytać Tima przy studni o pędzel|Ask Tim by the well about the brush
+310|Odebrać pędzel Hobowi w kuźni|Get the brush from Hob in the forge
+311|Zanieść pędzel Marcie|Take the brush to Martha
+312|Wziąć sadzę od Puszczyka|Get soot from Howlet
+313|Zejść do piwnicy przez klapę|Go down the hatch into the cellar
+314|Zanieść sadzę Marcie|Take the soot to Martha
+315|Opowiedzieć Puszczykowi o kwiecie|Tell Howlet about the flower
+316|Iść na północ, za bębnem|Go north, towards the drum
+317|Jakie było niebo|What the sky was like
+318|Tim zapisał wszystkie odpowiedzi|Tim has written down all the answers
+319|Zapytać: |Still to ask: 
+320|Martę|Martha
+321|Hoba|Hob
+322|Iwę|Iva
+323|Wrócić do Tima|Go back to Tim
+324|Przekazać odpowiedzi Timowi|Tell Tim the answers
+325|Dwoje nad stawem|Two by the pond
+326|Iwa i Lut znowu są razem|Iva and Lute are together again
+327|Nic nie powiedziałeś|You said nothing
+328|Powiedzieć Iwie albo Lutowi o napisie|Tell Iva or Lute about the carving
+329|Iwa i Lut o czymś zapomnieli. Ktoś musi pamiętać za nich|Iva and Lute have forgotten something. Someone must remember it for them
+330|Pies bez imienia|The dog with no name
+331|Węgielek chodzi za tobą|Cinder is following you
+332|Zawołać psa po imieniu|Call the dog by his name
+333|Dowiedzieć się, jak się wabi|Find out what he is called
