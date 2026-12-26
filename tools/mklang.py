@@ -11,6 +11,12 @@ R2=json.load(open('ru2.json'));L2=[l.rstrip('\n').split('|') for f in('tr2a.txt'
 assert [int(l[0]) for l in L2]==list(range(len(R2))),'порядок 2'
 for l in L2:
     assert len(l)==3,l;o.append((R2[int(l[0])],l[1],l[2]))
+H={x[0] for x in o}
+for l in open('tr3.txt'):
+    l=l.rstrip('\n').split('|')
+    if l==['']:continue
+    assert len(l)==3,l
+    if l[0] not in H:o.append(tuple(l));H.add(l[0])
 b='''// ===== ПЕРЕВОДЫ =====
 // Каждая строка: [русский, польский, английский].
 // Русский текст должен совпадать с текстом в story.js и glava1.js буква в букву.

@@ -7,7 +7,7 @@ const PL={},ditherDot=(x,y,v)=>v>B4[(y&3)*4+(x&3)];
 /* ---------- сохранение ---------- */
 const CH=window.CHAPTER,KEY='krasny-1',KN=window.UZLY[CH],KALL=Object.assign({},...Object.values(window.UZLY)),MUS=window.MUSIC1;Object.assign(PL,window.PLACES);let F={},K=[],place='hut',me={x:44,y:130,d:0,t:0,mv:0},pet={x:0,y:0,d:0,t:0};
 const pack=()=>({v:3,ch:CH,F,K,place,x:Math.round(me.x),y:Math.round(me.y),ts:Date.now()});
-function clean(s){if(!s||typeof s!='object'||typeof s.F!='object'||!s.F||!Array.isArray(s.K))return null;const ch=s.ch===2?2:1,f={};for(const k in s.F)if(/^\w{1,20}$/.test(k)&&Number.isFinite(s.F[k]))f[k]=s.F[k];const o={v:3,ch,F:f,K:[...new Set(s.K)].filter(k=>k in KALL),place:String(s.place).slice(0,12),x:+s.x||0,y:+s.y||0,ts:+s.ts||0};
+function clean(s){if(!s||typeof s!='object'||typeof s.F!='object'||!s.F||!Array.isArray(s.K))return null;const ch=[1,2,3].includes(s.ch)?s.ch:1,f={};for(const k in s.F)if(/^\w{1,20}$/.test(k)&&Number.isFinite(s.F[k]))f[k]=s.F[k];const o={v:3,ch,F:f,K:[...new Set(s.K)].filter(k=>k in KALL),place:String(s.place).slice(0,12),x:+s.x||0,y:+s.y||0,ts:+s.ts||0};
  if(ch!=CH||s.place=='start')return o;if(!(s.place in PL))return null;f.step=cl(f.step|0,0,window.STEPS);const p=PL[s.place];if(!(s.v>=2)&&s.place=='hut'||!(o.x>0&&o.y>-20&&o.x<p.w+5&&o.y<p.h+5))[o.x,o.y]=p.in0;return o}
 const put=(k,o)=>{try{localStorage.setItem(k,JSON.stringify(o));return true}catch{return false}},take=k=>{try{return clean(JSON.parse(localStorage.getItem(k)))}catch{return null}};
 const save=()=>put(KEY,pack()),load=()=>take(KEY);
@@ -78,7 +78,7 @@ function update(dt){
   P().tick?.(dt);const e=P().exit();if(e)run(e)}
  btnAct();
 }
-let aL=null;function btnAct(){const t=near&&!busy?window.HIDEO?.()??tr(near[4]):'';if(t===aL)return;aL=t;$('act').className=t?'':'off';$('act').textContent=t||tr('Действие')}
+let aL=null;function btnAct(){const t=near&&!busy?tr(window.HIDEO?.()??near[4]):'';if(t===aL)return;aL=t;$('act').className=t?'':'off';$('act').textContent=t||tr('Действие')}
 function mover(g,n,X,Y){const s=IMG[n];if(!s)return;g.setTransform(px,0,0,px,X-s.ax*px,Y-s.ay*px);g.drawImage(s.c,0,0)}
 function render(){
  const p=P(),g=wg,W=wc.width,H=wc.height,M=p.m||0;g.setTransform(1,0,0,1,0,0);g.fillStyle=INK;g.fillRect(0,0,W,H);
@@ -90,7 +90,7 @@ function render(){
  for(const[n,x,y]of npcs()){if(n=='dog'){if(!F.dog)L.push([y,'dogsit_'+(Math.sin(clock*5)>0?1:0),x*px,y*px]);continue}const a=me.x-x,b=me.y-y,c=Math.hypot(a,b)<46,d=!c?0:Math.abs(a)>Math.abs(b)*1.2?(a<0?2:3):b<-4?1:0;let X=x,Y=y;L.push([Y,n+'_'+d+'_0',X*px,(Y-(Math.sin(clock*2+x)>.55&&!still?1:0))*px])}
  if(F.dog&&p.pet)L.push([pet.y,pet.m?`dog_${pet.d}_${Math.floor(pet.t)%4}`:'dogsit_'+(Math.sin(clock*6)>0?1:0),Math.round(pet.x*px),Math.round(pet.y*px)]);
  L.push([me.y+.1,`knight_${me.d}_${me.mv?Math.floor(me.t)%4+1:0}`,mx,my]);L.sort((a,b)=>a[0]-b[0]);
- for(const[,n,x,y]of L){if(/^(knight|sych|marta|tim|hob|iva|lut|roman)_/.test(n)){g.setTransform(px,0,0,px,x-DX,y-DY);g.fillStyle=INK;for(let i=-7;i<8;i++)for(let j=-1;j<3;j++)if((i+j)&1&&Math.hypot(i/7.5,(j-.5)/2.2)<1)g.fillRect(i+2,j,1,1)}mover(g,n,x-DX,y-DY)}
+ for(const[,n,x,y]of L){if(/^(knight|sych|marta|tim|hob|iva|lut|roman|monk)_/.test(n)){g.setTransform(px,0,0,px,x-DX,y-DY);g.fillStyle=INK;for(let i=-7;i<8;i++)for(let j=-1;j<3;j++)if((i+j)&1&&Math.hypot(i/7.5,(j-.5)/2.2)<1)g.fillRect(i+2,j,1,1)}mover(g,n,x-DX,y-DY)}
  world();
  p.fx?.(g);
  if(near&&!busy){const y=(near[2]||0)-(/tim|dog|bowl|stone|hatch|bucket|chest|table|letters|chute|grave|sack/.test(near[0])?26:38);mark(g,near[1],Math.round(y+Math.sin(clock*5)*1.5),Math.PI/2,4)}
@@ -117,7 +117,7 @@ async function go(p,x,y,d){window.LEAVE?.();$('fade').className='on';hideD();awa
 const act=()=>{if(busy||!near)return;const k=near[0];run(()=>T[k]())};
 /* ---------- вид от первого лица ---------- */
 let ce=null;const cc=$('cc'),cg=cc.getContext('2d'),BB={};let cn=128;
-function cellSize(){const d=devicePixelRatio||1,s=innerWidth<innerHeight*.8?Math.min(innerWidth,innerHeight-Math.min(210,innerHeight*.34)):Math.min(innerWidth*.6,innerHeight-20),q=Math.max(1,Math.floor(s*d/136));cn=Math.min(190,Math.floor(s*d/q));cc.width=cc.height=cn;cc.style.width=cc.style.height=cn*q/d+'px'}
+function cellSize(){const d=devicePixelRatio||1,s=innerWidth<innerHeight*.8?Math.min(innerWidth,innerHeight-Math.min(262,innerHeight*.40)):Math.min(innerWidth*.6,innerHeight-20),q=Math.max(1,Math.floor(s*d/136));cn=Math.min(190,Math.floor(s*d/q));cc.width=cc.height=cn;cc.style.width=cc.style.height=cn*q/d+'px'}
 function cdraw(){const n=cn,I=cg.createImageData(n,n),D=I.data,W0=ce.D,CM=W0.map,wood=W0.tex=='plank',a=ce.a,fx=Math.sin(a),fy=-Math.cos(a),qx=-fy*.72,qy=fx*.72,ox=ce.x+.5-fx*.36,oy=ce.y+.5-fy*.36,W=n*.86,mid=n*.47+Math.sin(ce.b||0)*2+(ce.shake?Math.sin(clock*40)*ce.shake:0),G=new Float32Array(n*n),Z=new Float32Array(n),lum=(W0.lum||1.05)+Math.sin(clock*9)*.05+Math.sin(clock*23)*.04,fall=d=>Math.max(0,lum*1.15/(1+d*d*(W0.fall||.42))-.03),sol=(x,y)=>(CM[y]?.[x]??'#')=='#';
  for(let i=0;i<n;i++){const k=2*(i+.5)/n-1,rx=fx+qx*k,ry=fy+qy*k;let X=Math.floor(ox),Y=Math.floor(oy),dx=Math.abs(1/rx),dy=Math.abs(1/ry),tx=(rx<0?ox-X:X+1-ox)*dx,ty=(ry<0?oy-Y:Y+1-oy)*dy,s=0,c=0;do{if(tx<ty){tx+=dx;X+=rx<0?-1:1;s=0}else{ty+=dy;Y+=ry<0?-1:1;s=1}}while(!sol(X,Y)&&++c<20);const d=Math.max(.05,s?ty-dy:tx-dx);Z[i]=d;let u=s?ox+d*rx:oy+d*ry;u-=Math.floor(u);const h=W/d,t=mid-h/2,f=fall(d)*(s?1:.62);
   for(let y=0;y<n;y++){let v;if(y>=t&&y<t+h){const w=(y-t)/h;
@@ -127,7 +127,7 @@ function cdraw(){const n=cn,I=cg.createImageData(n,n),D=I.data,W0=ce.D,CM=W0.map
     if(wood)v=y>mid?((wx*4-Math.floor(wx*4))<.08?.05:.42+.35*h2(Math.floor(wx*4),Math.floor(wy*1.2+Math.floor(wx*4)*.37))+(W0.flour?.5*(h2(Math.floor(wx*22),Math.floor(wy*22))>.55):0))*fall(q):(((wy*1.5-Math.floor(wy*1.5))<.26)?.62:.10)*fall(q);
     else v=y>mid?(.25+.5*h2(Math.floor(wx*5),Math.floor(wy*5)))*fall(q):((wx*3-Math.floor(wx*3))<.3?.5:.12)*fall(q)}G[y*n+i]=v}}
  const L=W0.things();
- L.map(([x,y,s,h,w])=>{const rx=x-ox,ry=y-oy;return{s,h,z:rx*fx+ry*fy,k:(rx*qx+ry*qy)/.5184}}).filter(o=>o.z>.35).sort((a,b)=>b.z-a.z).forEach(({s,h,z,k})=>{const B=BB[s],sc=W/z,H=sc*h,w=B?H*B.w/B.h:H*.78,x0=n/2+k/z*n/2-w/2,y0=mid+sc/2-H,f=s[0]=='f'?1.5:fall(z)*(B?1.35:1.25);for(let x=Math.max(0,Math.ceil(x0));x<Math.min(n,x0+w);x++)if(z<Z[x]+.25)for(let y=Math.max(0,Math.ceil(y0));y<Math.min(n,y0+H);y++){const u=(x-x0)/w*2-1,v=(y-y0)/H;let g=-1;
+ L.map(([x,y,s,h,l=0])=>{const rx=x-ox,ry=y-oy;return{s,h,l,z:rx*fx+ry*fy,k:(rx*qx+ry*qy)/.5184}}).filter(o=>o.z>.35).sort((a,b)=>b.z-a.z).forEach(({s,h,l,z,k})=>{const B=BB[s],sc=W/z,H=sc*h,w=B?H*B.w/B.h:H*.78,x0=n/2+k/z*n/2-w/2,y0=mid+sc/2-H-l*sc,yt=mid-sc/2,f=s[0]=='f'?1.5:fall(z)*(B?1.35:1.25);for(let x=Math.max(0,Math.ceil(x0));x<Math.min(n,x0+w);x++)if(z<Z[x]+.25)for(let y=Math.max(0,Math.ceil(l?Math.max(y0,yt):y0));y<Math.min(n,y0+H);y++){const u=(x-x0)/w*2-1,v=(y-y0)/H;let g=-1;
   if(B){const q=B.d[Math.min(B.h-1,v*B.h|0)*B.w+Math.min(B.w-1,(x-x0)/w*B.w|0)];if(q)g=(q-1)/254}
   else if(s=='barrel'){const r=.80+.20*Math.sin(v*3.14),top=(v-.09)/.09;if(v<.18&&Math.hypot(u/.80,top)<1)g=Math.hypot(u/.66,top/.72)<1?.0:.9;else if(v>=.09&&Math.abs(u)<r&&(v<.93||Math.hypot(u/r,(v-.93)/.07)<1)){const e=u/r;g=(.95-.75*ss(-.3,1,e))*(Math.abs(Math.sin(Math.asin(cl(e,-1,1))*5))<.16?.25:1);if(Math.abs(v-.32)<.035||Math.abs(v-.74)<.035)g=.03}if(Math.abs(u)>=r-.05&&g>=0)g=.0}
   else{if(v>.25&&Math.abs(u)<.75)g=v<.45?.95:.05;if(v>.25&&Math.abs(u)>.62&&Math.abs(u)<.75)g=1;if(v<=.25&&Math.abs(u)<.6)g=(Math.abs(u)>.1&&v<.18)?1:.4;if(v>.93&&g>=0)g=1}
@@ -138,9 +138,9 @@ function cdraw(){const n=cn,I=cg.createImageData(n,n),D=I.data,W0=ce.D,CM=W0.map
 function tween(ms,f){return new Promise(r=>{const t0=performance.now(),k=n=>{const p=still?1:Math.min(1,(n-t0)/ms);f(p<.5?2*p*p:1-2*(1-p)*(1-p));p<1?requestAnimationFrame(k):r()};requestAnimationFrame(k)})}
 // D: map, solid (знаки, в которые нельзя войти), things(), step(клетка), look(знак, клетка) -> [подпись, действие]
 const front=()=>[ce.x+[0,1,0,-1][ce.d],ce.y+[-1,0,1,0][ce.d]];
-function ceBtn(){const b=$('ca');if(!ce)return;const[x,y]=front(),l=ce.D.look?.(ce.D.map[y]?.[x]??'#',x+','+y);ce.l=l;b.hidden=!l;if(l)b.textContent=window.HIDEO?.()??tr(l[0])}
+function ceBtn(){const b=$('ca');if(!ce)return;const[x,y]=front(),l=ce.D.look?.(ce.D.map[y]?.[x]??'#',x+','+y);ce.l=l;b.hidden=!l;$('ceg').textContent=tr(ce.D.goal?.()||'');if(l)b.textContent=tr(window.HIDEO?.()??l[0])}
 async function dungeon(D,x,y,d){$('fade').className='on';hideD();await wait(400);cellSize();ce={x,y,d,a:d*Math.PI/2,seen:{},lock:0,D};$('cel').hidden=false;$('goal').hidden=true;music(D.mus||'cellar');ceBtn();cdraw();$('fade').className='';
- const res=await new Promise(done=>{ce.done=done;const q=async f=>{if(!ce||ce.lock)return;ce.lock=1;await f();hideD();if(ce){ce.lock=0;ceBtn()}};ce.q=q;
+ const res=await new Promise(done=>{ce.done=done;const q=async f=>{if(!ce||ce.lock)return;ce.lock=1;ceBtn();await f();hideD();if(ce){ce.lock=0;ceBtn();save()}};ce.q=q;
   const spin=async k=>{const a=ce.a;ce.d=(ce.d+k+4)%4;await tween(210*Math.abs(k),p=>ce.a=a+k*Math.PI/2*p);ce.a=ce.d*Math.PI/2};ce.spin=spin;
   const turn=k=>q(()=>spin(k)),step=()=>q(async()=>{const[nx,ny]=front(),c=D.map[ny]?.[nx]??'#';if(c=='#'||D.solid?.includes(c)){sfx('step',.15);return}const ox=ce.x,oy=ce.y;sfx('step',.4);await tween(300,p=>{ce.x=ox+(nx-ox)*p;ce.y=oy+(ny-oy)*p;ce.b=p*Math.PI});ce.x=nx;ce.y=ny;ce.b=0;await D.step?.(nx+','+ny,c)});
   $('cl').onclick=()=>turn(-1);$('cr').onclick=()=>turn(1);$('cu').onclick=step;$('ca').onclick=()=>{const l=ce?.l;if(l)q(l[1])};ce.turn=turn;ce.step=step;if(D.start)q(D.start)});

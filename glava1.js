@@ -335,7 +335,7 @@ Object.assign(T,{async north(){ // конец главы
   title(['Конец главы 1',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 2, «Мельница»')}.`,[['Глава 2. Мельница',()=>nextChapter(2)],['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);$('fade').className='';await new Promise(()=>{})}
 });
 // погреб Сыча: # стена, цифры бочки, J ниша с сажей
-const CELLAR={map:['#########','#...#..J#','###.#.###','#...#...#','#.###.#.#','#.......#','#########'],tex:'stone',mus:'cellar',
+const CELLAR={map:['#########','#...#..J#','###.#.###','#...#...#','#.###.#.#','#.......#','#########'],tex:'stone',mus:'cellar',goal:()=>'Найти сажу в дальнем углу',
  B:{'3,1':0,'3,3':1,'1,4':2,'3,5':3,'6,5':4,'5,3':5,'6,1':9},
  things(){const L=[];for(const k in this.B){const[x,y]=k.split(',').map(Number),M=this.map;L.push([x+.5+(M[y][x+1]=='#'?.22:M[y][x-1]=='#'?-.22:0),y+.5+(M[y-1][x]=='#'?-.24:.24),'barrel',.62])}if(!ce.jar)L.push([7.5,1.4,'jar',.3]);return L},
  async step(k,c){if(k in this.B&&!ce.seen[k]){ce.seen[k]=1;this.B[k]==9?await T.lastBarrel():await note(T.barrels[this.B[k]])}

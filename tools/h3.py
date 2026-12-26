@@ -81,7 +81,7 @@ with sync_playwright() as p:
     path([(1,8),(1,7),(2,7),(3,7),(4,7),(5,7)]);shot('f1');path([(5,6),(5,5),(5,4),(5,3),(4,3),(3,3)]);face(0);pg.click('#ca');w(300);talk();print(ev('PZ?.id'))
     for k,(hx,hy),(tx,ty) in (('M',(52,18),(48,71)),('L',(90,20),(76,85)),('S',(22,18),(91,63))):tap(hx,hy,tx,ty+4)
     w(500);shot('gear');w(1900);talk();print('ход',ev('[F.gears,JSON.stringify(PZ?.api.S)]'))
-    path([(2,3)]);face(3);pg.click('#ca');w(300);talk({'any':['Обернуться']},n=6);w(1500)
+    path([(2,3)]);face(3);pg.click('#ca');w(300);talk({'any':['Держать и ждать','Обернуться']},n=6);w(1500)
     for _ in range(14):
         w(700);talk({'any':['Держать и ждать','Не оборачиваться']},snap=ev("tr('Кто-то проходит у тебя за спиной.')")[:12])
         if ev("F.lever"):break
@@ -96,7 +96,7 @@ with sync_playwright() as p:
         for i in(a,c):tap(20+i%2*140+60,130+i//2*66+27)
     shot('imya');pg.click('#pzb button:nth-child(2)');w(1300);talk();print('имя',ev('F.name'))
     path([(2,3),(2,4)]);face(3);pg.click('#ca');w(300);talk({'any':['Серая хворь' if MODE=='name' else 'Мак на двери','Отпустить']});print('весы',ev('[F.gave,K.join()]'))
-    path([(2,3),(3,3),(3,2)]);face(0);pg.click('#ca');w(1800);talk({'any':['Остановить камень рукой'] if MODE=='hand' else ['Назвать имя']},n=120,snap=ev("tr('Двести десять. Подвинься, свет загородил.')")[:10]);w(1200);talk();w(600);talk();print('камень',ev('[F.stop,F.step,place,busy]'))
+    path([(2,3),(3,3),(3,2)]);face(0);pg.click('#ca');w(1800);talk({'any':['Остановить камень рукой'] if MODE=='hand' else ['Назвать его по имени']},n=120,snap=ev("tr('Двести десять. Отойди от камня.')")[:10]);w(1200);talk();w(600);talk();print('камень',ev('[F.stop,F.step,place,busy]'))
     shot('y7');use('roman');w(1200);talk();w(2600);talk();print('село',ev('[place,F.step]'));shot('v8');use('marta',snap=ev("tr('Не знаю. Дверь понравилась.')" if MODE=='hand' else "tr('Дверь покрашена.')")[:9]);w(300);talk();print('встреча',ev('[F.step,F.gave,K.join()]'))
     use('hob',{'any':['Прочитать вслух']});use('roman');use('sych');use('tim');ev("F.s3=1");use('tim');use('post',{'any':['Туда']});print('ук',ev('F.sign'))
     use('window');w(1800);print('конец',ev("[F.end,$('card').hidden,$('c3').textContent]"));shot('end')
