@@ -9,11 +9,11 @@ let vc=null,vI=null,beat=-9,bx=0,by=0,ptt=0,marks=[],tail=[];
 // серое над дорогой: видно рядом с собой и там, куда зовёт барабан
 function veil(g){const w=Math.ceil(vw)+2,h=Math.ceil(vh)+2,X0=Math.floor(camx),Y0=Math.floor(camy);if(!vc||vc.width!=w||vc.height!=h){vc=canvas(w,h);vI=vc.getContext('2d').createImageData(w,h)}const D=vI.data,k=clock-beat,op=k<2.3?ss(0,.25,k)*(1-ss(1.5,2.3,k)):0,R0=F.stop?95:35,f=still?0:Math.floor(clock*6)%7,rr=k*62,mx=me.x,my=me.y-9,mdx=(mx+bx)/2,mdy=(my+by)/2;
  for(let y=0,j=0;y<h;y++)for(let x=0;x<w;x++,j+=4){const wx=x+X0,wy=y+Y0,a=Math.hypot(wx-mx,wy-my);let v=ss(R0-8,R0+16,a);if(op>.02){const b=Math.min(Math.hypot(wx-bx,wy-by),Math.hypot(wx-mdx,wy-mdy));v=Math.min(v,1-op*(1-ss(17,33,b)))}if(wy<26)v*=ss(-6,26,wy);
-  let on=0,p=0;if(v>0){const n=RN[((wy+f*11)&127)*64+((wx+f*23)&63)]/255;on=n<v*1.02;p=RN[((wy*3+f*7)&127)*64+((wx*5+f*13)&63)]>130}
+  const m=mist(wx,wy,v,still?0:clock*.35);let on=m!=null?1:0,p=m;
   if(op>.05&&v>.4){const q=Math.abs(Math.hypot(wx-bx,wy-by)-rr);if(q<1.3||Math.abs(q-9)<.8){on=1;p=0}else if(q<4){on=1;p=1}}
   D[j+3]=on?255:0;if(on){D[j]=p?250:40;D[j+1]=p?250:38;D[j+2]=p?250:35}}
  vc.getContext('2d').putImageData(vI,0,0);g.drawImage(vc,X0,Y0)}
-let fg2=null;function yardFog(){if(fg2)return fg2;const W=420,H=430,M=60;fg2=[0,1].map(q=>{const c=canvas(W+2*M,H+2*M),g=c.getContext('2d'),I=g.createImageData(c.width,c.height),D=I.data;for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){const wx=x-M,wy=y-M,n=6*Math.sin(wx*.05)+6*Math.sin(wy*.07+wx*.02),d0=Math.min(wx,W-wx,wy,H-wy)+n,d=wy>330?Math.max(d0,70*ss(48,20,Math.abs(wx-210+n*.5))*ss(434,408,wy)):d0,v=1-ss(8,58,d);if(v>0&&(h2(x*3+q*7,y*5+q)<v*1.02||ditherDot(x,y,v))){const j=(y*c.width+x)*4,p=h2(x+q*31,y*2+q*17)>.52;D[j]=p?250:40;D[j+1]=p?250:38;D[j+2]=p?250:35;D[j+3]=255}}g.putImageData(I,0,0);return c});return fg2}
+let fg2=null;function yardFog(){if(fg2)return fg2;const W=420,H=430,M=60;fg2=[0,1].map(q=>{const c=canvas(W+2*M,H+2*M),g=c.getContext('2d'),I=g.createImageData(c.width,c.height),D=I.data;for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){const wx=x-M,wy=y-M,n=6*Math.sin(wx*.05)+6*Math.sin(wy*.07+wx*.02),d0=Math.min(wx,W-wx,wy,H-wy)+n,d=wy>330?Math.max(d0,70*ss(48,20,Math.abs(wx-210+n*.5))*ss(434,408,wy)):d0,v=1-ss(8,58,d);const p=mist(wx,wy,v,q*.35);if(p!=null){const j=(y*c.width+x)*4;D[j]=p?250:40;D[j+1]=p?250:38;D[j+2]=p?250:35;D[j+3]=255}}g.putImageData(I,0,0);return c});return fg2}
 const tuft=(g,x,y,k)=>{if(k<.55){g.fillRect(x,y,1,2);g.fillRect(x+2,y-1,1,3);g.fillRect(x+4,y,1,2)}else if(k<.8)g.fillRect(x,y,2,1);else{g.fillRect(x,y,3,1);g.fillRect(x+1,y-1,1,1);g.fillRect(x+5,y+2,2,1)}};
 let dusk=null;
 {const V=window.V1=PLACES.village,fx=V.fx;
@@ -21,7 +21,7 @@ PLACES.village={...V,in0:[158,200],way:()=>[330,16],
  props:[...V.props,['sack',122,186,[-5,-4,10,5],()=>F.step<8],['barrow',300,352,[-10,-5,24,8],()=>F.step>=8]],
  npc:()=>[['sych',176,190],...V.npc().filter(n=>n[0]!='dog'||!F.dog),...(F.step>=9?[['roman',306,346]]:F.step==8?[['roman',me.x>330?300:316,358]]:[])],
  use:[['sych',176,194,20,'Дед Сыч'],['sack1',122,190,14,'Мешок',()=>F.step<8],['window',128,176,12,'Окно Сыча',()=>F.step>=9],['door',319,340,12,'Дверь пекарни'],['marta',342,354,19,'Марта'],['roman',306,350,17,'Мельник',()=>F.step>=9],['tim',358,230,18,'Тим'],['hob',498,250,18,'Хоб'],['iva',F2iva,0,18,'Ива'],['lut',392,488,19,'Лют'],['oak',150,416,19,'Старый дуб'],['well',322,226,17,'Колодец'],['post',362,268,13,'Указатель'],['stones',424,104,17,'Камни'],['stone',450,130,13,'Маленький камень'],['hay',248,332,20,'Стог'],...V.use.filter(u=>['dog','bowl','anvil','cart','cottage'].includes(u[0]))],
- fx(g){fx.call(this,g);if(F.step>=8){if(!dusk){dusk=canvas(8,8);const q=dusk.getContext('2d');q.fillStyle=INK;for(let y=0;y<8;y++)for(let x=0;x<8;x++)if(ditherDot(x,y,.16))q.fillRect(x,y,1,1)}g.fillStyle=g.createPattern(dusk,'repeat');g.fillRect(-60,-60,780,700)}},
+ fx(g){fx.call(this,g)},
  exit(){if(Math.abs(me.x-147)<8&&me.y<175.5&&me.y>168&&me.d==1)return()=>{me.y=182;return T.hut()};
   if(me.y<18&&Math.abs(me.x-330)<34)return F.step<1?null:F.step>=8?()=>{me.y=44;return T.norest()}:async()=>{await go('road',150,802,1);if(F.step<2){F.step=2;await note('За последним камнем дороги нет. Есть стук. На каждый удар серое вздрагивает и расступается.')}};
   if(fogAt(me.x,me.y)>.985)return()=>T.fog()}};
@@ -57,7 +57,7 @@ yard:{w:420,h:430,mus:'yard',wind:1,name:'Двор мельницы',quiet:1,in0
  props:[['mill',215,170,[-38,-34,76,34]],['wings',215,170,0],['chute',274,184,[-8,-5,24,8]],['sacks',312,196,[-12,-6,24,9]],['stall',88,176,[-22,-28,44,29]],['signs',112,252,[-20,-14,40,18]],['graves',66,318,[-13,-8,26,11]],['letters',142,330,[-15,-7,30,10]],['apple',350,322,[-4,-3,8,5]],['horse',374,336,0,()=>F.norma>1],['barrow',300,262,[-10,-5,24,8],()=>!F.stop||F.step==7],['pole',188,404,[-4,-3,8,5]],['rocks',330,140,[-9,-4,20,7]],['rocks',60,400,[-9,-4,20,7]],...[[40,110],[370,120],[392,230],[28,230],[300,400],[120,410],[130,110]].map(([x,y],i)=>[i%2?'tree':'tree2',x,y,[-3,-3,7,5]])],
  npc:()=>F.step==7?[['roman',282,230]]:[],
  use:[['mdoor',210,176,15,'Дверь'],['chute',278,190,16,'Жёлоб'],['signs',112,256,22,'Вывески'],['graves',66,322,17,'Камни'],['letters',142,336,18,'Письма'],['stall',88,182,20,'Стойло'],['apple',350,328,17,'Яблоня'],['barrow',300,268,17,'Тачка',()=>!F.stop],['ysacks',312,200,17,'Мешки'],['roman',282,234,19,'Мельник',()=>F.step==7]],
- fx(g){if(!F.stop&&!still)for(let i=0;i<26;i++){const t=(clock*.35+h2(i,4))%1,x=240+t*90*h2(i,5)+Math.sin(clock+i)*4,y=150-t*30+h2(i,6)*60;px1(g,(i&1)?PAP:INK,x,y)}if(!still)ash(g);g.drawImage(yardFog()[Math.floor(clock*5)%2],-60,-60)},
+ fx(g){if(!F.stop&&!still)for(let i=0;i<26;i++){const t=(clock*.35+h2(i,4))%1,x=240+t*90*h2(i,5)+Math.sin(clock+i)*4,y=150-t*30+h2(i,6)*60;px1(g,(i&1)?PAP:INK,x,y)}if(!still)ash(g);g.drawImage(yardFog()[Math.floor(clock*.9)%2],-60,-60)},
  exit(){if(me.y>420)return F.step==7?()=>{me.y=400;return T.home()}:()=>go('road',160,20,0);
   if(Math.abs(me.x-210)<10&&me.y<175&&me.d==1&&F.step>=4&&F.step<7)return()=>{me.y=186;return T.mdoor()};
   if(me.x<16||me.x>404||me.y<84||me.y>404&&Math.abs(me.x-210)>26)return()=>T.yfog()}}

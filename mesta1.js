@@ -35,7 +35,7 @@ window.PLACES={
   exit(){if(me.y>203)return F.step<2?(me.y=194,()=>say('sych','Куда? Сначала ведро. На улице вёдра тяжелее.')):()=>go('village',147,184)}},
  village:{w:660,h:580,mus:'village',wind:1,name:'Село',pet:1,in0:[147,186],pad:[50,44],way:()=>[147,170],
   hit:(x,y)=>Math.hypot((x-420)/53,(y-505)/27)<1||x<2||y<-6||x>658||y>578,
-  fx(g){smoke(g,175,108,40);smoke(g,302,268,46);smoke(g,492,398,30);if(!still)ash(g);g.drawImage(fogs()[Math.floor(clock*5)%2],-60,-60)},
+  fx(g){smoke(g,175,108,40);smoke(g,302,268,46);smoke(g,492,398,30);if(!still)ash(g);g.drawImage(fogs()[Math.floor(clock*.9)%2],-60,-60)},
   ground(g){g.fillStyle=PAP;g.fillRect(0,0,660,580);g.fillStyle=INK;
    for(let y=0;y<580;y++)for(let x=0;x<660;x++){const e=seg(x+6*Math.sin(y*.09)+3*Math.sin(x*.21),y+5*Math.sin(x*.07),PATHS);if(e<0){if(ditherDot(x,y,.09+.14*ss(-5,0,e)+.10*(h2(x>>3,y>>2)>.72)))g.fillRect(x,y,1,1)}else if(e<1.2&&h2(x,y)>.35)g.fillRect(x,y,1,1)}
    for(let i=0;i<900;i++){const x=h2(i,1)*660|0,y=h2(i,2)*580|0;if(seg(x,y,PATHS)<5||Math.hypot((x-420)/52,(y-505)/26)<1)continue;const k=h2(i,3);if(k<.55){g.fillRect(x,y,1,2);g.fillRect(x+2,y-1,1,3);g.fillRect(x+4,y,1,2)}else if(k<.8){g.fillRect(x,y,2,1)}else{g.fillRect(x,y,3,1);g.fillRect(x+1,y-1,1,1);g.fillRect(x+5,y+2,2,1)}}
