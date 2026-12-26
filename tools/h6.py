@@ -20,6 +20,8 @@ with sync_playwright() as p:
                 for i2,x in enumerate(o):
                     if any(ev("a=>tr(a)",q) in x for q in pick.get('any',[])):k=i2
             if snap and snap in t:shot('t_'+str(len(S)));
+            z=ev("k=>{const o=$('opts').children[k];if(!o)return 1;const r=o.getBoundingClientRect(),e=document.elementsFromPoint(r.x+r.width/2,Math.min(innerHeight-2,r.y+r.height/2)),f=$('fade');return e.length&&!(f.className&&!(+$('dlg').style.zIndex>0))&&(e[0]==o||$('dlg').contains(e[0]))?1:e[0]?.id||0}",k)
+            if z!=1:print('НЕ ВИДНО',z,t[:50])
             ev("k=>{const o=$('opts').children[k];if(o)o.click()}",k);w(60)
         print('ДОЛГО',ev("dl?.text"))
     def walk(x,y,lim=26):
