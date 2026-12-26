@@ -4,7 +4,7 @@ PLACES.village={...V,in0:[158,206],way:()=>[330,16],
  props:[...V.props,['barrow',300,352,[-10,-5,24,8]]],
  npc:()=>[...(late()?[]:[['sych',176,190]]),...V.npc().filter(n=>n[0]!='dog'||!F.dog),['roman',306,346]],
  use:[['sych',176,194,20,'Дед Сыч',()=>!late()],['home',147,180,18,'Войти в избу',late],['barrow',300,356,13,'Тачка',()=>!F.hobl],['roman',306,350,18,'Мельник'],...V.use],
- fx(g){fx.call(this,g)},
+ fx(g){fx.call(this,g);},
  exit(){if(Math.abs(me.x-147)<8&&me.y<175.5&&me.y>168&&me.d==1)return()=>{me.y=182;return T.home()};
   if(me.y<18&&Math.abs(me.x-330)<34)return()=>{if(F.step<2||late()){me.y=44;return T.nogo()}return T.toAbbey()};
   if(fogAt(me.x,me.y)>.985)return()=>T.fog()}}}
@@ -25,7 +25,7 @@ abbey:{w:420,h:430,mus:'abbey',wind:1,name:'Монастырь',quiet:1,in0:[210
   ...[[40,220],[30,290],[392,250],[386,300],[60,400],[110,410],[330,400]].map(([x,y],i)=>[i%2?'tree':'tree2',x,y,[-3,-3,7,5]]),['rocks',290,212,[-9,-4,20,7]],['rocks',190,240,0]],
  npc:()=>[['monk',284,258]],
  use:[['slab',215,192,17,'Плита в полу',()=>F.step<4],['down',215,192,19,'Вниз, в красильню',()=>F.step>=4],['bellu',95,268,22,'Колокол'],['bed1',332,216,24,'Грядка'],['bed2',332,260,24,'Грядка'],['bed3',332,304,24,'Грядка'],['monk',284,262,20,'Монах'],['st1',60,339,16,'Статуя'],['st2',378,356,16,'Статуя'],['st3',150,376,16,'Статуя'],['crosses',130,330,18,'Кресты']],
- fx(g){if(!still)ash(g);g.drawImage(yardFog()[Math.floor(clock*.9)%2],-60,-60)},
+ fx(g){if(!still)ash(g);g.drawImage(yardFog()[Math.floor(clock*5)%2],-60,-60)},
  exit(){if(me.y>420)return()=>F.step==6?T.evening():go('village',330,42,0);
   if(me.x<16||me.x>404||me.y>404&&Math.abs(me.x-210)>26)return()=>T.yfog3()}}
 });
