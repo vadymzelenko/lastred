@@ -16,7 +16,7 @@ function veil(g){const w=Math.ceil(vw)+2,h=Math.ceil(vh)+2,X0=Math.floor(camx),Y
 let fg2=null;function yardFog(){if(fg2)return fg2;const W=420,H=430,M=60;fg2=[0,1].map(q=>{const c=canvas(W+2*M,H+2*M),g=c.getContext('2d'),I=g.createImageData(c.width,c.height),D=I.data;for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){const wx=x-M,wy=y-M,n=6*Math.sin(wx*.05)+6*Math.sin(wy*.07+wx*.02),d0=Math.min(wx,W-wx,wy,H-wy)+n,d=wy>330?Math.max(d0,70*ss(48,20,Math.abs(wx-210+n*.5))*ss(434,408,wy)):d0,v=1-ss(8,58,d);if(v>0&&(h2(x*3+q*7,y*5+q)<v*1.02||ditherDot(x,y,v))){const j=(y*c.width+x)*4,p=h2(x+q*31,y*2+q*17)>.52;D[j]=p?250:40;D[j+1]=p?250:38;D[j+2]=p?250:35;D[j+3]=255}}g.putImageData(I,0,0);return c});return fg2}
 const tuft=(g,x,y,k)=>{if(k<.55){g.fillRect(x,y,1,2);g.fillRect(x+2,y-1,1,3);g.fillRect(x+4,y,1,2)}else if(k<.8)g.fillRect(x,y,2,1);else{g.fillRect(x,y,3,1);g.fillRect(x+1,y-1,1,1);g.fillRect(x+5,y+2,2,1)}};
 let dusk=null;
-{const V=PLACES.village,fx=V.fx;
+{const V=window.V1=PLACES.village,fx=V.fx;
 PLACES.village={...V,in0:[158,200],way:()=>[330,16],
  props:[...V.props,['sack',122,186,[-5,-4,10,5],()=>F.step<8],['barrow',300,352,[-10,-5,24,8],()=>F.step>=8]],
  npc:()=>[['sych',176,190],...V.npc().filter(n=>n[0]!='dog'||!F.dog),...(F.step>=9?[['roman',306,346]]:F.step==8?[['roman',me.x>330?300:316,358]]:[])],

@@ -343,7 +343,7 @@ async window(){
   await cut('night',['Старик сидит у свечи. На столе ведро. Он наклоняется к нему, как к другу.','«Дошёл он до мельницы, Степан. Теперь и до нас дойдёт».']);
   F.step=10; save();
   $('fade').className='on'; hideD(); await wait(500); F.end=1; me.x=150; me.y=200; save(); chrome(false);
-  title(['Конец главы 2',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 3, «Красильня». Она ещё пишется.')}`,[['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()],['Начать главу заново',()=>{const s=F;begin({v:3,ch:2,F:keep(s),K:K.filter(k=>k in UZLY[1]),place:'start',x:0,y:0})}]]);
+  title(['Конец главы 2',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 3, «Красильня»')}.`,[['Глава 3. Красильня',()=>nextChapter(3)],['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
   $('fade').className=''; await new Promise(()=>{});
 },
 goal(){

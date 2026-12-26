@@ -20,7 +20,7 @@ async function puzzle(id){
   $('pzt').textContent=tr(Z.t);msg(Z.p);$('pzb').replaceChildren(B('Отойти',()=>{api.save();r(false)}),...(Z.btn?.(api)||[]).map(([t,f])=>B(t,f)),B('Подсказка',()=>{msg(Z.h[Math.min(nh,1)]);if(++nh>1)skip.hidden=false}),skip);
   const at=e=>{const b=c.getBoundingClientRect();return[(e.clientX-b.left)/b.width*W,(e.clientY-b.top)/b.height*H]};
   c.onpointerdown=e=>{if(over)return;e.preventDefault();c.setPointerCapture(e.pointerId);audio();Z.down?.(api,...at(e));dirty=1};c.onpointermove=e=>{if(!over&&c.hasPointerCapture(e.pointerId)){Z.move?.(api,...at(e));dirty=1}};c.onpointerup=c.onpointercancel=e=>{if(over)return;Z.up?.(api,...at(e));api.save();dirty=1};
-  $('pz').hidden=false;fit();addEventListener('resize',fit);api.off=()=>removeEventListener('resize',fit);
+  $('toast').className='';$('pz').hidden=false;fit();addEventListener('resize',fit);api.off=()=>removeEventListener('resize',fit);
   PZ={id,api,fit,key(e){if(e.code=='Escape'){api.save();r(false)}else if(!over){Z.key?.(api,e.code);dirty=1}},draw(dt){api.t+=dt;if(performance.now()-t0>180000)skip.hidden=false;if(!dirty&&!Z.live)return;dirty=0;g.setTransform(api.k,0,0,api.k,0,0);g.fillStyle=INK;g.fillRect(0,0,W,H);Z.draw(api,g,dt)}};
  });
  api.off();PZ=null;$('pz').hidden=true;c.onpointerdown=c.onpointermove=c.onpointerup=null;return res}

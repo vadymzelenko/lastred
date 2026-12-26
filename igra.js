@@ -28,7 +28,7 @@ const IMG={},PF={};
 async function pic(b){const m=new Image();m.src='data:image/png;base64,'+b;await m.decode();return m}
 function canvas(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
 async function art(){
- if(window.BBS){const m=await pic(window.BBS[0]),c=canvas(m.width,m.height),g=c.getContext('2d',{willReadFrequently:true});g.drawImage(m,0,0);for(const n in window.BBS[1]){const[x,y,w,h]=window.BBS[1][n],D=g.getImageData(x,y,w,h).data,d=new Uint8Array(w*h);for(let i=0;i<w*h;i++)d[i]=D[i*4];BB[n]={w,h,d}}}
+ for(const BS of window.BBSS||(window.BBS?[window.BBS]:[])){const m=await pic(BS[0]),c=canvas(m.width,m.height),g=c.getContext('2d',{willReadFrequently:true});g.drawImage(m,0,0);for(const n in BS[1]){const[x,y,w,h]=BS[1][n],D=g.getImageData(x,y,w,h).data,d=new Uint8Array(w*h);for(let i=0;i<w*h;i++)d[i]=D[i*4];BB[n]={w,h,d}}}
  for(const[A,S]of window.ATLASES||[])await atlas(A,S);
  await atlas(ATLAS,SPR);await ports(PORT,128);if(window.PICS)await ports(window.PICS,128)}
 async function atlas(ATLAS,SPR){
@@ -93,14 +93,14 @@ function render(){
  for(const[,n,x,y]of L){if(/^(knight|sych|marta|tim|hob|iva|lut|roman|monk)_/.test(n)){g.setTransform(px,0,0,px,x-DX,y-DY);g.fillStyle=INK;for(let i=-7;i<8;i++)for(let j=-1;j<3;j++)if((i+j)&1&&Math.hypot(i/7.5,(j-.5)/2.2)<1)g.fillRect(i+2,j,1,1)}mover(g,n,x-DX,y-DY)}
  world();
  p.fx?.(g);
- if(near&&!busy){const y=(near[2]||0)-(/tim|dog|bowl|stone|hatch|bucket|chest|table|letters|chute|grave|sack/.test(near[0])?26:38);mark(g,near[1],Math.round(y+Math.sin(clock*5)*1.5),Math.PI/2,4)}
+ if(near&&!busy){const y=(near[2]||0)-(/tim|dog|bowl|stone|hatch|bucket|chest|table|letters|chute|grave|sack|bed|slab/.test(near[0])?26:38);mark(g,near[1],Math.round(y+Math.sin(clock*5)*1.5),Math.PI/2,4)}
  const q=T.goal();if(q&&!busy){let[x,y]=[q[2],q[3]];if(q[1]!=place){[x,y]=P().way?.(q[1])||[0,0]}if(x){const sx=x-camx,sy=y-camy-38,m=12,b=Math.round(Math.sin(clock*4)*2);const on=sx>m&&sx<vw-m&&sy>m&&sy<vh-m;const X=Math.round(cl(sx,m,vw-m)+camx),Y=Math.round(cl(sy,m,vh-m)+camy);if((Math.hypot(me.x-x,me.y-y)>30||!on)&&!(near&&Math.hypot(near[1]-x,near[2]-y)<20)){const a=on?Math.PI/2:Math.atan2(sy-vh/2,sx-vw/2);mark(g,X,Y+(on?b:0),a)}}}
 }
 function mark(g,x,y,a,z=5){for(const[c,r]of[[INK,z+2],[PAP,z]]){g.fillStyle=c;const ca=Math.cos(a),sa=Math.sin(a);for(let j=-8;j<9;j++)for(let i=-8;i<9;i++){const u=i*ca+j*sa,v=-i*sa+j*ca;if(u>-r*.6&&Math.abs(v)<(r-u)*.62&&u<r)g.fillRect(Math.round(x)+i,Math.round(y)+j,1,1)}}}
 function smoke(g,x0,y0,h,c=INK){g.fillStyle=c;for(let i=0;i<h;i++){const q=i/h,x=x0+Math.sin(i*.17-clock*1.2+x0)*(1+q*4)+q*q*12;for(let k=-3;k<4;k++)if(Math.abs(k)<=1+q*3&&h2((i-Math.floor(clock*8))*5+k*3,x0)>.52+q*.42)g.fillRect(Math.round(x+k),y0-i,1,1)}}
 function ash(g,c=INK){g.fillStyle=c;const R=P().m&&place=='hut';for(let i=0;i<34;i++){const x=((h2(i,5)*vw+clock*(4+h2(i,6)*7)-camx)%vw+vw)%vw+camx,y=((h2(i,7)*vh+clock*(6+h2(i,8)*7)-camy)%vh+vh)%vh+camy;if(R&&x>-6&&x<152&&y>6&&y<224)continue;g.fillRect(Math.round(x),Math.round(y),1,1)}}
 /* ---------- диалоги ---------- */
-const NAMES={roman:'Мельник',sych:'Дед Сыч',knight:'Рыцарь',marta:'Марта',tim:'Тим',hob:'Хоб',iva:'Ива',lut:'Лют'},PITCH={roman:105,sych:120,knight:95,marta:260,tim:380,hob:80,iva:220,lut:140};
+const NAMES={monk:'Брат Молчан',krasil:'Красильщик',ilva:'Ильва',girl:'Девочка',roman:'Мельник',sych:'Дед Сыч',knight:'Рыцарь',marta:'Марта',tim:'Тим',hob:'Хоб',iva:'Ива',lut:'Лют'},PITCH={monk:100,krasil:130,ilva:300,girl:420,roman:105,sych:120,knight:95,marta:260,tim:380,hob:80,iva:220,lut:140};
 const KT=Object.keys(KN).length,KC=()=>K.filter(k=>k in KN).length;let PCS=['256px','256px'],pWho=null,pT=0,dl=null;
 function show(who,text,opts,pc){return new Promise(res=>{const d=$('dlg');d.hidden=false;d.className=who||pc?(pc?'cut':''):'note';if(pc&&pWho!=pc)pT=0;$('pc').style.width=$('pc').style.height=PCS[pc?1:0];pWho=pc||who||null;text=tr(text);$('who').textContent=window.HIDE?.(who)??tr(NAMES[who]||'');$('who').hidden=!$('who').textContent;$('opts').replaceChildren();const L=text.length;if(opts)opts=opts.map(o=>window.EAT?EAT(tr(o)):tr(o));dl={text,n:0,L,who,res,opts,done:false,t:performance.now()};if(still)fin()})}
 function fin(){if(!dl||dl.done)return;dl.done=true;$('txt').textContent=dl.text;const d=dl;$('opts').replaceChildren(...(d.opts||['Дальше']).map((t,i)=>{const b=document.createElement('button');b.textContent=tr(t);if(!d.opts)b.className='main';b.onclick=e=>{e.stopPropagation();if(dl!==d)return;dl=null;d.res(d.opts?i:0)};return b}))}
@@ -162,7 +162,7 @@ addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)return;key[e.code]=1;cons
  if(ce&&!ce.lock){if(e.code=='ArrowLeft'||e.code=='KeyA')ce.turn(-1);if(e.code=='ArrowRight'||e.code=='KeyD')ce.turn(1);if(e.code=='ArrowUp'||e.code=='KeyW')ce.step();if(go&&!e.repeat&&!$('ca').hidden)$('ca').click();return}
  if(!busy&&go&&!e.repeat&&document.activeElement?.tagName!='BUTTON')act();if(!busy&&e.code=='KeyJ')$('knots').click();if(!busy&&e.code=='Escape')$('mn').click()});
 addEventListener('keyup',e=>key[e.code]=0);addEventListener('blur',()=>{for(const k in key)key[k]=0});
-$('knots').onclick=()=>{if(busy)return;busy=true;const li=(b,t,ok)=>{const l=document.createElement('li');if(ok)l.className='ok';if(b){const s=document.createElement('b');s.textContent=b;l.append(s)}l.append(t);return l};
+$('knots').onclick=()=>{if(busy)return;busy=true;$('toast').className='';const li=(b,t,ok)=>{const l=document.createElement('li');if(ok)l.className='ok';if(b){const s=document.createElement('b');s.textContent=b;l.append(s)}l.append(t);return l};
  const g=T.goal();$('jq').replaceChildren(...(g?[li(tr('Главное'),tr(g[0]))]:[]),...T.quests().map(q=>li(tr(q[0]),q[1],q[2])));$('jk').replaceChildren(...[...K].sort((a,b)=>(b in KN)-(a in KN)).map(k=>li('',tr(KALL[k]),1)),...(KC()<KT?[li('',`${tr('Ещё не завязано: ')}${KT-KC()}`)]:[]));$('jr').hidden=false;$('jx').focus()};
 $('jx').onclick=()=>{$('jr').hidden=true;$('jx').blur();busy=false};
 /* ---------- запуск ---------- */
@@ -179,7 +179,7 @@ const inGame=()=>$('card').hidden||!!F.end;
 $('mn').onclick=()=>{if(!busy)openMenu()};$('mx').onclick=()=>{$('menu').hidden=true;busy=mb;if(!$('card').hidden)cardF?.()};
 function sound0(){$('so').textContent=tr('Звук')+': '+tr(mute?'Выключен':'Включён').toLowerCase()}
 $('so').onclick=()=>{mute=!mute;try{localStorage.setItem('krasny-mute',mute?1:0)}catch{}audio();if(master)master.gain.value=mute?0:1;sound0()};
-$('ng').onclick=()=>{const b=$('ng');if(!b.s){b.s=1;b.textContent=tr('Точно?');return}begin(CH>1?{v:3,ch:CH,F:keep(F),K:K.filter(k=>k in UZLY[1]),place:'start',x:0,y:0}:null)};
+$('ng').onclick=()=>{const b=$('ng');if(!b.s){b.s=1;b.textContent=tr('Точно?');return}begin(CH>1?{v:3,ch:CH,F:keep(F),K:K.filter(k=>Object.keys(UZLY).some(n=>n<CH&&k in UZLY[n])),place:'start',x:0,y:0}:null)};
 function desc(s){const o=F;F=s.F;let g='';if(s.ch==CH)try{g=T.goal()?.[0]||''}catch{}F=o;const N=Object.keys(UZLY[s.ch]);const d=s.ts?new Date(s.ts).toLocaleString(LANG,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';return`${[tr('Глава '+s.ch),PL[s.place]?.name&&s.ch==CH?tr(PL[s.place].name):'',`${tr('Узелки').toLowerCase()} ${s.K.filter(k=>N.includes(k)).length}/${N.length}`,d].filter(Boolean).join(', ')}. ${g?tr(g):''}`}
 function slots(){const row=(t,k,own)=>{const s=take(k),e=document.createElement('div');e.className='sl';const b=document.createElement('b');b.textContent=t;const m=document.createElement('small');m.textContent=s?desc(s):tr('Пусто');const r=document.createElement('div');r.className='row';
   const B=(t,f,sure)=>{const q=document.createElement('button');q.textContent=tr(t);q.onclick=()=>{if(sure&&!q.s){q.s=1;q.textContent=tr('Точно?');return}f(q)};r.append(q)};

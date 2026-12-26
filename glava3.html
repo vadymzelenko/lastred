@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Последний красный, глава 3</title>
+<meta name="claude:search" content="Третья глава игры «Последний красный»: сгоревший монастырь, монах, который молчит, и подземная красильня, где цвета узнают на ощупь, по запаху и по эху. Пиксельная графика в двух цветах.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="igra.css">
+</head>
+<body>
+<div id="view"><canvas id="world" aria-label="Игровое поле"></canvas></div>
+<div id="goal" hidden></div>
+<div id="deck" hidden><div class="orn"></div><canvas id="pad" width="44" height="44"></canvas><div id="mid"><button id="knots"><canvas id="rope" width="46" height="9"></canvas><span id="kn"></span></button><button id="mn" data-t="Меню">Меню</button></div><button id="act" class="off"></button></div>
+<div id="toast" role="status"></div>
+<div id="cel" hidden><p id="ceg"></p><canvas id="cc"></canvas><div><button id="cl"><svg viewBox="0 0 28 28"><path d="M22 22V12H7M12 6L6 12l6 6"/></svg></button><button id="cu"><svg viewBox="0 0 28 28"><path d="M14 23V6M7 13l7-7 7 7"/></svg></button><button id="cr"><svg viewBox="0 0 28 28" style="transform:scaleX(-1)"><path d="M22 22V12H7M12 6L6 12l6 6"/></svg></button></div><button id="ca" class="main" hidden></button></div>
+<div id="pnt" hidden><canvas id="pcv" width="128" height="128"></canvas><p id="ptx"></p></div>
+<div id="dlg" hidden><canvas id="pc" width="128" height="128"></canvas><div class="orn"></div><div id="box"><div id="who"></div><div id="txt" aria-live="polite"></div><div id="opts"></div></div></div>
+<div id="jr" class="scr" hidden><div><div class="hd"><h1 data-t="Узелки">Узелки</h1><button id="jx" class="main" data-t="Закрыть">Закрыть</button></div><h2 data-t="Задания">Задания</h2><ul id="jq"></ul><h2 data-t="Узелки">Узелки</h2><ul id="jk"></ul></div></div>
+<div id="pz" hidden><h2 id="pzt"></h2><canvas id="pzc"></canvas><p id="pzp" role="status"></p><div id="pzb"></div></div>
+<div id="fade"></div>
+<div id="card"><div class="orn"></div><section><h1><span id="c1"></span><br><span id="c2"></span></h1><p id="c3"></p><div id="cb"></div><div id="cl2"></div></section><div class="orn"></div></div>
+<div id="menu" class="scr" hidden><div><div class="hd"><h1 data-t="Меню">Меню</h1><button id="mx" class="main" data-t="Закрыть">Закрыть</button></div>
+<div class="row"><button id="so"></button><button id="ng" data-t="Начать главу заново"></button></div>
+<h2 data-t="Язык">Язык</h2><div class="row" id="lg"></div>
+<h2 data-t="Сохранения">Сохранения</h2><p data-t="Игра сохраняется сама после каждого разговора и перехода. Ячейки нужны, чтобы вернуться к своему выбору."></p><div id="sls"></div>
+<h2 data-t="Код сохранения">Код сохранения</h2><p data-t="Код переносит игру на другой телефон или компьютер. Скопируй его там, где играл, и вставь там, где хочешь продолжить."></p><button id="cpy" data-t="Скопировать код"></button><textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea><button id="cgo" data-t="Загрузить по коду"></button><p id="cer" role="status"></p></div></div>
+<script src="lang.js"></script>
+<script src="uzly.js"></script>
+<script src="zadaniya.js"></script>
+<script src="art1.js"></script>
+<script src="art2.js"></script>
+<script src="art3.js"></script>
+<script src="glava3.js"></script>
+<script src="mesta1.js"></script>
+<script src="mesta2.js"></script>
+<script src="mesta3.js"></script>
+<script src="igra.js"></script>
+<script src="zagadki.js"></script>
+<script src="zagadki3.js"></script>
+<script src="start.js"></script>
+</body>
+</html>

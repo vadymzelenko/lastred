@@ -33,8 +33,8 @@ static f m_door(V p,int*o){f d=1e9;int id=0,m;U(p.y+.02f*fbm(p.x*4,p.z*4),SNOW);
  {f k=box(sub(p,v(0,1.9f,-1.0f)),v(5,2.2f,.25f),0);U(k,HOUSE);}
  {V q=sub(p,v(.0f,1.18f,-.74f));f k=box(q,v(.80f,1.16f,.06f),.02f);if(k<d){d=k;id=PLATE;GU=q.x;GV=q.y;}f fr=box(q,v(.98f,1.32f,.12f),.02f);fr=fmaxf(fr,-box(q,v(.80f,1.18f,.5f),0));U(fr,WOOD);U(box(sub(p,v(0,.06f,-.35f)),v(1.15f,.09f,.38f),.02f),STONE);}
  {V q=sub(p,v(2.15f,1.5f,-.74f));U(box(q,v(.46f,.46f,.05f),0),LIT);f b=box(q,v(.56f,.56f,.09f),.01f);b=fmaxf(b,-fmaxf(fabsf(fabsf(q.x)-.23f)-.19f,fabsf(fabsf(q.y)-.23f)-.19f));U(b,WOOD);}
- {V k=sub(p,v(-1.22f,0,.55f));k=ry(k,-.72f);k=rx(k,.03f*sinf(T));f b=body(mul(k,1/1.42f),7,0,0,&m)*1.42f;U(b,m);}
- {V k=sub(p,v(1.15f,0,.55f));k=ry(k,.66f+.04f*sinf(T));f b=body(mul(k,1/1.36f),2,0,0,&m)*1.36f;if(b<d){d=b;id=m;if(m==PAT){GU=atan2f(k.x,k.z)*3;GV=k.y*3.6f;GK=1;}}}
+ {V k=sub(p,v(-1.22f,0,.55f));k=ry(k,.55f);k=rx(k,.03f*sinf(T));f b=body(mul(k,1/1.42f),7,0,0,&m)*1.42f;U(b,m);}
+ {V k=sub(p,v(1.15f,0,.55f));k=ry(k,-.55f+.04f*sinf(T));f b=body(mul(k,1/1.36f),2,0,0,&m)*1.36f;if(b<d){d=b;id=m;if(m==PAT){GU=atan2f(k.x,k.z)*3;GV=k.y*3.6f;GK=1;}}}
  {V k=sub(p,v(-2.6f,0,.35f));U(sack(k,1.15f,.12f),BEARD);U(tie(k,1.15f,.12f),DARK);}
  *o=id;return d;}
 static f m_night(V p,int*o){f d=1e9;int id=0,m;U((p.y-.08f*fbm(p.x*.9f,p.z*.9f))*.8f,GROUND);
