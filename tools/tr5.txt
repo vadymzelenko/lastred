@@ -1,8 +1,8 @@
 Глава 4|Rozdział 4|Chapter 4
 Белый лес|Biały Las|The White Forest
-Эдрик|Edryk|Edric
-Мирк|Mirk|Mirk
-Ян|Jan|Jan
+Вайд|Urzet|Woad
+Рдян|Rumian|Rudd
+Шафран|Szafran|Saffron
 Лесоруб|Drwal|Woodcutter
 Мальчик|Chłopiec|The boy
 Человек|Człowiek|A man
@@ -31,18 +31,18 @@
 Возьмите корку в дорогу. Если заблудитесь, она хотя бы пахнет домом.|Proszę wziąć skórkę na drogę. Jeśli pan zabłądzi, przynajmniej pachnie domem.|Take a crust for the road. If you get lost, at least it smells of home.
 Дверь с маком. Краска высохла. Кто-то обвёл рисунок пальцем.|Drzwi z makiem. Farba wyschła. Ktoś obwiódł rysunek palcem.|The door with the poppy. The paint has dried. Someone has traced the drawing with a finger.
 Ты идёшь в лес, где нет теней? Возьми мою. Она утром большая.|Idziesz do lasu, gdzie nie ma cieni? Weź mój. Rano jest duży.|You're going to the forest with no shadows? Take mine. It's big in the morning.
-Тим встаёт так, чтобы его тень легла тебе на плащ. Потом осторожно отходит.|Tim staje tak, żeby jego cień padł na twój płaszcz. Potem ostrożnie się odsuwa.|Tim stands so that his shadow falls on your cloak. Then he carefully steps away.
+Азур встаёт так, чтобы его тень легла тебе на плащ. Потом осторожно отходит.|Lazur staje tak, żeby jego cień padł na twój płaszcz. Potem ostrożnie się odsuwa.|Azure stands so that his shadow falls on your cloak. Then he carefully steps away.
 Тень вернёшь, когда придёшь. Я пока похожу без неё.|Cień oddasz, jak wrócisz. Na razie pochodzę bez niego.|Give the shadow back when you return. I'll manage without it for now.
 Он вошёл и сказал: «Я дома». А я сказал: «Вижу».|Wszedł i powiedział: „Jestem w domu”. A ja powiedziałem: „Widzę”.|He came in and said, “I'm home.” And I said, “I see that.”
 Больше мы ничего не говорили. Сидели до вечера. Спасибо тебе.|Nic więcej nie mówiliśmy. Siedzieliśmy do wieczora. Dziękuję ci.|We said nothing more. We sat until evening. Thank you.
 Теперь в кузнице два молота. Соседи жалуются. Пусть.|Teraz w kuźni są dwa młoty. Sąsiedzi się skarżą. Niech im będzie.|There are two hammers in the forge now. The neighbours complain. Let them.
 Я видел твоего сына. Он жив. Он ходит кругами в Белом лесу и думает, что идёт домой.|Widziałem twojego syna. Żyje. Chodzi w kółko po Białym Lesie i myśli, że idzie do domu.|I saw your son. He is alive. He is walking in circles in the White Forest and thinks he is going home.
-Хоб кладёт молот. Потом долго ищет что-то на полке.|Hob odkłada młot. Potem długo szuka czegoś na półce.|Hob puts down his hammer. Then he spends a long time looking for something on the shelf.
+Кобальт кладёт молот. Потом долго ищет что-то на полке.|Kobalt odkłada młot. Potem długo szuka czegoś na półce.|Cobalt puts down his hammer. Then he spends a long time looking for something on the shelf.
 Вот. Дверная ручка. Я сделал её под левую руку. В селе один левша, и он в том лесу.|Masz. Klamka. Zrobiłem ją pod lewą rękę. We wsi jest jeden leworęczny i jest w tamtym lesie.|Here. A door handle. I made it for the left hand. There is one left-hander in this village, and he is in that forest.
 Дай ему подержать. Рука вспомнит дорогу раньше головы.|Daj mu ją potrzymać. Ręka przypomni sobie drogę szybciej niż głowa.|Let him hold it. The hand will remember the way before the head does.
 Дверь на ночь не запираю. Дует. Ничего, привыкаю.|Nie zamykam drzwi na noc. Wieje. Nic to, przyzwyczajam się.|I don't lock the door at night. There's a draught. Never mind, I'm getting used to it.
 В Белом лесу железо не звенит. Я проверял. Там всё глохнет, кроме барабана.|W Białym Lesie żelazo nie dzwoni. Sprawdzałem. Wszystko tam cichnie oprócz bębna.|Iron doesn't ring in the White Forest. I've tried. Everything goes quiet there except the drum.
-Лют подарил мне пуговицу. Сказал, что это рыба.|Lut podarował mi guzik. Powiedział, że to ryba.|Lute gave me a button. He said it was a fish.
+Бакан подарил мне пуговицу. Сказал, что это рыба.|Bakan podarował mi guzik. Powiedział, że to ryba.|Lac gave me a button. He said it was a fish.
 Мой сосед каждый день здоровается так, будто хочет сказать что-то ещё.|Mój sąsiad codziennie wita się tak, jakby chciał powiedzieć coś jeszcze.|My neighbour greets me every day as if he wants to say something more.
 По льду ходи так: оттолкнулся и едешь, пока не упрёшься. Остановиться посередине нельзя.|Po lodzie chodzi się tak: odpychasz się i jedziesz, aż na coś wpadniesz. W połowie nie da się zatrzymać.|This is how you cross ice: push off and slide until you hit something. You can't stop halfway.
 Колодец. В воде два шлема. Второй уже не прячется.|Studnia. W wodzie dwa hełmy. Drugi już się nie chowa.|The well. Two helmets in the water. The second one no longer hides.
@@ -50,7 +50,7 @@
 Наковальня тёплая. Рядом висит второй фартук.|Kowadło jest ciepłe. Obok wisi drugi fartuch.|The anvil is warm. A second apron hangs beside it.
 Наковальня холодная. Рядом висит второй фартук, поменьше. Он новый.|Kowadło jest zimne. Obok wisi drugi fartuch, mniejszy. Jest nowy.|The anvil is cold. A second, smaller apron hangs beside it. It's new.
 Телега без лошади. Кошка теперь спит в ней не одна.|Wóz bez konia. Kot już nie śpi w nim sam.|A cart without a horse. The cat no longer sleeps in it alone.
-В окне у Ивы две чашки и одна свеча.|W oknie Iwy dwie filiżanki i jedna świeca.|Two cups and one candle in Iva's window.
+В окне у Сиены две чашки и одна свеча.|W oknie Sjeny dwie filiżanki i jedna świeca.|Two cups and one candle in Sienna's window.
 Стог. На нём сидит кукла в шлеме. Кто-то дал ей в руку нитку, и она её держит.|Stóg. Siedzi na nim lalka w hełmie. Ktoś dał jej do ręki nitkę, a ona ją trzyma.|A haystack. A doll in a helmet sits on it. Someone put a thread in its hand, and it is holding on.
 Дверь открыта. Внутри пахнет дымом и луком. Сыч сейчас не там.|Drzwi są otwarte. W środku pachnie dymem i cebulą. Puszczyka teraz tam nie ma.|The door is open. It smells of smoke and onion inside. Howlet isn't there now.
 Сначала нужно поговорить с Сычом.|Najpierw trzeba porozmawiać z Puszczykiem.|First you need to talk to Howlet.
@@ -59,7 +59,7 @@
 Ты привязываешь верёвку к первой берёзе.|Przywiązujesz linę do pierwszej brzozy.|You tie the rope to the first birch.
 Где-то впереди стучит барабан.|Gdzieś przed tobą bije bęben.|Somewhere ahead, a drum is beating.
 Твоя верёвка. Узел крепкий. Другой конец у тебя на поясе.|Twoja lina. Węzeł jest mocny. Drugi koniec masz przy pasie.|Your rope. The knot is firm. The other end is at your belt.
-Верёвка натянута в сторону села. По ней ушёл Ян.|Lina jest napięta w stronę wsi. Po niej odszedł Jan.|The rope is stretched toward the village. Jan followed it home.
+Верёвка натянута в сторону села. По ней ушёл Шафран.|Lina jest napięta w stronę wsi. Po niej odszedł Szafran.|The rope is stretched toward the village. Saffron followed it home.
 Берёза на краю леса.|Brzoza na skraju lasu.|A birch at the edge of the forest.
 Отец не ругался. Он показал на дверь и сказал: «Проверь». Я проверил. Ручка моя.|Ojciec się nie gniewał. Wskazał drzwi i powiedział: „Sprawdź”. Sprawdziłem. Klamka jest moja.|Father wasn't angry. He pointed at the door and said, “Check it.” I did. The handle is mine.
 Я до сих пор хожу вокруг стола. Отец говорит, пройдёт.|Wciąż chodzę wokół stołu. Ojciec mówi, że przejdzie.|I still walk around the table. Father says it will pass.
@@ -73,19 +73,19 @@
 Дать ему дверную ручку|Dać mu klamkę|Give him the door handle
 Отдать ему свою верёвку|Oddać mu swoją linę|Give him your rope
 Ещё один поворот, и будет наша кузница.|Jeszcze jeden zakręt i będzie nasza kuźnia.|One more turn, and there will be our forge.
-Может быть, Хоб знает, как остановить сына.|Może Hob wie, jak zatrzymać syna.|Maybe Hob knows how to stop his son.
-Ян берёт ручку левой рукой. Она ложится точно в ладонь.|Jan bierze klamkę lewą ręką. Pasuje idealnie do dłoni.|Jan takes the handle in his left hand. It fits his palm exactly.
+Может быть, Кобальт знает, как остановить сына.|Może Kobalt wie, jak zatrzymać syna.|Maybe Cobalt knows how to stop his son.
+Шафран берёт ручку левой рукой. Она ложится точно в ладонь.|Szafran bierze klamkę lewą ręką. Pasuje idealnie do dłoni.|Saffron takes the handle in his left hand. It fits his palm exactly.
 Такую мог сделать только отец. Он всё ещё ждёт меня.|Taką mógł zrobić tylko ojciec. Wciąż na mnie czeka.|Only my father could have made this. He is still waiting for me.
-Ты отвязываешь верёвку от пояса и кладёшь её Яну в руку.|Odwiązujesz linę od pasa i wkładasz ją Janowi do ręki.|You untie the rope from your belt and place it in Jan's hand.
+Ты отвязываешь верёвку от пояса и кладёшь её Шафрану в руку.|Odwiązujesz linę od pasa i wkładasz ją Szafranowi do ręki.|You untie the rope from your belt and place it in Saffron's hand.
 Она ведёт к Подзолью. Просто не отпускай.|Prowadzi do Popielna. Po prostu nie puszczaj.|It leads to Underash. Just don't let go.
 А ты останешься без верёвки. Я запомню это.|A ty zostaniesz bez liny. Zapamiętam to.|And you'll be left without a rope. I will remember this.
-Ян останавливается. Впервые за много лет. Потом поворачивается и уходит из леса прямо.|Jan się zatrzymuje. Pierwszy raz od wielu lat. Potem odwraca się i wychodzi z lasu prosto przed siebie.|Jan stops. For the first time in many years. Then he turns and walks straight out of the forest.
-Дошёл по следам Яна. Ни разу не свернул. Зато хлеб здесь мягкий.|Doszedłem po śladach Jana. Ani razu nie skręciłem. A chleb tu miękki.|I followed Jan's footprints. Didn't turn once. And the bread here is soft.
+Шафран останавливается. Впервые за много лет. Потом поворачивается и уходит из леса прямо.|Szafran się zatrzymuje. Pierwszy raz od wielu lat. Potem odwraca się i wychodzi z lasu prosto przed siebie.|Saffron stops. For the first time in many years. Then he turns and walks straight out of the forest.
+Дошёл по следам Шафрана. Ни разу не свернул. Зато хлеб здесь мягкий.|Doszedłem po śladach Szafrana. Ani razu nie skręciłem. A chleb tu miękki.|I followed Saffron's footprints. Didn't turn once. And the bread here is soft.
 Лесоруб сидит на пне. Перед ним берёза с пятью зарубками.|Drwal siedzi na pniu. Przed nim brzoza z pięcioma nacięciami.|A woodcutter sits on a stump. In front of him is a birch with five notches.
 Я метил деревья, чтобы не ходить кругами. Потом вышел к своей же зарубке. И так пять раз.|Znaczyłem drzewa, żeby nie chodzić w kółko. Potem wyszedłem na własne nacięcie. I tak pięć razy.|I marked the trees so I wouldn't walk in circles. Then I came upon my own notch. Five times over.
 Тогда я сел. Кто сидит, тот не заблудится.|Wtedy usiadłem. Kto siedzi, ten nie zabłądzi.|So I sat down. A man who sits can't get lost.
 Хочешь пройти лес, иди на барабан. Глаза здесь водят кругами, а звук всегда идёт прямо.|Chcesz przejść las, idź za bębnem. Oczy prowadzą tu w kółko, a dźwięk zawsze idzie prosto.|If you want to get through, follow the drum. Eyes lead you in circles here, but sound always travels straight.
-Ян ушёл домой. Он протоптал дорогу до самого села.|Jan poszedł do domu. Wydeptał drogę aż do wsi.|Jan has gone home. He trod a path all the way to the village.
+Шафран ушёл домой. Он протоптал дорогу до самого села.|Szafran poszedł do domu. Wydeptał drogę aż do wsi.|Saffron has gone home. He trod a path all the way to the village.
 Протоптанная дорога это другое дело. Пойду. Я, кажется, помню запах хлеба.|Wydeptana droga to inna sprawa. Pójdę. Chyba pamiętam zapach chleba.|A trodden path is another matter. I'll go. I think I remember the smell of bread.
 Он встаёт с третьей попытки и уходит, считая шаги.|Wstaje za trzecim razem i odchodzi, licząc kroki.|He gets up on the third try and walks off, counting his steps.
 Звук идёт прямо. Я бы и сам пошёл на него, но один боюсь.|Dźwięk idzie prosto. Sam bym za nim poszedł, ale w pojedynkę się boję.|Sound travels straight. I'd follow it myself, but I'm afraid to go alone.
@@ -100,7 +100,7 @@
 Сова, заяц, лиса, волк и лошадь. Они знают, что ты их видишь, и не уходят.|Sowa, zając, lis, wilk i koń. Wiedzą, że je widzisz, i nie odchodzą.|An owl, a hare, a fox, a wolf and a horse. They know you see them, and they stay.
 Белые кусты на белом снегу. Кажется, оттуда на тебя кто-то смотрит.|Białe krzewy na białym śniegu. Chyba ktoś stamtąd na ciebie patrzy.|White bushes on white snow. Someone seems to be watching you from there.
 Сова, заяц, лиса, волк и лошадь. Зимой всё белое прячется в белом.|Sowa, zając, lis, wilk i koń. Zimą wszystko, co białe, chowa się w bieli.|An owl, a hare, a fox, a wolf and a horse. In winter, all that is white hides in white.
-У лошади на шее бирка «Норма». Она ничего не везёт. Она просто стоит и дышит.|Klacz ma na szyi tabliczkę „Norma”. Niczego nie ciągnie. Po prostu stoi i oddycha.|The horse has a tag on her neck: “Norma”. She isn't pulling anything. She just stands and breathes.
+У лошади на шее бирка «Сепия». Она ничего не везёт. Она просто стоит и дышит.|Klacz ma na szyi tabliczkę „Sepia”. Niczego nie ciągnie. Po prostu stoi i oddycha.|The horse has a tag on her neck: “Sepia”. She isn't pulling anything. She just stands and breathes.
 У лошади на шее пустая бирка. Кто-то уже забыл её имя.|Klacz ma na szyi pustą tabliczkę. Ktoś już zapomniał jej imienia.|The horse has a blank tag on her neck. Someone has already forgotten her name.
 Берёзы стоят так плотно, что между ними не пройти. Стук идёт из дупла большого дерева.|Brzozy stoją tak gęsto, że nie da się przejść. Stukot dochodzi z dziupli wielkiego drzewa.|The birches stand too close to pass between. The beat comes from the hollow of the big tree.
 Дальше столица. Эта дорога подождёт до следующей главы.|Dalej jest stolica. Ta droga poczeka do następnego rozdziału.|The capital lies ahead. That road will wait until the next chapter.
@@ -114,7 +114,7 @@
 Остановись и посмотри на снег. Круги расходятся с той стороны, где стучит барабан. Туда и нужно идти.|Zatrzymaj się i spójrz na śnieg. Kręgi rozchodzą się od strony, gdzie bije bęben. Tam trzeba iść.|Stop and look at the snow. The rings spread from the side where the drum beats. That is the way to go.
 Следы детских сапог ведут к старому кострищу.|Ślady dziecięcych butów prowadzą do starego paleniska.|The prints of a child's boots lead to an old fire pit.
 Здесь кто-то прошёл. Но белые следы на белом снегу не видно.|Ktoś tędy szedł. Ale białych śladów na białym śniegu nie widać.|Someone walked here. But white footprints don't show on white snow.
-Ты распахиваешь плащ. Тень Тима падает на снег, и в ней что-то проступает.|Rozchylasz płaszcz. Cień Tima pada na śnieg i coś się w nim ukazuje.|You open your cloak. Tim's shadow falls on the snow, and something shows through in it.
+Ты распахиваешь плащ. Тень Азура падает на снег, и в ней что-то проступает.|Rozchylasz płaszcz. Cień Lazura pada na śnieg i coś się w nim ukazuje.|You open your cloak. Azure's shadow falls on the snow, and something shows through in it.
 Ты распахиваешь плащ. Под ним темно, и на снегу что-то проступает.|Rozchylasz płaszcz. Pod nim jest ciemno i na śniegu coś się ukazuje.|You open your cloak. It is dark beneath it, and something shows on the snow.
 Маленькие сапоги. Мальчик шёл не спеша и иногда прыгал на одной ноге.|Małe buty. Chłopiec szedł powoli i czasem skakał na jednej nodze.|Small boots. The boy was in no hurry, and now and then he hopped on one foot.
 Круг из камней под снегом. Старое кострище. Чьё оно, непонятно.|Krąg kamieni pod śniegiem. Stare palenisko. Nie wiadomo czyje.|A ring of stones under the snow. An old fire pit. Whose, it's hard to say.
@@ -152,8 +152,8 @@
 Спросить, почему он один|Zapytać, dlaczego jest sam|Ask why he is alone
 Что ещё ты забыл?|Co jeszcze zapomniałeś?|What else did you forget?
 Спрашивай. Я всё помню.|Pytaj. Wszystko pamiętam.|Ask. I remember everything.
-Я Мирк. А ты Эдрик. Это твоё имя.|Jestem Mirk. A ty jesteś Edryk. To twoje imię.|I'm Mirk. And you're Edric. That's your name.
-Эдрик. Имя ложится на место, как рука в перчатку.|Edryk. Imię wraca na miejsce jak dłoń do rękawicy.|Edric. The name slips into place like a hand into a glove.
+Я Рдян. А ты Вайд. Это твоё имя.|Jestem Rumian. A ty jesteś Urzet. To twoje imię.|I'm Rudd. And you're Woad. That's your name.
+Вайд. Имя ложится на место, как рука в перчатку.|Urzet. Imię wraca na miejsce jak dłoń do rękawicy.|Woad. The name slips into place like a hand into a glove.
 Ты нёс меня на плечах через этот лес. Я стучал, а ты шёл в ногу.|Niosłeś mnie na barkach przez ten las. Ja bębniłem, a ty szedłeś w rytm.|You carried me on your shoulders through this forest. I drummed, and you kept step.
 Ты сказал: «Постой здесь, я скоро вернусь». Вот я и стою.|Powiedziałeś: „Postój tu, zaraz wrócę”. No to stoję.|You said, “Wait here, I'll be back soon.” So I'm waiting.
 Ты не помнишь этих слов. Но от них трудно дышать.|Nie pamiętasz tych słów. Ale trudno od nich oddychać.|You don't remember those words. But they make it hard to breathe.
@@ -186,9 +186,9 @@
 Барабан стучит реже.|Bęben bije rzadziej.|The drum beats more slowly.
 На снегу лежат лепестки. Один за другим, как следы.|Na śniegu leżą płatki. Jeden za drugim, jak ślady.|Petals lie on the snow. One after another, like footprints.
 Красные.|Czerwone.|Red.
-Не наступай на них, Эдрик. Они мои.|Nie nadepnij na nie, Edryku. Są moje.|Don't step on them, Edric. They're mine.
+Не наступай на них, Вайд. Они мои.|Nie nadepnij na nie, Urzecie. Są moje.|Don't step on them, Woad. They're mine.
 Лес кончается. За белым полем стоит столица. Ни в одном окне нет огня.|Las się kończy. Za białym polem stoi stolica. W żadnym oknie nie ma światła.|The forest ends. Beyond a white field stands the capital. There is no light in any window.
-Мирк, мы пришли.|Mirku, jesteśmy na miejscu.|Mirk, we're here.
+Рдян, мы пришли.|Rumianie, jesteśmy na miejscu.|Rudd, we're here.
 Барабан молчит. Ты поднимаешь руки к плечам.|Bęben milczy. Podnosisz ręce do ramion.|The drum is silent. You raise your hands to your shoulders.
 На плечах никого нет. Только снег.|Na barkach nikogo nie ma. Tylko śnieg.|There is no one on your shoulders. Only snow.
 Ты оглядываешься. От самого костра идёт одна цепочка следов. Твоя.|Oglądasz się. Od samego ogniska ciągnie się jeden szereg śladów. Twój.|You look back. One line of footprints runs all the way from the campfire. Yours.
@@ -210,12 +210,12 @@
 Перебраться через реку|Przedostań się przez rzekę|Cross the river
 Идти к огоньку|Idź do światełka|Go toward the light
 Поговорить с мальчиком|Porozmawiaj z chłopcem|Talk to the boy
-Нести Мирка к краю леса|Zanieś Mirka na skraj lasu|Carry Mirk to the forest edge
+Нести Рдяна к краю леса|Zanieś Rumiana na skraj lasu|Carry Rudd to the forest edge
 Глава пройдена. Можно закончить дела в селе|Rozdział ukończony. Możesz dokończyć sprawy we wsi|Chapter complete. You can finish things in the village
 Сын кузнеца|Syn kowala|The Smith's Son
-Ян вернулся домой|Jan wrócił do domu|Jan is home
-Отнести Яну дверную ручку|Zanieść Janowi klamkę|Take the door handle to Jan
-Рассказать Хобу о сыне или отдать Яну верёвку|Powiedzieć Hobowi o synu albo oddać Janowi linę|Tell Hob about his son or give Jan the rope
+Шафран вернулся домой|Szafran wrócił do domu|Saffron is home
+Отнести Шафрану дверную ручку|Zanieść Szafranowi klamkę|Take the door handle to Saffron
+Рассказать Кобальту о сыне или отдать Шафрану верёвку|Powiedzieć Kobaltowi o synu albo oddać Szafranowi linę|Tell Cobalt about his son or give Saffron the rope
 Он ушёл по протоптанной дороге|Odszedł wydeptaną drogą|He left by the trodden path
 Сказать лесорубу, что дорога есть|Powiedzieć drwalowi, że jest droga|Tell the woodcutter there is a path
 Он боится идти один|Boi się iść sam|He is afraid to go alone
@@ -292,16 +292,16 @@
 Огонь поднялся.|Ogień się podniósł.|The fire has risen.
 Горят: |Płoną: |Burning: 
 В Белом лесу я ответил барабану, и деревья расступились. Там был мальчик в кивере.|W Białym Lesie odpowiedziałem bębnowi i drzewa się rozstąpiły. Był tam chłopiec w czaku.|In the White Forest I answered the drum, and the trees parted. There was a boy in a shako.
-Ян, сын Хоба, годами шёл домой и не выходил из круга. Теперь он дома.|Jan, syn Hoba, latami szedł do domu i nie wychodził z kręgu. Teraz jest w domu.|Jan, Hob's son, walked home for years and never left the circle. Now he is home.
+Шафран, сын Кобальта, годами шёл домой и не выходил из круга. Теперь он дома.|Szafran, syn Kobalta, latami szedł do domu i nie wychodził z kręgu. Teraz jest w domu.|Saffron, Cobalt's son, walked home for years and never left the circle. Now he is home.
 Белые звери прячутся в белом лесу. Среди них стоит лошадь с биркой на шее.|Białe zwierzęta kryją się w białym lesie. Wśród nich stoi klacz z tabliczką na szyi.|White animals hide in the white forest. Among them stands a horse with a tag on her neck.
 У старого кострища сохла детская варежка. Она закрыла мне три пальца.|Przy starym palenisku schła dziecięca rękawiczka. Zakryła mi trzy palce.|A child's mitten was drying by an old fire pit. It covered three of my fingers.
 Рыцарь подо льдом поднял руку раньше меня. Это не отражение.|Rycerz pod lodem podniósł rękę przede mną. To nie odbicie.|The knight under the ice raised his hand before I did. It is not a reflection.
-Меня зовут Эдрик. Мне сказал об этом мальчик по имени Мирк.|Mam na imię Edryk. Powiedział mi o tym chłopiec imieniem Mirk.|My name is Edric. A boy named Mirk told me.
-Я обещал Мирку нести его на плечах, если он устанет.|Obiecałem Mirkowi, że poniosę go na barkach, jeśli się zmęczy.|I promised Mirk I would carry him on my shoulders if he got tired.
-Дедушка Мирка красил платья и здоровался с вёдрами. Значит, его мама Ильва.|Dziadek Mirka farbował suknie i witał się z wiadrami. Czyli jego mama to Ilwa.|Mirk's grandpa dyed dresses and said hello to buckets. So his mother is Ilva.
-На снегу лежали красные лепестки. Мирк сказал, что они его.|Na śniegu leżały czerwone płatki. Mirk powiedział, że są jego.|Red petals lay on the snow. Mirk said they were his.
-Я нёс Мирка до края леса. На снегу остались следы одного человека.|Niosłem Mirka na skraj lasu. Na śniegu zostały ślady jednego człowieka.|I carried Mirk to the edge of the forest. The snow kept the footprints of one man.
-В лесу был мальчик с барабаном. Его зовут Мирк. Он сказал, что его дедушка здоровается с вёдрами.|W lesie był chłopiec z bębnem. Ma na imię Mirk. Powiedział, że jego dziadek wita się z wiadrami.|There was a boy with a drum in the forest. His name is Mirk. He said his grandpa says hello to buckets.
+Меня зовут Вайд. Мне сказал об этом мальчик по имени Рдян.|Mam na imię Urzet. Powiedział mi o tym chłopiec imieniem Rumian.|My name is Woad. A boy named Rudd told me.
+Я обещал Рдяну нести его на плечах, если он устанет.|Obiecałem Rumianowi, że poniosę go na barkach, jeśli się zmęczy.|I promised Rudd I would carry him on my shoulders if he got tired.
+Дедушка Рдяна красил платья и здоровался с вёдрами. Значит, его мама Марена.|Dziadek Rumiana farbował suknie i witał się z wiadrami. Czyli jego mama to Marzanna.|Rudd's grandpa dyed dresses and said hello to buckets. So his mother is Marena.
+На снегу лежали красные лепестки. Рдян сказал, что они его.|Na śniegu leżały czerwone płatki. Rumian powiedział, że są jego.|Red petals lay on the snow. Rudd said they were his.
+Я нёс Рдяна до края леса. На снегу остались следы одного человека.|Niosłem Rumiana na skraj lasu. Na śniegu zostały ślady jednego człowieka.|I carried Rudd to the edge of the forest. The snow kept the footprints of one man.
+В лесу был мальчик с барабаном. Его зовут Рдян. Он сказал, что его дедушка здоровается с вёдрами.|W lesie był chłopiec z bębnem. Ma na imię Rumian. Powiedział, że jego dziadek wita się z wiadrami.|There was a boy with a drum in the forest. His name is Rudd. He said his grandpa says hello to buckets.
 Сыч долго молчит. Потом садится прямо на перевёрнутое ведро.|Puszczyk długo milczy. Potem siada wprost na odwróconym wiadrze.|Howlet is silent for a long time. Then he sits down on an upturned bucket.
 Это мой внук. Барабан ему сделал я.|To mój wnuk. Ja zrobiłem mu ten bęben.|He is my grandson. I made him that drum.
 Больше сегодня не спрашивай. В столице узнаешь всё сам.|Dziś już nie pytaj. W stolicy sam się wszystkiego dowiesz.|Don't ask me any more today. In the capital you will learn everything yourself.

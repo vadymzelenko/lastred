@@ -1,5 +1,5 @@
 /* общий вид всех глав */
-:root{color-scheme:dark;--p:#fafafa;--i:#282623;--g:#6a6660;--u:2px;--deck:0px;--sb:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:dark;--p:#fafafa;--i:#282623;--g:#6a6660;--u:2px;--st:env(safe-area-inset-top,0px);--pt:0px;--sb:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--i);color:var(--p);font:500 21px/1.32 Alegreya,Georgia,serif;overflow:hidden;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
@@ -10,41 +10,37 @@ button.main,button:active,button[aria-pressed=true]{background:var(--p);color:va
 @media(hover:hover){button:hover{background:var(--p);color:var(--i)}}
 button:focus-visible{outline:3px solid var(--g);outline-offset:5px}
 .orn{height:calc(var(--u)*11);background:var(--orn) center/calc(var(--u)*12) calc(var(--u)*11) repeat-x;image-rendering:pixelated;width:100%}
-h1,h2{font:400 34px/1 "Ruslan Display",Alegreya,serif;margin:0}
+h1,h2{font:800 32px/1 "Alegreya SC",Alegreya,serif;margin:0}
 /* мир */
 #view{position:fixed;inset:0;overflow:hidden}
 #world{touch-action:none}
-#goal{position:fixed;left:12px;top:12px;background:var(--i);box-shadow:0 -3px 0 var(--p),0 3px 0 var(--p),-3px 0 0 var(--p),3px 0 0 var(--p);padding:7px 14px;font-size:19px;line-height:1.2;max-width:min(62vw,440px)}
-#deck{position:fixed;inset:auto 0 0 0;pointer-events:none}
+#goal{position:fixed;left:calc(12px + env(safe-area-inset-left,0px));top:calc(12px + var(--st));background:var(--i);box-shadow:0 -3px 0 var(--p),0 3px 0 var(--p),-3px 0 0 var(--p),3px 0 0 var(--p);padding:7px 14px;font-size:19px;line-height:1.15;max-width:min(calc(100vw - 190px),440px);pointer-events:none}
+/* управление: снизу только карта, круг для ходьбы появляется под пальцем */
+#deck{position:fixed;inset:0;pointer-events:none}
 #deck>.orn{display:none}
-#pad,#act,#mid{pointer-events:auto;position:absolute}
-#pad{left:20px;bottom:calc(20px + var(--sb));touch-action:none;display:none}
-#act{right:20px;bottom:calc(20px + var(--sb));min-width:150px;min-height:62px;text-align:center;font-size:21px;line-height:1.1;display:grid;place-items:center;transition:opacity .12s}
-#act.off{opacity:0;pointer-events:none}
-#mid{right:14px;top:calc(-100vh + 12px);top:calc(-100dvh + 12px);display:flex;gap:10px}
-#mid button{font-size:18px;text-align:center;min-height:44px;padding:5px 12px}
-#rope{display:none}
-@media(pointer:coarse){#pad{display:block}#act{min-width:112px;min-height:96px;max-width:150px}}
-.P #view{inset:48px 0 var(--deck) 0}
-.P #goal{inset:0 0 auto 0;height:48px;max-width:none;box-shadow:none;display:grid;place-items:center;text-align:center;padding:2px 14px;font-size:19px;line-height:1.05}
-.P #deck{height:var(--deck);background:var(--i);pointer-events:auto}
-.P #deck>.orn{display:block}
-.P #pad{display:block;left:14px;bottom:calc(12px + var(--sb))}
-.P #act{right:14px;bottom:calc(var(--sb) + 21px);width:112px;height:112px;min-width:0;max-width:none;padding:6px;font-size:19px}
-.P #act.off{opacity:.28}
-.P #mid{left:calc(14px + var(--pad) + 8px);right:140px;top:auto;bottom:calc(var(--sb) + 21px);height:112px;flex-direction:column;gap:8px}
-.P #mid button{flex:1;padding:2px 4px;min-height:0;font-size:17px;line-height:1.05;display:grid;place-items:center;align-content:center;gap:4px}
-.P #rope{display:block}
-#toast{z-index:3;position:fixed;left:50%;top:70px;transform:translateX(-50%);width:min(90vw,520px);background:var(--p);color:var(--i);padding:10px 16px;box-shadow:0 0 0 3px var(--i);opacity:0;transition:opacity .4s;pointer-events:none;text-align:center;font-size:20px;line-height:1.2}
+#act,#mid{pointer-events:auto;position:absolute}
+#pad{position:absolute;pointer-events:none;opacity:0;transition:opacity .15s}
+#pad.on{opacity:1}#pad.hint{opacity:.75}
+#act{right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(26px + var(--sb));min-width:128px;max-width:190px;min-height:66px;padding:8px 18px;text-align:center;font-size:21px;line-height:1.1;display:grid;place-items:center;background:var(--p);color:var(--i);box-shadow:0 0 0 3px var(--i),0 -6px 0 var(--p),0 6px 0 var(--p),-6px 0 0 var(--p),6px 0 0 var(--p),0 -9px 0 var(--i),0 9px 0 var(--i),-9px 0 0 var(--i),9px 0 0 var(--i);transition:opacity .12s,transform .12s}
+#act:active{transform:translateY(3px)}
+#act.off{opacity:0;pointer-events:none;transform:translateY(8px)}
+#mid{right:calc(14px + env(safe-area-inset-right,0px));top:calc(12px + var(--st));display:flex;gap:8px}
+#mid button{min-height:44px;padding:4px 10px;display:grid;place-items:center;align-content:center;gap:3px;font-size:17px;line-height:1}
+#mn{width:48px}#mn svg{width:24px;height:22px;display:block}
+@media(min-aspect-ratio:4/5){#goal{max-width:min(50vw,440px)}}
+#toast{z-index:3;position:fixed;left:50%;top:calc(84px + var(--st));transform:translateX(-50%);width:min(90vw,520px);background:var(--p);color:var(--i);padding:10px 16px;box-shadow:0 0 0 3px var(--i);opacity:0;transition:opacity .4s;pointer-events:none;text-align:center;font-size:20px;line-height:1.2}
 #toast.on{opacity:1}
 /* разговор */
 #dlg{position:fixed;inset:-1px;background:var(--i);display:grid;grid-template-rows:auto auto minmax(0,1fr);justify-items:center}
 #box{width:100%;max-width:660px;padding:14px 20px calc(18px + var(--sb));display:flex;flex-direction:column;min-height:0;overflow-y:auto}
-#who{font:400 26px/1.1 "Ruslan Display",Alegreya,serif;margin-bottom:6px}
+#who{font:800 25px/1.1 "Alegreya SC",Alegreya,serif;margin-bottom:6px}
 #txt{font-size:24px;min-height:2.7em}
 #opts{display:grid;gap:6px;margin-top:auto;padding-top:10px}
 #opts button{min-height:54px;font-size:22px;line-height:1.15}#opts .main{text-align:center}
-#dlg.note{inset:auto 0 0 0;grid-template-rows:auto minmax(0,1fr);min-height:var(--deck)}
+.P #dlg:not(.note){padding-top:var(--pt);grid-template-rows:auto auto auto minmax(0,1fr)}
+.P #dlg:not(.note)::before{content:"";height:calc(var(--u)*11);background:var(--orn) center/calc(var(--u)*12) calc(var(--u)*11) repeat-x;image-rendering:pixelated;width:100%}
+.P #dlg:not(.note) #box{padding-bottom:calc(18px + var(--sb) + var(--pt)*.35)}
+#dlg.note{inset:auto 0 0 0;grid-template-rows:auto minmax(0,1fr);min-height:150px}
 #dlg.note #pc{display:none}#dlg.note #txt{min-height:2.7em}
 #dlg.note #box{padding-top:10px}
 /* погреб и дверь */
@@ -63,8 +59,9 @@ h1,h2{font:400 34px/1 "Ruslan Display",Alegreya,serif;margin:0}
 .sl{border-top:2px solid var(--g);padding:10px 0}.sl b{display:block}.sl small{display:block;font-size:18px;line-height:1.25;margin-bottom:6px}.sl button{font-size:19px;min-height:44px;padding:5px 12px}
 textarea{width:100%;font:16px/1.3 ui-monospace,Menlo,monospace;color:var(--p);background:var(--i);border:3px solid var(--g);border-radius:0;padding:8px;height:74px;resize:none;margin:8px 0;user-select:text;-webkit-user-select:text}
 #jr ul{list-style:none;padding:0;margin:0}
-#jr li{padding:9px 0 9px 34px;border-top:2px solid var(--g);position:relative}#jr li::before{content:"";position:absolute;left:4px;top:14px;width:14px;height:14px;border:3px solid var(--p);border-radius:50%}
-#jr li.ok::before{background:var(--p)}#jr li b{display:block}
+#jr li{padding:10px 0 10px 40px;position:relative;font-size:20px;line-height:1.25}#jr li::before{content:"";position:absolute;left:0;top:9px;width:26px;height:26px;background:var(--k0) no-repeat;image-rendering:pixelated}
+#jr li+li{border-top:2px dotted var(--g)}#jr li.ok{color:#b9b5ad}#jr li.ok::before{background-image:var(--k1)}#jr li b{display:block;font:800 20px/1.2 "Alegreya SC",Alegreya,serif}
+.kb canvas{margin:0 auto;cursor:pointer}.kb .kt{margin:10px 3px 0;padding:12px 16px;min-height:5.4em;font-size:20px;line-height:1.3;display:grid;place-items:center;text-align:center;text-wrap:balance;box-shadow:0 -3px 0 var(--p),0 3px 0 var(--p),-3px 0 0 var(--p),3px 0 0 var(--p)}
 #card{position:fixed;inset:0;background:var(--i);display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;overflow-y:auto}
 #card>section{display:grid;align-content:center;justify-items:center;gap:16px;padding:20px 24px}
 #card h1{font-size:min(15vw,11vh,76px);line-height:.95}#card p{margin:0;max-width:32ch}
@@ -83,3 +80,6 @@ textarea{width:100%;font:16px/1.3 ui-monospace,Menlo,monospace;color:var(--p);ba
 #pzb:has(button:nth-child(4):not([hidden])) button{flex:1 1 40%}#pz canvas{touch-action:none;cursor:pointer}#pzb{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:min(100% - 14px,520px)}#pzb button{flex:1;text-align:center;min-height:50px;padding:6px 3px;font-size:18px;line-height:1.05}
 @media(min-aspect-ratio:4/5){#pz{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) minmax(250px,34vw);padding:12px 20px;column-gap:18px}#pz canvas{grid-area:1/1/4/2}#pz h2{grid-area:1/2}#pz p{grid-area:2/2}#pzb{grid-area:3/2;flex-direction:column}#pzb button{flex:none}}
 #ca[hidden]{display:block!important;visibility:hidden}
+#txt.ttl{font:800 32px/1.1 "Alegreya SC",Alegreya,serif;padding-top:10px}
+@media(max-width:360px){.P #goal{font-size:16px;padding:6px 10px;max-width:calc(100vw - 166px)}}
+#goal{overflow-wrap:break-word}

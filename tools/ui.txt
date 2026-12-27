@@ -1,9 +1,9 @@
 Дед Сыч|Dziad Puszczyk|Old Howlet
 Рыцарь|Rycerz|Knight
-Тим|Tim|Tim
-Хоб|Hob|Hob
-Ива|Iwa|Iva
-Лют|Lut|Lute
+Азур|Lazur|Azure
+Кобальт|Kobalt|Cobalt
+Сиена|Sjena|Sienna
+Бакан|Bakan|Lac
 Кровать|Łóżko|Bed
 Полка|Półka|Shelf
 Зеркало|Lustro|Mirror
@@ -22,7 +22,7 @@
 Указатель|Drogowskaz|Signpost
 Телега|Wóz|Cart
 Стог|Stóg|Haystack
-Окно Ивы|Okno Iwy|Iva's window
+Окно Сиены|Okno Sjeny|Sienna's window
 Погладить|Pogłaskać|Pet him
 Куда? Сначала ведро. На улице вёдра тяжелее.|Dokąd? Najpierw wiadro. Na dworze wiadra są cięższe.|Where to? The bucket first. Buckets are heavier outside.
 Дальше|Dalej|Next

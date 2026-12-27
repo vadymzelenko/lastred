@@ -20,12 +20,12 @@ let dusk=null;
 PLACES.village={...V,in0:[158,200],way:()=>[330,16],
  props:[...V.props,['sack',122,186,[-5,-4,10,5],()=>F.step<8],['barrow',300,352,[-10,-5,24,8],()=>F.step>=8]],
  npc:()=>[['sych',176,190],...V.npc().filter(n=>n[0]!='dog'||!F.dog),...(F.step>=9?[['roman',306,346]]:F.step==8?[['roman',me.x>330?300:316,358]]:[])],
- use:[['sych',176,194,20,'Дед Сыч'],['sack1',122,190,14,'Мешок',()=>F.step<8],['window',128,176,12,'Окно Сыча',()=>F.step>=9],['door',319,340,12,'Дверь пекарни'],['marta',342,354,19,'Марта'],['roman',306,350,17,'Мельник',()=>F.step>=9],['tim',358,230,18,'Тим'],['hob',498,250,18,'Хоб'],['iva',F2iva,0,18,'Ива'],['lut',392,488,19,'Лют'],['oak',150,416,19,'Старый дуб'],['well',322,226,17,'Колодец'],['post',362,268,13,'Указатель'],['stones',424,104,17,'Камни'],['stone',450,130,13,'Маленький камень'],['hay',248,332,20,'Стог'],...V.use.filter(u=>['dog','bowl','anvil','cart','cottage'].includes(u[0]))],
+ use:[['sych',176,194,20,'Дед Сыч'],['sack1',122,190,14,'Мешок',()=>F.step<8],['window',128,176,12,'Окно Сыча',()=>F.step>=9],['door',319,340,12,'Дверь пекарни'],['marta',342,354,19,'Охра'],['roman',306,350,17,'Мельник',()=>F.step>=9],['tim',358,230,18,'Азур'],['hob',498,250,18,'Кобальт'],['iva',F2iva,0,18,'Сиена'],['lut',392,488,19,'Бакан'],['oak',150,416,19,'Старый дуб'],['well',322,226,17,'Колодец'],['post',362,268,13,'Указатель'],['stones',424,104,17,'Камни'],['stone',450,130,13,'Маленький камень'],['hay',248,332,20,'Стог'],...V.use.filter(u=>['dog','bowl','anvil','cart','cottage'].includes(u[0]))],
  fx(g){fx.call(this,g);},
  exit(){if(Math.abs(me.x-147)<8&&me.y<175.5&&me.y>168&&me.d==1)return()=>{me.y=182;return T.hut()};
   if(me.y<18&&Math.abs(me.x-330)<34)return F.step<1?null:F.step>=8?()=>{me.y=44;return T.norest()}:async()=>{await go('road',150,802,1);if(F.step<2){F.step=2;await note('За последним камнем дороги нет. Есть стук. На каждый удар серое вздрагивает и расступается.')}};
   if(fogAt(me.x,me.y)>.985)return()=>T.fog()}};
-PLACES.village.use=PLACES.village.use.map(u=>u[0]=='iva'?['iva',0,0,18,'Ива']:u)}
+PLACES.village.use=PLACES.village.use.map(u=>u[0]=='iva'?['iva',0,0,18,'Сиена']:u)}
 function F2iva(){}
 Object.assign(PLACES,{
 road:{w:300,h:820,mus:'road',wind:1,name:'Дорога',quiet:1,in0:[150,802],d0:1,pad:[20,0],way:t=>t=='village'?[150,812]:null,flat:[],

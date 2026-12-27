@@ -8,9 +8,9 @@
 Фонарщик|Latarnik|Lamplighter
 Стражник|Strażnik|Guard
 Господин с усами|Pan z wąsami|Man with the moustache
-Соня|Sonia|Sonya
+Мальва|Malwa|Mallow
 Утро. Сыч стоит у дороги с палкой и мешком. Он собрался в путь.|Ranek. Puszczyk stoi przy drodze z kijem i workiem. Wybiera się w drogę.|Morning. Howlet stands by the road with a stick and a sack. He is ready to travel.
-Я обещал рассказать про Мирка. Ему было восемь лет.|Obiecałem opowiedzieć o Mirku. Miał osiem lat.|I promised to tell you about Mirk. He was eight years old.
+Я обещал рассказать про Рдяна. Ему было восемь лет.|Obiecałem opowiedzieć o Rumianie. Miał osiem lat.|I promised to tell you about Rudd. He was eight years old.
 Той зимой он ушёл с войском, барабанщиком. Домой он не вернулся.|Tamtej zimy poszedł z wojskiem jako dobosz. Do domu nie wrócił.|That winter he left with the army as a drummer. He never came home.
 Я нёс его на плечах. Руки это помнят, а я нет.|Niosłem go na barkach. Ręce to pamiętają, a ja nie.|I carried him on my shoulders. My hands remember it. I don't.
 Твоя память осталась во дворце. Королева заперла там всё, что связано с тем днём.|Twoja pamięć została w pałacu. Królowa zamknęła tam wszystko, co wiąże się z tamtym dniem.|Your memory stayed in the palace. The queen locked away everything to do with that day.
@@ -18,7 +18,7 @@
 Спросить про королеву|Zapytać o królową|Ask about the queen
 До столицы два дня. Дорогу через лес ты уже знаешь.|Do stolicy są dwa dni. Drogę przez las już znasz.|It's two days to the capital. You already know the way through the forest.
 На Снежное поле, за столицей. Ноги у меня старые, поэтому выхожу раньше. Там и встретимся.|Na Śnieżne Pole, za stolicą. Mam stare nogi, więc wychodzę wcześniej. Tam się spotkamy.|To the Snowfield, beyond the capital. My legs are old, so I'm leaving early. We'll meet there.
-Ильва не злая. Она закрыла глаза и до сих пор их не открыла. Говори с ней тихо.|Ilwa nie jest zła. Zamknęła oczy i do dziś ich nie otworzyła. Mów do niej cicho.|Ilva is not wicked. She closed her eyes and still hasn't opened them. Speak to her softly.
+Марена не злая. Она закрыла глаза и до сих пор их не открыла. Говори с ней тихо.|Marzanna nie jest zła. Zamknęła oczy i do dziś ich nie otworzyła. Mów do niej cicho.|Marena is not wicked. She closed her eyes and still hasn't opened them. Speak to her softly.
 Главные ворота не открывали с той зимы. Возьми ключ от калитки для красильщиков. Она справа от ворот.|Głównej bramy nie otwierano od tamtej zimy. Weź klucz do furtki farbiarzy. Jest na prawo od bramy.|The main gate hasn't been opened since that winter. Take the key to the dyers' door. It's to the right of the gate.
 Сыч кланяется каждому ведру у двери и уходит на восток.|Puszczyk kłania się każdemu wiadru przy drzwiach i odchodzi na wschód.|Howlet bows to each bucket by the door and walks off east.
 Пора идти.|Czas ruszać.|Time to go.
@@ -31,7 +31,7 @@
 Тот мальчик из леса мой ровесник? Скажи ему, что у меня есть собака. Половина собаки может быть его.|Ten chłopiec z lasu jest w moim wieku? Powiedz mu, że mam psa. Połowa psa może być jego.|Is that boy from the forest my age? Tell him I have a dog. Half of the dog can be his.
 Твой сын ходит кругами в Белом лесу и думает, что идёт домой.|Twój syn chodzi w kółko po Białym Lesie i myśli, że idzie do domu.|Your son is walking in circles in the White Forest and thinks he is going home.
 Я сам за ним схожу. Круг это просто плохо согнутая прямая. Гнуть и разгибать я умею.|Sam po niego pójdę. Koło to po prostu źle wygięta prosta. Giąć i prostować umiem.|I'll fetch him myself. A circle is just a badly bent straight line. Bending and straightening I can do.
-Хоб снимает фартук и берёт с полки дверную ручку под левую руку.|Hob zdejmuje fartuch i bierze z półki klamkę pod lewą rękę.|Hob takes off his apron and picks a left-handed door handle from the shelf.
+Кобальт снимает фартук и берёт с полки дверную ручку под левую руку.|Kobalt zdejmuje fartuch i bierze z półki klamkę pod lewą rękę.|Cobalt takes off his apron and picks a left-handed door handle from the shelf.
 Я взял его за руку и пошёл прямо. Вот и вся работа.|Wziąłem go za rękę i poszedłem prosto. Oto cała robota.|I took him by the hand and walked straight. That was the whole job.
 Сын выковал гвоздь. Кривой. Я прибил им вывеску.|Syn wykuł gwóźdź. Krzywy. Przybiłem nim szyld.|My son forged a nail. A crooked one. I hung the sign with it.
 Королевской страже я делал перчатки. Двенадцать пар. Вернулась одна, и та на тебе.|Robiłem rękawice dla królewskiej straży. Dwanaście par. Wróciła jedna i masz ją na sobie.|I made gauntlets for the royal guard. Twelve pairs. One came back, and you're wearing it.
@@ -44,7 +44,7 @@
 Камни без имён. Кто-то начал выцарапывать на одном первую букву.|Kamienie bez imion. Ktoś zaczął na jednym wydrapywać pierwszą literę.|Stones without names. Someone has begun to scratch a first letter on one of them.
 Наковальня. Рядом лежит новый гвоздь, кривой и очень крепкий.|Kowadło. Obok leży nowy gwóźdź, krzywy i bardzo mocny.|The anvil. A new nail lies beside it, crooked and very strong.
 Телега. Кошек в ней уже четыре.|Wóz. Kotów jest w nim już cztery.|The cart. There are four cats in it now.
-В окне у Ивы горит свет. Рано она сегодня.|W oknie Iwy pali się światło. Wcześnie dziś wstała.|There's a light in Iva's window. She's early today.
+В окне у Сиены горит свет. Рано она сегодня.|W oknie Sjeny pali się światło. Wcześnie dziś wstała.|There's a light in Sienna's window. She's early today.
 Стог. Кукла в шлеме сидит лицом на восток.|Stóg. Lalka w hełmie siedzi twarzą na wschód.|A haystack. The doll in the helmet sits facing east.
 Дорога занимает два дня. Лес остаётся позади. За белым полем стоит городская стена.|Droga zajmuje dwa dni. Las zostaje z tyłu. Za białym polem stoi mur miejski.|The road takes two days. The forest falls behind. Beyond a white field stands the city wall.
 Ворота заперты. Калитка справа открыта, и этого хватает.|Brama jest zamknięta. Furtka po prawej jest otwarta i to wystarczy.|The gate is locked. The small door on the right is open, and that is enough.
@@ -53,7 +53,7 @@
 Столица. Дома целые, окна целые. Посреди улицы накрыт длинный стол.|Stolica. Domy całe, okna całe. Pośrodku ulicy stoi długi nakryty stół.|The capital. The houses are whole, the windows are whole. A long table is laid in the middle of the street.
 Тарелки стоят, стулья отодвинуты. За столом никого.|Talerze stoją, krzesła odsunięte. Przy stole nie ma nikogo.|The plates are set, the chairs pulled back. There is no one at the table.
 Добрый день. Мы, кажется, не знакомы.|Dzień dobry. Chyba się nie znamy.|Good day. I don't believe we've met.
-Я Эдрик. Я ищу дворец.|Jestem Edryk. Szukam pałacu.|I'm Edric. I'm looking for the palace.
+Я Вайд. Я ищу дворец.|Jestem Urzet. Szukam pałacu.|I'm Woad. I'm looking for the palace.
 Очень приятно. Дворец за решёткой, а ключ от неё был у господина с усами. Он живёт в доме со светом в окне.|Bardzo mi miło. Pałac jest za kratą, a klucz do niej miał pan z wąsami. Mieszka w domu, w którym pali się światło.|A pleasure. The palace is behind the iron gate, and the man with the moustache had its key. He lives in the house with a light in the window.
 Он очень вежливый. Мы знакомимся с ним каждое утро.|Jest bardzo uprzejmy. Poznajemy się codziennie rano.|He's very polite. We are introduced every morning.
 Добрый день. Мы, кажется, не знакомы. Господин с усами живёт в доме со светом в окне.|Dzień dobry. Chyba się nie znamy. Pan z wąsami mieszka w domu, w którym pali się światło.|Good day. I don't believe we've met. The man with the moustache lives in the house with a light in the window.
@@ -68,13 +68,13 @@
 Простите за странную просьбу. Мы живём в одном доме, но не помним, кто мы друг другу.|Proszę wybaczyć dziwną prośbę. Mieszkamy w jednym domu, ale nie pamiętamy, kim dla siebie jesteśmy.|Forgive an odd request. We live in one house, but we don't remember what we are to each other.
 У каждого было своё место за столом. Помогите нам сесть правильно.|Każdy miał swoje miejsce przy stole. Proszę nam pomóc usiąść jak trzeba.|Each of us had a place at the table. Help us sit where we belong.
 Пятеро садятся. Мужчина с усами берёт очки и книгу и вдруг начинает читать вслух с того места, где остановился.|Wszyscy siadają. Mężczyzna z wąsami bierze okulary i książkę i nagle zaczyna czytać na głos od miejsca, w którym przerwał.|The five sit down. The man with the moustache takes his glasses and the book and suddenly reads aloud from where he left off.
-Я Соня! А это мой брат. Он всегда проливает суп.|Jestem Sonia! A to mój brat. Zawsze rozlewa zupę.|I'm Sonya! And this is my brother. He always spills the soup.
+Я Мальва! А это мой брат. Он всегда проливает суп.|Jestem Malwa! A to mój brat. Zawsze rozlewa zupę.|I'm Mallow! And this is my brother. He always spills the soup.
 А я папа. Подумать только. Я уже много лет папа.|A ja jestem tatą. Coś takiego. Od wielu lat jestem tatą.|And I'm the dad. Just think. I've been a dad for years.
 Я каждое утро открывал решётку на площадь. Возьмите ключ. Он всё это время лежал в сахарнице.|Codziennie rano otwierałem kratę na plac. Proszę wziąć klucz. Przez cały ten czas leżał w cukiernicy.|I used to open the gate to the square every morning. Take the key. It was in the sugar bowl all this time.
 Давай играть в прятки! Мы раньше играли на всей улице, а потом забыли, кто водит.|Pobawmy się w chowanego! Kiedyś bawiliśmy się na całej ulicy, a potem zapomnieliśmy, kto szuka.|Let's play hide-and-seek! We used to play all along the street, and then we forgot who was seeking.
 Води ты! Я спрячусь три раза: один раз тут и два раза на площади.|Ty szukasz! Schowam się trzy razy: raz tutaj i dwa razy na placu.|You seek! I'll hide three times: once here and twice in the square.
 Считать до десяти|Policzyć do dziesięciu|Count to ten
-Раз, два, три… десять. Соня спряталась. Кажется, где-то торчит бант.|Raz, dwa, trzy… dziesięć. Sonia się schowała. Chyba gdzieś wystaje kokarda.|One, two, three… ten. Sonya is hidden. A bow seems to be sticking out somewhere.
+Раз, два, три… десять. Мальва спряталась. Кажется, где-то торчит бант.|Raz, dwa, trzy… dziesięć. Malwa się schowała. Chyba gdzieś wystaje kokarda.|One, two, three… ten. Mallow is hidden. A bow seems to be sticking out somewhere.
 Теперь водит мой брат. Он считает до ста, потому что умеет только до двадцати.|Teraz szuka mój brat. Liczy do stu, bo umie tylko do dwudziestu.|My brother is seeking now. He's counting to a hundred, because he only knows up to twenty.
 Нашёл! Это потому, что я смеялась.|Znalazłeś! To dlatego, że się śmiałam.|You found me! That's because I was laughing.
 Нашёл! Тут холодно сидеть.|Znalazłeś! Zimno tu siedzieć.|You found me! It's cold sitting here.
@@ -122,7 +122,7 @@
 Во дворце темно и чисто. Кто-то каждый день вытирает здесь пыль.|W pałacu jest ciemno i czysto. Ktoś codziennie ściera tu kurz.|The palace is dark and clean. Someone dusts here every day.
 За спиной слышны шаги. Они останавливаются, когда останавливаешься ты.|Za plecami słychać kroki. Zatrzymują się, gdy ty się zatrzymujesz.|You hear footsteps behind you. They stop when you stop.
 Королева и мальчик с барабаном. На фреске в монастыре его лицо закрасили, а здесь оно целое.|Królowa i chłopiec z bębnem. Na fresku w klasztorze zamalowano mu twarz, a tutaj jest cała.|The queen and a boy with a drum. In the monastery fresco his face was painted over. Here it is untouched.
-Это Мирк. Внизу подпись: «Моему сыну семь лет».|To Mirk. Na dole podpis: „Mój syn ma siedem lat”.|It's Mirk. The caption reads: “My son is seven years old.”
+Это Рдян. Внизу подпись: «Моему сыну семь лет».|To Rumian. Na dole podpis: „Mój syn ma siedem lat”.|It's Rudd. The caption reads: “My son is seven years old.”
 Из окна видно площадь. Люди внизу стоят по одному, на вежливом расстоянии.|Z okna widać plac. Ludzie na dole stoją pojedynczo, w uprzejmej odległości.|The window looks over the square. The people below stand alone, at a polite distance.
 За окном белое поле до самого края. Дальше ничего не нарисовано.|Za oknem białe pole aż po sam skraj. Dalej nic nie narysowano.|Outside is a white field to the very edge. Nothing is drawn beyond it.
 Тяжёлый гобелен закрывает проход. На нём вышита корона. Рядом надпись: «Свет откроет, если тень верна».|Ciężki gobelin zasłania przejście. Wyszyto na nim koronę. Obok napis: „Światło otworzy, jeśli cień jest właściwy”.|A heavy tapestry blocks the way. A crown is embroidered on it. Beside it: “Light will open, if the shadow is true.”
@@ -145,7 +145,7 @@
 Тронный зал. Мальчик в новом кивере не может стоять спокойно. Ты стоишь на одном колене.|Sala tronowa. Chłopiec w nowym czaku nie może ustać spokojnie. Klęczysz na jednym kolanie.|The throne room. A boy in a new shako can't stand still. You are down on one knee.
 Он хочет идти с войском, барабанщиком. Я не смогла его отговорить.|Chce iść z wojskiem jako dobosz. Nie zdołałam go odwieść.|He wants to go with the army as a drummer. I couldn't talk him out of it.
 Я верну его домой. Клянусь.|Sprowadzę go do domu. Przysięgam.|I will bring him home. I swear it.
-Эдрик, а понесёшь меня на плечах, если я устану?|Edryku, poniesiesz mnie na barkach, jeśli się zmęczę?|Edric, will you carry me on your shoulders if I get tired?
+Вайд, а понесёшь меня на плечах, если я устану?|Urzecie, poniesiesz mnie na barkach, jeśli się zmęczę?|Woad, will you carry me on your shoulders if I get tired?
 Снежное поле. Ты несёшь его. Впереди уходят в метель флаги.|Śnieżne Pole. Niesiesz go. Przed wami chorągwie znikają w zamieci.|The Snowfield. You are carrying him. Ahead, the banners vanish into the blizzard.
 Потом впереди закричали. Ты поставил его на снег и сказал: «Постой здесь, я скоро вернусь».|Potem ktoś przed wami krzyknął. Postawiłeś go na śniegu i powiedziałeś: „Postój tu, zaraz wrócę”.|Then there was shouting ahead. You set him down on the snow and said, “Wait here, I'll be back soon.”
 Он не стал стоять. Он испугался, что ты заблудишься в метели, и пошёл за тобой. Он стучал, чтобы ты нашёл дорогу.|Nie stał w miejscu. Bał się, że zgubisz się w zamieci, i poszedł za tobą. Bębnił, żebyś znalazł drogę.|He didn't wait. He was afraid you'd get lost in the blizzard, and he went after you. He drummed so you could find the way.
@@ -183,7 +183,7 @@
 Спросить, зачем она забрала цвета|Zapytać, po co zabrała kolory|Ask why she took the colours
 Я хотела убрать только красный. Закрывала глаза и видела его на снегу.|Chciałam zabrać tylko czerwony. Zamykałam oczy i widziałam go na śniegu.|I only wanted to remove the red. I closed my eyes and saw it on the snow.
 Ушли все, а он остался. Он ушёл в землю там, на поле.|Odeszły wszystkie, a on został. Wsiąkł w ziemię tam, na polu.|All the others left, and it stayed. It went into the earth there, in the field.
-Рассказать о Мирке|Opowiedzieć o Mirku|Tell her about Mirk
+Рассказать о Рдяне|Opowiedzieć o Rumianie|Tell her about Rudd
 Я видел его в лесу. Он стучит, чтобы я не заблудился.|Widziałem go w lesie. Bębni, żebym się nie zgubił.|I saw him in the forest. He drums so I won't get lost.
 Он всегда стучал, когда ему было страшно. А говорил, что репетирует.|Zawsze bębnił, kiedy się bał. A mówił, że ćwiczy.|He always drummed when he was scared. He said he was practising.
 У тебя что-то под перчаткой. Ты всё время её трогаешь.|Masz coś pod rękawicą. Ciągle jej dotykasz.|You have something inside your glove. You keep touching it.
@@ -216,8 +216,8 @@
 Расспросить даму в шляпе|Wypytaj damę w kapeluszu|Question the lady in the hat
 Войти во дворец|Wejdź do pałacu|Enter the palace
 Глава пройдена. Можно закончить дела в городе и селе|Rozdział ukończony. Możesz dokończyć sprawy w mieście i we wsi|Chapter complete. You can finish things in the city and the village
-Хоб сам пошёл за сыном|Hob sam poszedł po syna|Hob went to fetch his son himself
-Рассказать Хобу о сыне|Powiedz Hobowi o synu|Tell Hob about his son
+Кобальт сам пошёл за сыном|Kobalt sam poszedł po syna|Cobalt went to fetch his son himself
+Рассказать Кобальту о сыне|Powiedz Kobaltowi o synu|Tell Cobalt about his son
 Прятки|Chowany|Hide-and-Seek
 Найдено раз: |Znaleziono: |Found: 
 Вывески|Szyldy|Signs
@@ -269,7 +269,7 @@
 Пока это просто клубок проволоки.|Na razie to tylko plątanina drutu.|For now it's just a tangle of wire.
 Коснись человека, чтобы его послушать, потом места за столом. Рассади всех пятерых.|Dotknij osoby, żeby jej posłuchać, potem miejsca przy stole. Posadź całą piątkę.|Tap a person to hear them, then a place at the table. Seat all five.
 Начни с вещей: у кого очки, у кого нитки, у кого маленькая кружка. Коснись места, чтобы рассмотреть.|Zacznij od rzeczy: czyje są okulary, nici, mały kubek. Dotknij miejsca, żeby się przyjrzeć.|Start with the objects: whose are the glasses, the thread, the little mug. Tap a place to look closer.
-Папа с книгой слева, бабушка с нитками сверху. Мальчик и мама внизу рядом, Соня напротив брата.|Tata z książką po lewej, babcia z nićmi u góry. Chłopiec i mama obok siebie na dole, Sonia naprzeciwko brata.|Dad with the book on the left, grandma with the thread at the top. The boy and mum side by side below, Sonya opposite her brother.
+Папа с книгой слева, бабушка с нитками сверху. Мальчик и мама внизу рядом, Мальва напротив брата.|Tata z książką po lewej, babcia z nićmi u góry. Chłopiec i mama obok siebie na dole, Malwa naprzeciwko brata.|Dad with the book on the left, grandma with the thread at the top. The boy and mum side by side below, Mallow opposite her brother.
 Встать всем|Wszyscy wstają|Everyone up
 Все на своих местах.|Wszyscy na swoich miejscach.|Everyone is in their place.
 Кто-то сидит не на своём месте. Им неловко.|Ktoś siedzi nie na swoim miejscu. Czują się niezręcznie.|Someone is in the wrong place. They look uneasy.
@@ -317,13 +317,13 @@
 Семья сидела за одним столом и не знала, что это семья. Теперь знает.|Rodzina siedziała przy jednym stole i nie wiedziała, że jest rodziną. Teraz wie.|A family sat at one table and didn't know it was a family. Now it does.
 Улица в столице снова подписана. Последнюю вывеску сделал я.|Ulica w stolicy znów ma szyldy. Ostatni zrobiłem ja.|A street in the capital has its signs again. I made the last one.
 Всё остановилось в двадцать минут пятого. Теперь часы идут дальше.|Wszystko stanęło dwadzieścia po czwartej. Teraz zegar idzie dalej.|Everything stopped at twenty past four. Now the clock goes on.
-Я играл в прятки с Соней. Когда-то за моим плащом прятался Мирк.|Bawiłem się w chowanego z Sonią. Kiedyś za moim płaszczem chował się Mirk.|I played hide-and-seek with Sonya. Mirk used to hide behind my cloak.
+Я играл в прятки с Мальвой. Когда-то за моим плащом прятался Рдян.|Bawiłem się w chowanego z Malwą. Kiedyś za moim płaszczem chował się Rumian.|I played hide-and-seek with Mallow. Rudd used to hide behind my cloak.
 Кривая железка отбросила тень короны. Важно, с какой стороны смотреть.|Krzywy drut rzucił cień korony. Ważne, z której strony się patrzy.|A bent wire cast the shadow of a crown. It matters which side you look from.
 Рыцарь, который шёл за мной, это моя память. Я повернулся к нему лицом.|Rycerz, który szedł za mną, to moja pamięć. Odwróciłem się do niego twarzą.|The knight who followed me is my memory. I turned to face him.
 Я поклялся королеве вернуть её сына домой.|Przysiągłem królowej sprowadzić jej syna do domu.|I swore to the queen to bring her son home.
-Я велел Мирку ждать, а он пошёл меня искать. На снегу остался барабан.|Kazałem Mirkowi czekać, a on poszedł mnie szukać. Na śniegu został bęben.|I told Mirk to wait, and he went to look for me. The drum stayed on the snow.
+Я велел Рдяну ждать, а он пошёл меня искать. На снегу остался барабан.|Kazałem Rumianowi czekać, a on poszedł mnie szukać. Na śniegu został bęben.|I told Rudd to wait, and he went to look for me. The drum stayed on the snow.
 Цветок на троне почернел в моей руке. Это была только память о нём.|Kwiat na tronie sczerniał w mojej ręce. To była tylko pamięć o nim.|The flower on the throne turned black in my hand. It was only the memory of one.
-Настоящий цветок растёт там, где упал Мирк. Ильва ни разу не смогла туда прийти.|Prawdziwy kwiat rośnie tam, gdzie upadł Mirk. Ilwa ani razu nie zdołała tam pójść.|The real flower grows where Mirk fell. Ilva was never able to go there.
+Настоящий цветок растёт там, где упал Рдян. Марена ни разу не смогла туда прийти.|Prawdziwy kwiat rośnie tam, gdzie upadł Rumian. Marzanna ani razu nie zdołała tam pójść.|The real flower grows where Rudd fell. Marena was never able to go there.
 Дальше столица.|Dalej jest stolica.|The capital lies ahead.
 Идти в столицу|Idź do stolicy|Go to the capital
 Ещё побыть здесь|Zostań tu jeszcze|Stay here a while

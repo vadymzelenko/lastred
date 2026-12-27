@@ -11,6 +11,9 @@ with sync_playwright() as p:
     def talk(pick={},n=90,snap=None):
         for i in range(n):
             if ev("$('dlg').hidden||!!PZ"):
+                for _q in range(60):
+                    w(120)
+                    if ev("!!PZ||!$('dlg').hidden||!busy||!!(ce&&!ce.lock)||!$('card').hidden"):break
                 w(420)
                 if ev("($('dlg').hidden||!!PZ)"):return
             o=ev("(fin(),dl?.opts?dl.opts.slice():null)")

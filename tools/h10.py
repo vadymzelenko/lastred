@@ -6,11 +6,14 @@ LG={'true':'ru-RU','quiet':'pl-PL','en':'en-US'}[MODE]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--autoplay-policy=no-user-gesture-required'])
     pg=b.new_context(viewport={'width':360,'height':680},device_scale_factor=2,locale=LG,has_touch=True,is_mobile=True).new_page();er=[];pg.on('pageerror',lambda e:er.append(str(e)[:400]))
-    S=[];w=pg.wait_for_timeout;ev=pg.evaluate
+    S=[];SH=0;w=pg.wait_for_timeout;ev=pg.evaluate
     def shot(n):pg.screenshot(path=f'z/{n}.png');S.append(n)
     def talk(pick={},n=90,snap=None):
         for i in range(n):
             if ev("$('dlg').hidden||!!PZ"):
+                for _q in range(60):
+                    w(120)
+                    if ev("!!PZ||!$('dlg').hidden||!busy||!!(ce&&!ce.lock)||!$('card').hidden"):break
                 w(420)
                 if ev("($('dlg').hidden||!!PZ)"):return
             o=ev("(fin(),dl?.opts?dl.opts.slice():null)")

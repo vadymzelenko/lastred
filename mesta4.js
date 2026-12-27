@@ -4,7 +4,7 @@ PLACES.village={...V,in0:[158,206],way:()=>[640,288],
  ground(g){gr(g);g.fillStyle=PAP;for(let y=236;y<320;y++)for(let x=512;x<660;x++)if(seg(x,y,EP)<1)g.fillRect(x,y,1,1);g.fillStyle=INK;for(let y=236;y<320;y++)for(let x=512;x<660;x++){const e=seg(x+6*Math.sin(y*.09)+3*Math.sin(x*.21),y+5*Math.sin(x*.07),EP);if(e<0){if(ditherDot(x,y,.09+.14*ss(-5,0,e)))g.fillRect(x,y,1,1)}else if(e<1.2&&seg(x,y,PATHS)>2&&h2(x,y)>.35)g.fillRect(x,y,1,1)}},
  props:[...V.props,['barrow',300,352,[-10,-5,24,8]]],
  npc:()=>[['sych',176,190],...V.npc().filter(n=>n[0]!='dog'||!F.dog),['roman',306,346],...(F.c_yan==2?[['yan',556,250]]:[]),...(F.c_drov==2?[['drov',254,374]]:[])],
- use:[['sych',176,194,20,'Дед Сыч'],['home',147,180,18,'Изба'],['barrow',300,356,13,'Тачка',()=>!F.hobl&&F.c_yan!=2],['roman',306,350,18,'Мельник'],['yan',556,254,18,'Ян',()=>F.c_yan==2],['drov',254,378,18,'Лесоруб',()=>F.c_drov==2],...V.use],
+ use:[['sych',176,194,20,'Дед Сыч'],['home',147,180,18,'Изба'],['barrow',300,356,13,'Тачка',()=>!F.hobl&&F.c_yan!=2],['roman',306,350,18,'Мельник'],['yan',556,254,18,'Шафран',()=>F.c_yan==2],['drov',254,378,18,'Лесоруб',()=>F.c_drov==2],...V.use],
  fx(g){fx.call(this,g)},
  exit(){if(Math.abs(me.x-147)<8&&me.y<175.5&&me.y>168&&me.d==1)return()=>{me.y=182;return T.home()};
   if(me.x>642&&Math.abs(me.y-289)<34)return()=>T.toLes();

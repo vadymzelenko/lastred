@@ -11,6 +11,9 @@ with sync_playwright() as p:
     def talk(pick={},n=90,snap=None):
         for i in range(n):
             if ev("$('dlg').hidden||!!PZ"):
+                for _q in range(60):
+                    w(120)
+                    if ev("!!PZ||!$('dlg').hidden||!busy||!!(ce&&!ce.lock)||!$('card').hidden"):break
                 w(420)
                 if ev("($('dlg').hidden||!!PZ)"):return
             o=ev("(fin(),dl?.opts?dl.opts.slice():null)")
@@ -116,7 +119,7 @@ with sync_playwright() as p:
         if ev("$('dlg').hidden"):break
         ev("(fin(),$('opts').children[0].click())");w(70)
     print('утро',st())
-    for z in('roman','marta','tim','hob','iva','lut','home'):use(z)
+    for z in('roman','marta','tim','hob','lut','home'):use(z)
     walk(520,262,60);walk(600,290);go2(636,289,'ArrowRight');print('ворота',st());shot('vor')
     use('vorota');use('kalit');w(700);talk();w(500);print('улица',st());shot('ul')
     use('dama');use('stolu');use('resh');use('semya');solve('stol');w(700);talk();print('ключ',st())

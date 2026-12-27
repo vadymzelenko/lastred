@@ -54,7 +54,7 @@ metel:{w:900,h:760,mus:'polem',wind:1,bg:'#fafafa',nosh:1,name:'Метель',qu
  fx(g){const r=dyh();if(r<900)mgla(g,r);else if(!still)ash(g)},
  exit(){if(me.y>747)return()=>T.iz();if(me.y<14)return()=>T.vTropu()}},
 tropa:{w:300,h:1000,mus:'polem',wind:1,bg:'#fafafa',nosh:1,spd:.62,name:'Дорога на север',quiet:1,in0:[150,960],d0:1,pad:[30,34],way:()=>[150,20],
- hit:(x,y)=>Math.abs(x-150-26*Math.sin(y*.013))>34||y>985||y<8,
+ hit:(x,y)=>Math.abs(x-150-26*Math.sin(y*.013))>46||y>985||y<8,
  ground(g){snow(g,300,1000,660)},
  get props(){return this._p??=(()=>{const L=[];for(let i=0,y=20;y<1000;y+=46,i++)for(const s of[-1,1])L.push([['sugrob','rocks','br2','sugrob','br3'][(i*2+(s>0))%5],Math.round(150+26*Math.sin(y*.013)+s*(52+h2(i,s+3)*22)),y+(h2(i,s+7)*18|0),0]);return L})()},
  npc:[],use:[],
@@ -66,9 +66,9 @@ tiho:{w:340,h:320,mus:'tishina',wind:0,bg:'#fafafa',nosh:1,name:'Тихое ме
  hit:(x,y)=>Math.hypot(x-170,(y-166)*1.15)>132&&!(y>200&&Math.abs(x-170)<22)||y>306,
  ground(g){snow(g,340,320,690);g.fillStyle=INK;for(let i=0;i<9;i++)sled(g,60+i*7,196-i*3,-.3)},
  get props(){return this._p??=[['barab',170,166,[-11,-6,22,10]]]},
- npc:()=>[['sych',122,166],...(F.step>10?[['ilva',218,176]]:[])],
- use:[['sych',122,170,22,'Дед Сыч'],['ilvap',218,180,22,'Ильва'],['cvetok',170,174,24,'Цветок']],
+ npc:()=>[...(!F.g_pep||F.g_fin==2?[['sych',122,166]]:[]),...(F.step>10&&F.g_fin!=2?[['ilva',218,176]]:[])],
+ use:[['sych',122,170,22,'Дед Сыч',()=>!F.g_pep||F.g_fin==2],['ilvap',218,180,22,'Марена',()=>F.g_fin!=2],['stupka',124,172,18,'Ступка',()=>F.g_pep&&F.g_fin!=2],['cvetok',170,174,24,'Цветок']],
  under(g){if(still)return;g.fillStyle=INK;for(let i=0;i<120;i++){const a=h2(i,701)*6.283+clock*(F.step>12?.05:.28)*(1+h2(i,702)*.4),r=142+h2(i,703)*62;g.fillRect(Math.round(170+Math.cos(a)*r),Math.round(162+Math.sin(a)*r*.86),F.step>12?1:3+(i&3),1)}},
- fx(g){if(!F.g_fin||F.g_fin==3)cvet6(g,170,134);if(F.g_fin==1)cvet6(g,226,150,.4)},
+ fx(g){if(F.g_pep&&F.g_fin!=2){const S=(c,x,y,w,h)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};S(INK,117,164,13,2);S(INK,118,166,11,6);S(INK,120,172,7,2);S(PAP,119,165,9,1);S(INK,125,158,2,7);for(let i=0;i<9;i++)S(INK,134+i*2,176-i,2,1);for(let i=0;i<26;i++)S(INK,Math.round(112+h2(i,31)*30),Math.round(172+h2(i,32)*10),1,1)}if(!F.g_fin||F.g_fin==3)cvet6(g,170,134);if(F.g_fin==1)cvet6(g,226,150,.4)},
  exit(){if(me.y>300)return()=>T.izTiho()}}
 });

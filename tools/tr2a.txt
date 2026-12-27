@@ -11,11 +11,11 @@
 10|Nie. Drogę słychać. Bęben stuka, szare się płoszy i ustępuje. Tam idź.|No. You can hear it. The drum beats, the grey takes fright and draws back. Go that way.
 11|Zabłądzisz, to postój. Szare samo cię odda, nie smakujesz mu.|If you do, stand still. The grey will bring you back itself. It doesn't care for the taste of you.
 12|Młynarz. Któż by inny. Jeśli jeszcze pamięta, że jest młynarzem.|The miller. Who else. If he still remembers he is one.
-13|Do Marty zajrzyj, skoro obiecałeś. Od rana milczy i patrzy na drzwi.|Look in on Martha, since you promised. She's been silent all morning, staring at the door.
+13|Do Ochry zajrzyj, skoro obiecałeś. Od rana milczy i patrzy na drzwi.|Look in on Ochre, since you promised. She's been silent all morning, staring at the door.
 14|Stoisz? To postój. Droga też się nigdzie nie spieszy.|Standing about? Stand, then. The road isn't in a hurry either.
 15|Chleb na drogę wziąłeś? Nie wziąłeś. No i… może i dobrze.|Got bread for the road? You haven't. Well… maybe that's just as well.
 16|Na bęben idź. Nie na mnie.|Walk towards the drum. Not towards me.
-17|Przyprowadziłeś, znaczy. Do Marty go zaprowadź. Ona zaczęła czekać wcześniej niż ja.|So you brought him. Take him to Martha. She started waiting before I did.
+17|Przyprowadziłeś, znaczy. Do Ochry go zaprowadź. Ona zaczęła czekać wcześniej niż ja.|So you brought him. Take him to Ochre. She started waiting before I did.
 18|Młynarz pamięta farbiarza|The miller remembers a dyer
 19|Wiedziałeś o chlebie?|Did you know about the bread?
 20|No? Żywy?|Well? Alive?
@@ -43,18 +43,18 @@
 42|Drzwi. Na białym czarne linie, jakiś wzór. Wszyscy na niego patrzą i milczą.|A door. Black lines on white, some sort of pattern. For some reason everyone looks at it and says nothing.
 43|Drzwi z makiem. Białe, równe. Farba wyschła, a linie się trzymają.|The door with the poppy. White and even. The paint has dried and the lines still hold.
 44|Jedna strzałka podpisana. Zostały trzy. To już prawie mapa.|One arrow has a word. Three to go. That's almost a map.
-45|Lut mówi „nad rzekę”, Hob mówi „do ludzi”, a na słupie wycięte. Wychodzi, że każdy pamięta co innego.|Lute says “to the river”, Hob says “to people”, and on the post it's cut off. So everyone remembers it differently.
+45|Bakan mówi „nad rzekę”, Kobalt mówi „do ludzi”, a na słupie wycięte. Wychodzi, że każdy pamięta co innego.|Lac says “to the river”, Cobalt says “to people”, and on the post it's cut off. So everyone remembers it differently.
 46|To podpisz ty. Tylko ty stamtąd przyszedłeś.|Then you write it. You're the only one who came from there.
-47|Zapytaj Luta i Hoba. I obejrzyj pierwszy słup przy drodze, może tam litery całe.|Ask Lute and Hob. And check the first post on the road, maybe the letters are still there.
+47|Zapytaj Bakana i Kobalta. I obejrzyj pierwszy słup przy drodze, może tam litery całe.|Ask Lac and Cobalt. And check the first post on the road, maybe the letters are still there.
 48|Słuchaj. Na drogowskazie są cztery strzałki i wszystkie puste. Ktoś je ściął. Nożem! Sprawdziłem palcem.|Listen. The signpost has four arrows and they're all blank. Someone cut the letters off. With a knife! I checked with my finger.
-49|Tak nie można. Człowiek przychodzi, a tu „tam”. Dowiedz się, dokąd pokazywały. Lut stary, Hob zły, ktoś przecież pamięta.|That's not right. A person comes along and all it says is “that way”. Find out where they pointed. Lute's old, Hob's cross, somebody must remember.
+49|Tak nie można. Człowiek przychodzi, a tu „tam”. Dowiedz się, dokąd pokazywały. Bakan stary, Kobalt zły, ktoś przecież pamięta.|That's not right. A person comes along and all it says is “that way”. Find out where they pointed. Lac's old, Cobalt's cross, somebody must remember.
 50|I słup przy drodze obejrzyj. Sam bym poszedł, ale za szare mi nie wolno. Zapisałem, kto zabronił. Wszyscy.|And look at the post on the road. I'd go myself, but I'm not allowed past the grey. I wrote down who said so. Everyone.
-51|Pusta strzałka patrzy na północ. Węgielek leży obok, Tim przygotował.|A blank arrow points north. A bit of charcoal lies ready. Tim's doing.
+51|Pusta strzałka patrzy na północ. Węgielek leży obok, Lazur przygotował.|A blank arrow points north. A bit of charcoal lies ready. Azure's doing.
 52|Dom|Home
 53|Tam|That way
 54|Nie idź|Don't go
 55|„Dom”. Litery krzywe, ale widać je aż od studni.|“Home”. The letters are crooked, but you can see them all the way from the well.
-56|„Tam”. Tim patrzy, myśli i stawia kropkę. Teraz to na pewno.|“That way”. Tim looks at it, thinks, and adds a full stop. Now it's official.
+56|„Tam”. Lazur patrzy, myśli i stawia kropkę. Teraz to na pewno.|“That way”. Azure looks at it, thinks, and adds a full stop. Now it's official.
 57|„Nie idź”. Rycerz patrzy na swoje litery. Kogoś już o to prosił.|“Don't go”. The knight looks at his own letters. He has asked someone this before.
 58|Na północnej strzałce jest napisane „Dom”.|The north arrow says “Home”.
 59|Na północnej strzałce jest napisane „Tam”.|The north arrow says “That way”.
@@ -66,7 +66,7 @@
 65|Oddać list|Give him the letter
 66|Przeczytać na głos|Read it aloud
 67|Schować list|Hide the letter
-68|Hob bierze list dwoma palcami, jak coś gorącego. Długo patrzy na pismo.|Hob takes the letter with two fingers, as if it were hot. He looks at the handwriting for a long time.
+68|Kobalt bierze list dwoma palcami, jak coś gorącego. Długo patrzy na pismo.|Cobalt takes the letter with two fingers, as if it were hot. He looks at the handwriting for a long time.
 69|Jego pochylenie. W lewo leci. Zawsze go za to beształem.|That's his slant. Leans to the left. I was always on at him about it.
 70|Gasi palenisko. W kuźni pierwszy raz od wielu lat robi się cicho.|He puts out the forge. For the first time in years the smithy goes quiet.
 71|„Ojcze, wracam do domu”.|“Father, I am coming home.”
@@ -93,13 +93,13 @@
 92|Idziemy do domu|Let's go home
 93|Zaraz|In a moment
 94|Pod jabłonią, mówisz? Z tabliczką?|Under the apple tree, you say? With her tag?
-95|Roman zdejmuje czapkę. Mąka sypie się z niej długo.|Roman takes off his cap. Flour pours out of it for a long while.
+95|Umber zdejmuje czapkę. Mąka sypie się z niej długo.|Umber takes off his cap. Flour pours out of it for a long while.
 96|Sama kręciła, kiedy nie było wiatru. Nie skarżyła się. Tylko parskała.|She turned it all alone when there was no wind. Never complained. Only snorted.
-97|Norma… Dobre słowo. Ciepłe. Nie wiem skąd.|Norma… A good word. Warm. I don't know where from.
+97|Sepia… Dobre słowo. Ciepłe. Nie wiem skąd.|Sepia… A good word. Warm. I don't know where from.
 98|Dwustu dziewięciu ludzi. Wszystkich pamiętam po literach. Teraz trzeba sobie przypomnieć po twarzach.|Two hundred and nine people. I remember every one by their letters. Now I have to remember their faces.
-99|Marta piecze z ziarna. Po prostu z ziarna. Mówi, że inaczej pachnie.|Martha bakes with grain. Just grain. She says it smells different.
+99|Ochra piecze z ziarna. Po prostu z ziarna. Mówi, że inaczej pachnie.|Ochre bakes with grain. Just grain. She says it smells different.
 100|Gospodyni pozwoliła posiedzieć. Drzwi ma dobre. Namalowałbym na takich kwiat. A on już jest.|The lady of the house let me sit. She has a good door. I'd paint a flower on a door like that. But there's one already.
-101|„Iwa + Lut”. Litery całe. Do dębu nikt z nożem nie doszedł. Albo ręka się nie podniosła.|“Iva + Lute”. The letters are whole. Nobody got as far as the oak with a knife. Or hadn't the heart.
+101|„Sjena + Bakan”. Litery całe. Do dębu nikt z nożem nie doszedł. Albo ręka się nie podniosła.|“Sienna + Lac”. The letters are whole. Nobody got as far as the oak with a knife. Or hadn't the heart.
 102|Studnia. W wodzie hełm. Jeden. Za nim białe niebo, puste jak kartka.|The well. A helmet in the water. Just one. Behind it a white sky, empty as a page.
 103|Kamienie bez imion. Jak się przyjrzeć, litery się nie starły. Ścięto je. Starannie, rząd po rzędzie.|Stones without names. Look closely and the letters haven't worn away. They were cut off. Neatly, row by row.
 104|Mały kamień z bębnem. Nie ruszono go. Liter na nim nie było.|The little stone with the drum. It was left alone. There never were any letters on it.
@@ -147,19 +147,19 @@
 146|List jest cały oprócz ostatniej linijki. Leży obok, już jako mąka.|The letter is whole except for its last line. That lies beside it, already flour.
 147|Przesiać mąkę|Sift the flour
 148|Zostawić|Leave it
-149|„Ojcze, wracam do domu”. List od syna Hoba. A Hob prosił, żeby mu niczego nie przypominać.|“Father, I am coming home.” A letter from Hob's son. And Hob asked not to be reminded of anything.
+149|„Ojcze, wracam do domu”. List od syna Kobalta. A Kobalt prosił, żeby mu niczego nie przypominać.|“Father, I am coming home.” A letter from Cobalt's son. And Cobalt asked not to be reminded of anything.
 150|Pusty boks. Trociny są ciepłe, jeśli długo trzymać rękę. Albo to ręka jest ciepła.|An empty stall. The sawdust is warm if you keep your hand there long enough. Or perhaps it's your hand.
 151|Boks zawalony workami. Za nimi na gwoździu coś błyszczy.|The stall is blocked with sacks. Behind them something glints on a nail.
 152|Nie przeciśniesz się. Ale worki da się przesunąć.|You can't squeeze through. But the sacks can be moved.
 153|Przesuwać worki|Move the sacks
 154|Nie teraz|Not now
-155|Na gwoździu drewniana tabliczka: „Norma, klacz. Je za dwoje”. Na ziemi podkowa wytarta do połysku. Krąg na podwórzu wydeptała ona.|A wooden tag hangs on the nail: “Norma, mare. Eats for two”. A horseshoe lies on the ground, worn to a shine. It was she who trod the circle in the yard.
+155|Na gwoździu drewniana tabliczka: „Sepia, klacz. Je za dwoje”. Na ziemi podkowa wytarta do połysku. Krąg na podwórzu wydeptała ona.|A wooden tag hangs on the nail: “Sepia, mare. Eats for two”. A horseshoe lies on the ground, worn to a shine. It was she who trod the circle in the yard.
 156|Pod jabłonią kopczyk. Jabłka spadają prosto na niego i nikt ich nie zbiera. Dla kogoś je zostawiano.|There's a small mound under the apple tree. Apples fall right on it and nobody clears them. They were being left for someone.
 157|Trzymasz w ręce tabliczkę z imieniem.|You are holding a tag with a name on it.
 158|Położyć tabliczkę|Lay down the tag
 159|Odejść|Walk away
 160|Kładziesz tabliczkę i podkowę. Imię znalazło, o co się oprzeć.|You lay down the tag and the horseshoe. The name has found something to lean on.
-161|Norma. Jadła za dwoje. Teraz jest to tu napisane.|Norma. Ate for two. Now it says so here.
+161|Sepia. Jadła za dwoje. Teraz jest to tu napisane.|Sepia. Ate for two. Now it says so here.
 162|Jabłoń. Jabłek czarnych i białych po równo. Pod nią zarośnięty kopczyk.|An apple tree. Black apples and white ones, in equal numbers. Under it is an overgrown mound.
 163|Drzwi zamykają się same. Podłoga drży. W powietrzu wisi mąka i oddycha się nią prawie smacznie.|The door shuts by itself. The floor trembles. Flour hangs in the air, and it almost tastes good to breathe.
 164|Patrzysz na rzeczy i wiesz, co to. A jak się nazywają, nie wiesz. Słowa zostały za drzwiami.|You look at things and know what they are. But not what they're called. The words stayed outside.
@@ -195,7 +195,7 @@
 194|Obok listu cztery skrawki. Na każdym kawałek czyjegoś imienia.|Four scraps lie by the letter. Each has part of somebody's name.
 195|Wkładasz skrawki do rękawicy. Imię szeleści. Czyje jest, okaże się, kiedy powiesz je na głos.|You tuck the scraps into your gauntlet. The name rustles. Whose it is will be clear once you say it aloud.
 196|Na półce kubek. Na boku wycięte: „R. i M.”.|A mug on the shelf. “R. & M.” is carved into its side.
-197|Obok na gwoździu stara uzda. Zwisa z niej tabliczka: „Norma”.|An old bridle hangs on a nail beside it. A tag dangles from it: “Norma”.
+197|Obok na gwoździu stara uzda. Zwisa z niej tabliczka: „Sepia”.|An old bridle hangs on a nail beside it. A tag dangles from it: “Sepia”.
 198|Szala jest na dole. Leży na niej twój węzełek i waży więcej niż wszystkie worki.|The pan is down. Your knot lies on it and outweighs all the sacks.
 199|Waga. Jedna szala trzyma drzwi do sąsiedniej izby. Najpierw warto zrozumieć, do kogo idziesz.|A pair of scales. One pan holds the door to the next room shut. It's worth working out first who you are going to see.
 200|Waga trzyma drzwi. Kładziesz na szalę worek, potem drugi. Szala ani drgnie. Cudze nic tu nie waży.|The scales hold the door. You put a sack on the pan, then another. The pan doesn't move. What belongs to others weighs nothing here.

@@ -7,9 +7,9 @@
 216|Dobra mąka. Biała. Wysyłam ją do wsi. Ktoś tam piecze. Nie pamiętam kto. Ale pamiętam, że nie wolno się spóźniać.|Good flour. White. I send it to the village. Someone bakes there. I don't remember who. But I remember I mustn't be late.
 217|Oto co jedli w Popielnie przez te wszystkie lata. Cudze imiona. Po kromce dziennie.|So this is what Underash has eaten all these years. Other people's names. A slice a day.
 218|Ty też jadłeś ten chleb. Był smaczny.|You ate that bread too. It was good.
-219|Na kamień kładzie się następna rzecz: tabliczka z namalowanym kwiatem. Druga połowa tej, która wisiała u Marty na drzwiach.|The next thing goes on the stone: a board with a painted flower. It is the other half of the one on Martha's door.
-220|Norma|Norma
-221|Roman|Roman
+219|Na kamień kładzie się następna rzecz: tabliczka z namalowanym kwiatem. Druga połowa tej, która wisiała u Ochry na drzwiach.|The next thing goes on the stone: a board with a painted flower. It is the other half of the one on Ochre's door.
+220|Sepia|Sepia
+221|Umber|Umber
 222|Powiedzieć imię|Say the name
 223|Zatrzymać kamień ręką|Stop the stone by hand
 224|Zapytać o coś jeszcze|Ask something else
@@ -20,8 +20,8 @@
 229|A gdzie twoje imię?|And where is your own name?
 230|Zmieliłem je pierwsze. Żeby sprawdzić, czy nie boli.|I ground it first. To see if it would hurt.
 231|Nie boli. Tylko potem ciągle się wydaje, że ktoś mnie woła, a ja nie słyszę.|It doesn't. Only ever since, it feels as if someone's calling me and I can't hear.
-232|Norma.|Norma.
-233|Roman.|Roman.
+232|Sepia.|Sepia.
+233|Umber.|Umber.
 234|Moja klacz.|My mare.
 235|Kręciła, kiedy nie było wiatru. Potem i jej zabrakło, a to wciąż się kręci. Nawet nie patrzyłem dlaczego.|She turned it when there was no wind. Then she was gone too, and it still keeps turning. I never looked to see why.
 236|Prawie sobie przypomniał. Z tych samych skrawków da się złożyć jeszcze jedno imię.|He almost remembered. The same scraps make one more name.
@@ -49,7 +49,7 @@
 258|Dwoje stoi przy drzwiach. Nikt nie wchodzi i nikt nie odchodzi.|Two people stand at a door. Neither goes in and neither goes away.
 259|Szybko się pan uwinął.|That was quick.
 260|Mąkę przyniosłem. Jest z ziarna. Po prostu z ziarna.|I brought flour. It's made from grain. Only grain.
-261|Wejdź, Roman. Ciasto wyrosło.|Come in, Roman. The dough has risen.
+261|Wejdź, Umber. Ciasto wyrosło.|Come in, Umber. The dough has risen.
 262|Patrzysz na drzwi i widzisz czarne linie. Oni patrzą na to samo i płaczą.|You look at the door and see black lines. They look at the same thing and weep.
 263|Czekaj, żelazny. To twoje, na szali leżało. Zabierz. Cudzego nie trzymam.|Wait, iron man. This is yours, it was on the scales. Take it. I don't keep what isn't mine.
 264|Węzełek znów jest na sznurze. Rękawica jest twoja. Służyłeś koronie. Komu dokładnie, sznur nie mówi.|The knot is back on the rope. The gauntlet is yours. You served the crown. Whom exactly, the rope doesn't say.
@@ -67,7 +67,7 @@
 276|Podejść do okna|Go up to the window
 277|Pospacerować jeszcze po wsi|Walk around a little longer
 278|Stary siedzi przy świecy. Na stole wiadro. Pochyla się do niego jak do przyjaciela.|The old man sits by a candle. A bucket stands on the table. He leans towards it as if to a friend.
-279|„Doszedł do młyna, Stefan. Teraz i do nas dojdzie”.|“He got as far as the mill, Stephen. Now he'll get to us.”
+279|„Doszedł do młyna, Baron. Teraz i do nas dojdzie”.|“He got as far as the mill, Baron. Now he'll get to us.”
 280|Koniec rozdziału 2|End of chapter 2
 281|Dalej rozdział 3, „Farbiarnia”. Jeszcze się pisze.|Next comes chapter 3, “The Dye Works”. It is still being written.
 282|Iść dokądś|Go somewhere
@@ -81,16 +81,16 @@
 290|Wejść na górę młyna|Climb the mill
 291|Znaleźć młynarza|Find the miller
 292|Wrócić do domu z młynarzem|Go home with the miller
-293|Zaprowadzić młynarza do Marty|Take the miller to Martha
+293|Zaprowadzić młynarza do Ochry|Take the miller to Ochre
 294|Zajrzeć w okno Puszczyka|Look in at Howlet's window
 295|Podpisać drogowskaz|Write on the signpost
 296|Jedna strzałka znów mówi|One arrow speaks again
 297|Napisać słowo na drogowskazie|Write a word on the signpost
-298|Zapytać Luta i Hoba, obejrzeć słup przy drodze|Ask Lute and Hob, check the post on the road
-299|List do Hoba|A letter for Hob
+298|Zapytać Bakana i Kobalta, obejrzeć słup przy drodze|Ask Lac and Cobalt, check the post on the road
+299|List do Kobalta|A letter for Cobalt
 300|Zdecydować, co zrobić z listem|Decide what to do with the letter
 301|List został u ciebie|You kept the letter
-302|Hob poznał pismo|Hob knew the handwriting
+302|Kobalt poznał pismo|Cobalt knew the handwriting
 303|Znaleźć, gdzie leży klacz|Find where the mare lies
 304|Imię wróciło na miejsce|The name is back where it belongs
 305|Pomiń|Skip
@@ -144,7 +144,7 @@
 353|…man, ciasto wyrosło, a ciebie wciąż nie ma. Drzwi maluję codziennie, żebyś je poznał. Wracaj szybko. M.|…man, the dough has risen and you're still not back. I paint the door every day so that you will know it. Come home quick. M.
 354|Imię|The Name
 355|Złóż imię z dwóch skrawków|Make a name from two scraps
-356|List Marty nie zaczyna się od początku. Na kubku jest pierwsza litera.|Martha's letter doesn't start at the beginning. The first letter is on the mug.
+356|List Ochry nie zaczyna się od początku. Na kubku jest pierwsza litera.|Ochre's letter doesn't start at the beginning. The first letter is on the mug.
 357|Na kubku jest „R”, w liście „…man”.|The mug says “R”, the letter says “…man”.
 358|Weź imię|Take it
 359|Imię nie jest jeszcze pełne.|The name isn't complete yet.
@@ -180,21 +180,21 @@
 389|Na podwórze|To the yard
 390|Waga|Scales
 391|Na dół|Go down
-392|W skrzyni Puszczyka leży dziecięca chustka z metką „I.”. Powiedział, że to po poprzednich lokatorach.|In Howlet's chest there's a child's kerchief marked “I.”. He said it was left by the people before him.
+392|W skrzyni Puszczyka leży dziecięca chustka z metką „M.”. Powiedział, że to po poprzednich lokatorach.|In Howlet's chest there's a child's kerchief marked “M.”. He said it was left by the people before him.
 393|Na mące szedł za mną drugi rząd śladów. Krok w krok, i nikogo.|A second set of footprints followed me through the flour. Step for step, and no one there.
 394|Drugą dźwignię trzymał ktoś w mojej rękawicy. Jego lewa ręka jest posłuszna.|Someone wearing my gauntlet held the second lever. His left hand still obeys him.
-395|Marta pisała do męża codziennie. Z imienia zostało tylko „…man”.|Martha wrote to her husband every day. All that's left of his name is “…man”.
+395|Ochra pisała do męża codziennie. Z imienia zostało tylko „…man”.|Ochre wrote to her husband every day. All that's left of his name is “…man”.
 396|Młyn miele imiona, a Popielno je z nich chleb. I ja jadłem.|The mill grinds names, and Underash eats the bread. So did I.
 397|Płatek przyniósł farbiarz z klasztoru. Witał się z każdym wiadrem po imieniu.|A dyer from the monastery brought the petal. He greeted every bucket by name.
-398|Syn Hoba napisał: „Ojcze, wracam do domu”. Jak skończyła się droga, w liście nie ma.|Hob's son wrote: “Father, I am coming home.” The letter doesn't say how the journey ended.
-399|Norma kręciła młynem, póki mogła. Teraz znów ma imię.|Norma turned the mill for as long as she could. Now she has her name again.
+398|Syn Kobalta napisał: „Ojcze, wracam do domu”. Jak skończyła się droga, w liście nie ma.|Cobalt's son wrote: “Father, I am coming home.” The letter doesn't say how the journey ended.
+399|Sepia kręciła młynem, póki mogła. Teraz znów ma imię.|Sepia turned the mill for as long as she could. Now she has her name again.
 400|Podpisałem strzałkę na północ. Jedno słowo i droga stała się drogą.|I wrote on the north arrow. One word, and the road became a road.
 401|Skrzynia otwarta. W środku tylko zapach skoszonej trawy.|The chest is open. There's only the smell of cut grass inside.
 402|Skrzynia obwiązana sznurem. Ze środka lekko pachnie skoszoną trawą.|The chest is tied up with rope. A faint smell of cut grass comes from inside.
 403|Palce jeszcze nie słuchają. Węzły poczekają.|Your fingers don't obey yet. The knots can wait.
 404|Węzły są zaciśnięte mocno, ale nie ze złości.|The knots are tight, but not out of spite.
 405|Rozplątać|Untangle them
-406|W środku leży dziecięca chustka. W rogu metka: „I.”. Nitka była kiedyś kolorowa, widać to nawet teraz.|Inside lies a child's kerchief. In the corner is a mark: “I.”. The thread was coloured once. You can tell even now.
+406|W środku leży dziecięca chustka. W rogu metka: „M.”. Nitka była kiedyś kolorowa, widać to nawet teraz.|Inside lies a child's kerchief. In the corner is a mark: “M.”. The thread was coloured once. You can tell even now.
 407|Połóż. To po poprzednich lokatorach.|Put that back. It's from the people who lived here before.
 408|Ta sama litera co na beczce.|The same letter as on the barrel.
 409|W ścianie nisza zasłonięta deską. Na desce trzy okrągłe ślady po słoikach. Obok półka: cebula, urzet, marzanna.|There's a niche in the wall, covered by a board. On the board are three round marks left by jars. Beside it is a shelf with onion, woad and madder.

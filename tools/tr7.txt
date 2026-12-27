@@ -7,8 +7,8 @@
 Здесь очень тихо. Барабана тоже не слышно.|Jest tu bardzo cicho. Bębna też nie słychać.|It is very quiet here. You can't hear the drum either.
 Следы Сыча ведут в метель и там пропадают.|Ślady Puszczyka prowadzą w zamieć i tam giną.|Howlet's footprints lead into the blizzard and vanish there.
 Стой. Дальше метель. Я Знаменщик, стерегу это поле.|Stój. Dalej jest zamieć. Jestem Chorąży, pilnuję tego pola.|Halt. The blizzard starts here. I'm the Standard-bearer. I guard this field.
-Я Эдрик. Я уже был здесь. Мне нужно найти одно место.|Jestem Edryk. Już tu byłem. Muszę znaleźć jedno miejsce.|I'm Edric. I've been here before. I need to find one place.
-Эдрик. Я тебя помню. Ты вышел из метели один и прошёл мимо меня.|Edryk. Pamiętam cię. Wyszedłeś z zamieci sam i minąłeś mnie.|Edric. I remember you. You came out of the blizzard alone and walked past me.
+Я Вайд. Я уже был здесь. Мне нужно найти одно место.|Jestem Urzet. Już tu byłem. Muszę znaleźć jedno miejsce.|I'm Woad. I've been here before. I need to find one place.
+Вайд. Я тебя помню. Ты вышел из метели один и прошёл мимо меня.|Urzet. Pamiętam cię. Wyszedłeś z zamieci sam i minąłeś mnie.|Woad. I remember you. You came out of the blizzard alone and walked past me.
 Метель не кончается с того дня. Дорогу я пометил флажками, но увидеть их можно, только если на вышке горит фонарь.|Zamieć nie ustaje od tamtego dnia. Oznaczyłem drogę chorągiewkami, ale widać je tylko wtedy, gdy na wieżyczce pali się latarnia.|The blizzard hasn't stopped since that day. I marked the way with flags, but you can only see them when the lantern on the watchtower is lit.
 Спросить, почему он остался|Zapytać, dlaczego został|Ask why he stayed
 Спросить про старика с мешком|Zapytać o starca z workiem|Ask about the old man with the sack
@@ -27,7 +27,7 @@
 Это не все. Всего их было пять. Они стоят на палках, в стороне от флажков.|To nie wszystkie. Było ich pięć. Stoją na kijach, z dala od chorągiewek.|That's not all of them. There were five. They stand on sticks, away from the flags.
 Шлемы стоят на палках, в стороне от флажков. Когда метель вдыхает, видно дальше.|Hełmy stoją na kijach, z dala od chorągiewek. Kiedy zamieć robi wdech, widać dalej.|The helmets stand on sticks, away from the flags. When the blizzard breathes in, you can see farther.
 Ты ставишь пять шлемов в ряд. Знаменщик берёт каждый и читает имя вслух.|Ustawiasz pięć hełmów w rzędzie. Chorąży bierze każdy i czyta imię na głos.|You set the five helmets in a row. The Standard-bearer picks up each one and reads the name aloud.
-Бруно. Он храпел. Томаш. Он пел, когда все просили его не петь. Велимир, Касьян, Петер.|Bruno. Chrapał. Tomasz. Śpiewał, kiedy wszyscy prosili, żeby nie śpiewał. Welimir, Kasjan, Peter.|Bruno. He snored. Tomasz. He sang whenever we begged him not to. Velimir, Kasyan, Peter.
+Сандал. Он храпел. Аспид. Он пел, когда все просили его не петь. Кермес, Индиг, Крапп.|Sandał. Chrapał. Aspid. Śpiewał, kiedy wszyscy prosili, żeby nie śpiewał. Kermes, Indyg, Krap.|Sanders. He snored. Slate. He sang whenever we begged him not to. Kermes, Indigo, Garance.
 Вот и всё. Теперь их помню не я один.|To wszystko. Teraz już nie tylko ja ich pamiętam.|That's all. Now I'm not the only one who remembers them.
 Стеречь больше нечего. Помоги мне собрать сани, и я пойду домой.|Nie ma już czego pilnować. Pomóż mi zapakować sanie i pójdę do domu.|There's nothing left to guard. Help me pack the sled, and I'll go home.
 Метель кончилась. Слышишь? Капает.|Zamieć ustała. Słyszysz? Kapie.|The blizzard is over. Do you hear that? It's dripping.
@@ -63,7 +63,7 @@
 Ты вкапываешь древко в снег. Полотно расправляется, и ветер перестаёт его рвать.|Wbijasz drzewce w śnieg. Płótno się rozwija, a wiatr przestaje je szarpać.|You plant the pole in the snow. The cloth spreads out, and the wind stops tearing at it.
 Снежный рыцарь стоит на посту. Ведро сидит ровно.|Śnieżny rycerz stoi na warcie. Wiadro leży równo.|The snow knight stands guard. The bucket sits straight.
 Снежный рыцарь. На голове ведро, в руке палка. За столько лет он не растаял.|Śnieżny rycerz. Na głowie wiadro, w ręce kij. Przez tyle lat się nie roztopił.|A snow knight. A bucket on his head, a stick in his hand. All these years, and he hasn't melted.
-Ты сказал Мирку: «Постой здесь». Он не умел стоять один и слепил себе рыцаря.|Powiedziałeś Mirkowi: „Postój tu”. Nie umiał stać sam, więc ulepił sobie rycerza.|You told Mirk, “Wait here.” He wasn't good at waiting alone, so he built himself a knight.
+Ты сказал Рдяну: «Постой здесь». Он не умел стоять один и слепил себе рыцаря.|Powiedziałeś Rumianowi: „Postój tu”. Nie umiał stać sam, więc ulepił sobie rycerza.|You told Rudd, “Wait here.” He wasn't good at waiting alone, so he built himself a knight.
 Ведро съехало рыцарю на глаза.|Wiadro zsunęło się rycerzowi na oczy.|The bucket has slipped down over the knight's eyes.
 Поправить ведро|Poprawić wiadro|Straighten the bucket
 Поклониться ведру|Ukłonić się wiadru|Bow to the bucket
@@ -75,11 +75,11 @@
 Под древками лежат две барабанные палочки. Маленькие, как раз по детской руке.|Pod drzewcami leżą dwie pałeczki do bębna. Małe, akurat na dziecięcą rękę.|Two drumsticks lie beneath the poles. They are small, just right for a child's hand.
 Он стучал, чтобы ты нашёл дорогу. Ты шёл на стук. Но ветер носил его по кругу, и ты ходил по кругу вместе с ним.|Bębnił, żebyś znalazł drogę. Szedłeś za bębnem. Ale wiatr nosił dźwięk w kółko i ty chodziłeś w kółko razem z nim.|He drummed so you could find the way. You followed the sound. But the wind carried it in circles, and you walked in circles with it.
 Три места найдены. Осталось сложить тот день по порядку. Для этого нужен столб с верёвкой посреди поля.|Trzy miejsca znalezione. Zostało ułożyć tamten dzień po kolei. Do tego potrzebny jest słup z liną pośrodku pola.|You've found all three places. Now that day has to be put in order. For that you need the post with the rope in the middle of the field.
-Шлем стоит на палке. Внутри выбито: «Бруно».|Hełm stoi na kiju. W środku wybito: „Bruno”.|A helmet on a stick. Stamped inside: “Bruno”.
-Ещё один шлем. Внутри выбито: «Томаш».|Jeszcze jeden hełm. W środku wybito: „Tomasz”.|Another helmet. Stamped inside: “Tomasz”.
-В этом шлеме птица свила гнездо. Под гнездом имя: «Велимир».|W tym hełmie ptak uwił gniazdo. Pod gniazdem imię: „Welimir”.|A bird has nested in this helmet. Under the nest is a name: “Velimir”.
-Шлем набит снегом. Под снегом имя: «Касьян».|Hełm jest pełen śniegu. Pod śniegiem imię: „Kasjan”.|The helmet is packed with snow. Under the snow is a name: “Kasyan”.
-Последняя буква стёрлась, но прочесть можно: «Петер».|Ostatnia litera się starła, ale da się przeczytać: „Peter”.|The last letter has worn away, but you can still read it: “Peter”.
+Шлем стоит на палке. Внутри выбито: «Сандал».|Hełm stoi na kiju. W środku wybito: „Sandał”.|A helmet on a stick. Stamped inside: “Sanders”.
+Ещё один шлем. Внутри выбито: «Аспид».|Jeszcze jeden hełm. W środku wybito: „Aspid”.|Another helmet. Stamped inside: “Slate”.
+В этом шлеме птица свила гнездо. Под гнездом имя: «Кермес».|W tym hełmie ptak uwił gniazdo. Pod gniazdem imię: „Kermes”.|A bird has nested in this helmet. Under the nest is a name: “Kermes”.
+Шлем набит снегом. Под снегом имя: «Индиг».|Hełm jest pełen śniegu. Pod śniegiem imię: „Indyg”.|The helmet is packed with snow. Under the snow is a name: “Indigo”.
+Последняя буква стёрлась, но прочесть можно: «Крапп».|Ostatnia litera się starła, ale da się przeczytać: „Krap”.|The last letter has worn away, but you can still read it: “Garance”.
 Все пять шлемов у тебя. Можно отнести их Знаменщику.|Masz wszystkie pięć hełmów. Możesz zanieść je Chorążemu.|You have all five helmets. You can take them to the Standard-bearer.
 Кажется, Знаменщик будет рад его увидеть.|Chyba Chorąży ucieszy się na jego widok.|The Standard-bearer would probably be glad to see it.
 На верёвке семь узелков, и каждый на своём месте. На север от столба открыта дорога.|Na linie jest siedem węzełków, każdy na swoim miejscu. Na północ od słupa droga jest otwarta.|Seven knots on the rope, each in its place. The way north of the post is open.
@@ -89,7 +89,7 @@
 Метель делает вдох и расступается. На север от столба открывается дорога.|Zamieć robi wdech i się rozstępuje. Na północ od słupa otwiera się droga.|The blizzard breathes in and parts. A way opens north of the post.
 Ты сказал, что пойдёшь один. Но за спиной скрипит снег. Кто-то идёт следом.|Powiedziałeś, że pójdziesz sam. Ale za plecami skrzypi śnieg. Ktoś idzie za tobą.|You said you'd go alone. But the snow creaks behind you. Someone is following.
 За спиной скрипит снег. Кто-то идёт следом, шагах в двадцати.|Za plecami skrzypi śnieg. Ktoś idzie za tobą, jakieś dwadzieścia kroków dalej.|The snow creaks behind you. Someone is following, about twenty steps back.
-Это Ильва. Она просила не оборачиваться.|To Ilwa. Prosiła, żeby się nie odwracać.|It's Ilva. She asked me not to turn round.
+Это Марена. Она просила не оборачиваться.|To Marzanna. Prosiła, żeby się nie odwracać.|It's Marena. She asked me not to turn round.
 Иди вперёд. Если шаги затихнут, остановись и подожди, пока они пойдут снова. Назад не поворачивай.|Idź naprzód. Jeśli kroki ucichną, zatrzymaj się i poczekaj, aż ruszą znowu. Nie zawracaj.|Walk on. If the footsteps go quiet, stop and wait until they start again. Don't turn back.
 Ты оборачиваешься. Шаги сразу обрываются. В метели никого не видно.|Odwracasz się. Kroki od razu milkną. W zamieci nikogo nie widać.|You turn round. The footsteps stop at once. There's no one to be seen in the blizzard.
 Ты возвращаешься немного назад, встаёшь лицом на север и ждёшь. Снег снова скрипит.|Cofasz się trochę, stajesz twarzą na północ i czekasz. Śnieg znów skrzypi.|You go back a little, face north and wait. The snow creaks again.
@@ -97,14 +97,14 @@
 Ты отступаешь спиной вперёд, пока не слышишь её дыхание.|Cofasz się tyłem, aż słyszysz jej oddech.|You step backwards until you can hear her breathing.
 Ты знаешь дорогу?|Znasz drogę?|Do you know the way?
 Теперь знаю.|Teraz znam.|I do now.
-Он просил меня отпустить его. Я сказала: спроси у Эдрика. Думала, ты откажешь.|Prosił, żebym go puściła. Powiedziałam: zapytaj Edryka. Myślałam, że odmówisz.|He begged me to let him go. I said, ask Edric. I thought you would refuse.
+Он просил меня отпустить его. Я сказала: спроси у Вайда. Думала, ты откажешь.|Prosił, żebym go puściła. Powiedziałam: zapytaj Urzeta. Myślałam, że odmówisz.|He begged me to let him go. I said, ask Woad. I thought you would refuse.
 А я думал, что откажешь ты.|A ja myślałem, że odmówisz ty.|And I thought you would.
 Если я увижу это место, я не смогу уйти.|Jeśli zobaczę to miejsce, nie będę umiała odejść.|If I see that place, I won't be able to leave.
 Уйдём вместе.|Odejdziemy razem.|We'll leave together.
 Говори что-нибудь. Когда тихо, я слышу барабан.|Mów coś. Kiedy jest cicho, słyszę bęben.|Say something. When it's quiet, I hear the drum.
 Он боялся темноты и делал вид, что репетирует. А я делал вид, что верю.|Bał się ciemności i udawał, że ćwiczy. A ja udawałem, że mu wierzę.|He was afraid of the dark and pretended he was practising. And I pretended to believe him.
 Ветер дальше не идёт. Впереди тихо.|Wiatr dalej nie idzie. Przed wami jest cicho.|The wind goes no farther. It is quiet ahead.
-«Теперь можешь обернуться», говорит Ильва.|„Teraz możesz się odwrócić”, mówi Ilwa.|“You can turn round now,” says Ilva.
+«Теперь можешь обернуться», говорит Марена.|„Teraz możesz się odwrócić”, mówi Marzanna.|“You can turn round now,” says Marena.
 Из пробитого барабана растёт цветок.|Z przebitego bębna wyrasta kwiat.|A flower is growing out of the broken drum.
 Красный. Настоящий.|Czerwony. Prawdziwy.|Red. Real.
 Домой пойдём медленно. Я по дороге всё тебе расскажу. С самого начала.|Do domu pójdziemy powoli. Po drodze wszystko ci opowiem. Od samego początku.|We'll walk home slowly. I'll tell you everything on the way. From the very beginning.
@@ -118,7 +118,7 @@
 Вы стоите над цветком втроём.|Stoicie nad kwiatem we troje.|The three of you stand over the flower.
 Если растереть лепестки, цвета вернутся сегодня же. Все сразу.|Jeśli utrzeć płatki, kolory wrócą jeszcze dziś. Wszystkie naraz.|If we grind the petals, the colours will be back today. All at once.
 Он растёт из барабана моего сына. Я боюсь до него дотронуться.|Wyrasta z bębna mojego syna. Boję się go dotknąć.|It's growing from my son's drum. I'm afraid to touch it.
-Эдрик, решать тебе. Ты нёс его последним.|Edryku, ty decydujesz. To ty niosłeś go ostatni.|Edric, it's for you to decide. You were the last to carry him.
+Вайд, решать тебе. Ты нёс его последним.|Urzecie, ty decydujesz. To ty niosłeś go ostatni.|Woad, it's for you to decide. You were the last to carry him.
 Я хочу ещё немного постоять. Потом догоню. Теперь я знаю дорогу.|Chcę jeszcze chwilę postać. Potem was dogonię. Teraz znam drogę.|I want to stand here a little longer. I'll catch up. I know the way now.
 Подойди к нему. Я побуду здесь.|Podejdź do niego. Ja tu poczekam.|Go to it. I'll stay here.
 Мой отец здесь. Поговори с ним. Я пока только смотрю.|Jest tu mój ojciec. Porozmawiaj z nim. Ja na razie tylko patrzę.|My father is here. Talk to him. For now I'm only looking.
@@ -144,23 +144,23 @@
 Можешь меня больше не нести. Я сам.|Nie musisz mnie już nieść. Pójdę sam.|You don't have to carry me any more. I can walk.
 Плечам становится легко. Рядом с барабаном никого нет, и следов тоже нет.|Barkom robi się lekko. Przy bębnie nie ma nikogo, śladów też nie.|Your shoulders feel light. There's no one by the drum, and no footprints.
 Он говорит, что не замёрз.|Mówi, że nie zmarzł.|He says he wasn't cold.
-Ильва закрывает лицо руками. Потом опускает руки и открывает глаза.|Ilwa zakrywa twarz rękami. Potem opuszcza ręce i otwiera oczy.|Ilva covers her face with her hands. Then she lowers them and opens her eyes.
+Марена закрывает лицо руками. Потом опускает руки и открывает глаза.|Marzanna zakrywa twarz rękami. Potem opuszcza ręce i otwiera oczy.|Marena covers her face with her hands. Then she lowers them and opens her eyes.
 Цветок один. Что с ним будет, решаешь ты.|Kwiat jest jeden. Ty decydujesz, co się z nim stanie.|There is only one flower. What becomes of it is up to you.
-Отдать цветок Ильве|Oddać kwiat Ilwie|Give the flower to Ilva
+Отдать цветок Марене|Oddać kwiat Marzannie|Give the flower to Marena
 Отдать цветок Сычу|Oddać kwiat Puszczykowi|Give the flower to Howlet
 Оставить цветок расти|Zostawić kwiat, niech rośnie|Leave the flower to grow
 Ещё подумать|Jeszcze pomyśleć|Think a little longer
 Она вернёт цвета сама. Для этого ей придётся вспомнить всё.|Sama przywróci kolory. Będzie musiała przypomnieć sobie wszystko.|She will bring the colours back herself. To do it, she'll have to remember everything.
-Он вернёт цвета силой, сразу все. Ильва держится на них одних.|Przywróci kolory siłą, wszystkie naraz. Ilwa trzyma się tylko na nich.|He will force the colours back, all at once. They are the only thing holding Ilva together.
+Он вернёт цвета силой, сразу все. Марена держится на них одних.|Przywróci kolory siłą, wszystkie naraz. Marzanna trzyma się tylko na nich.|He will force the colours back, all at once. They are the only thing holding Marena together.
 Мир останется чёрно-белым. Зато цветок будет жить.|Świat zostanie czarno-biały. Za to kwiat będzie żył.|The world will stay black and white. But the flower will live.
 Да, решено|Tak, postanowione|Yes, I've decided
 Подумать ещё|Jeszcze się zastanowić|Think again
-Ты отдаёшь цветок Ильве. В её руках он не чернеет.|Oddajesz kwiat Ilwie. W jej rękach nie czernieje.|You give the flower to Ilva. In her hands it does not turn black.
+Ты отдаёшь цветок Марене. В её руках он не чернеет.|Oddajesz kwiat Marzannie. W jej rękach nie czernieje.|You give the flower to Marena. In her hands it does not turn black.
 Она плачет и не закрывает глаз. Впервые за много лет.|Płacze i nie zamyka oczu. Pierwszy raz od wielu lat.|She weeps and doesn't close her eyes. It's the first time in many years.
 Цвета уходят из неё в снег, медленно, по одному. Они идут домой.|Kolory odchodzą z niej w śnieg, powoli, jeden po drugim. Wracają do domu.|The colours pass out of her into the snow, slowly, one by one. They are going home.
 Сыч растирает лепестки. Ступка стучит, как барабан.|Puszczyk uciera płatki. Moździerz stuka jak bęben.|Howlet grinds the petals. The mortar knocks like a drum.
 Цвета возвращаются разом и не на свои места.|Kolory wracają naraz i nie na swoje miejsca.|The colours come back all at once, and in the wrong places.
-Ильва стоит рядом. Сквозь неё видно снег.|Ilwa stoi obok. Widać przez nią śnieg.|Ilva stands nearby. You can see the snow through her.
+Марена стоит рядом. Сквозь неё видно снег.|Marzanna stoi obok. Widać przez nią śnieg.|Marena stands nearby. You can see the snow through her.
 Ты поднимаешься и отходишь на шаг. Цветок остаётся.|Wstajesz i odchodzisz o krok. Kwiat zostaje.|You stand up and take a step back. The flower stays.
 Мир не меняется. Но теперь вы трое знаете, где он растёт.|Świat się nie zmienia. Ale teraz we troje wiecie, gdzie rośnie.|The world doesn't change. But now the three of you know where it grows.
 Вы идёте домой, и каждый помнит дорогу.|Idziecie do domu i każde pamięta drogę.|You walk home, and each of you remembers the way.
@@ -213,10 +213,10 @@
 Два одеяла и подушка.|Dwa koce i poduszka.|Two blankets and a pillow.
 Ящик с шестью кружками.|Skrzynka z sześcioma kubkami.|A box with six mugs.
 Складной стул. Садились по очереди.|Składane krzesło. Siadali na nim po kolei.|A folding chair. They took turns on it.
-Гармонь. Без неё Томаш никуда не ходил.|Harmonia. Tomasz nigdzie się bez niej nie ruszał.|A squeezebox. Tomasz never went anywhere without it.
-Мирк просит взять его с собой. Я клянусь королеве, что верну его домой.|Mirk prosi, żeby go zabrać. Przysięgam królowej, że sprowadzę go do domu.|Mirk asks to come with us. I swear to the queen to bring him home.
+Гармонь. Без неё Аспид никуда не ходил.|Harmonia. Aspid nigdzie się bez niej nie ruszał.|A squeezebox. Slate never went anywhere without it.
+Рдян просит взять его с собой. Я клянусь королеве, что верну его домой.|Rumian prosi, żeby go zabrać. Przysięgam królowej, że sprowadzę go do domu.|Rudd asks to come with us. I swear to the queen to bring him home.
 Войско выходит в метель. Флаги идут впереди.|Wojsko wychodzi w zamieć. Chorągwie idą przodem.|The army heads into the blizzard. The banners go first.
-Мирк устал. Я несу его на плечах.|Mirk się zmęczył. Niosę go na barkach.|Mirk is tired. I carry him on my shoulders.
+Рдян устал. Я несу его на плечах.|Rumian się zmęczył. Niosę go na barkach.|Rudd is tired. I carry him on my shoulders.
 Впереди крик. Я ставлю его на снег и говорю: «Постой здесь».|Przed nami krzyk. Stawiam go na śniegu i mówię: „Postój tu”.|Shouting ahead. I set him down on the snow and say, “Wait here.”
 Он ждёт меня и лепит снежного рыцаря.|Czeka na mnie i lepi śnieżnego rycerza.|He waits for me and builds a snow knight.
 Он идёт меня искать и стучит, чтобы я нашёл дорогу.|Idzie mnie szukać i bębni, żebym znalazł drogę.|He goes to look for me, drumming so I can find the way.
@@ -262,12 +262,12 @@
 На знамени был цветок. Мы шли под цветком и забыли об этом.|Na sztandarze był kwiat. Szliśmy pod kwiatem i o tym zapomnieliśmy.|There was a flower on the banner. We marched under a flower and forgot it.
 Луч с вышки проходит сквозь метель. Кто-то стерёг для меня дорогу.|Promień z wieżyczki przebija zamieć. Ktoś pilnował dla mnie drogi.|The beam from the watchtower cuts through the blizzard. Someone was keeping the way for me.
 Два отряда одной королевы встретились в метели и не узнали друг друга.|Dwa oddziały jednej królowej spotkały się w zamieci i się nie poznały.|Two companies of the same queen met in the blizzard and didn't know each other.
-Мирк слепил снежного рыцаря, чтобы ждать не одному.|Mirk ulepił śnieżnego rycerza, żeby nie czekać samemu.|Mirk built a snow knight so he wouldn't have to wait alone.
-Мирк стучал, чтобы я нашёл дорогу. Ветер носил стук по кругу.|Mirk bębnił, żebym znalazł drogę. Wiatr nosił dźwięk w kółko.|Mirk drummed so I could find the way. The wind carried the sound in circles.
+Рдян слепил снежного рыцаря, чтобы ждать не одному.|Rumian ulepił śnieżnego rycerza, żeby nie czekać samemu.|Rudd built a snow knight so he wouldn't have to wait alone.
+Рдян стучал, чтобы я нашёл дорогу. Ветер носил стук по кругу.|Rumian bębnił, żebym znalazł drogę. Wiatr nosił dźwięk w kółko.|Rudd drummed so I could find the way. The wind carried the sound in circles.
 Я помню тот день целиком, от клятвы до тишины.|Pamiętam cały tamten dzień, od przysięgi do ciszy.|I remember that whole day, from the oath to the silence.
-Бруно, Томаш, Велимир, Касьян, Петер. Их имена прочитали вслух.|Bruno, Tomasz, Welimir, Kasjan, Peter. Ich imiona przeczytano na głos.|Bruno, Tomasz, Velimir, Kasyan, Peter. Their names were read aloud.
+Сандал, Аспид, Кермес, Индиг, Крапп. Их имена прочитали вслух.|Sandał, Aspid, Kermes, Indyg, Krap. Ich imiona przeczytano na głos.|Sanders, Slate, Kermes, Indigo, Garance. Their names were read aloud.
 Знаменщик собрал сани. Стеречь поле больше не нужно.|Chorąży zapakował sanie. Nie trzeba już pilnować pola.|The Standard-bearer has packed his sled. The field needs no guard any more.
-Я шёл и не оборачивался. Ильва дошла.|Szedłem i się nie odwracałem. Ilwa dotarła.|I walked and didn't look back. Ilva made it.
-Мирк сказал, что его больше не нужно нести.|Mirk powiedział, że nie trzeba go już nieść.|Mirk said he doesn't need to be carried any more.
+Я шёл и не оборачивался. Марена дошла.|Szedłem i się nie odwracałem. Marzanna dotarła.|I walked and didn't look back. Marena made it.
+Рдян сказал, что его больше не нужно нести.|Rumian powiedział, że nie trzeba go już nieść.|Rudd said he doesn't need to be carried any more.
 Я решил, что будет с красным цветком.|Zdecydowałem, co stanie się z czerwonym kwiatem.|I decided what would become of the red flower.
 Оставить как есть|Zostawić tak, jak jest|Leave it as it is
