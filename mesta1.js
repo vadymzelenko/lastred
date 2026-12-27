@@ -51,4 +51,4 @@ window.PLACES={
    if(window.NORTH()&&me.y<34&&Math.abs(me.x-330)<34)return T.north;
    if(fogAt(me.x,me.y)>.985)return()=>T.fog()}}
 };
-const fogAt=(x,y)=>{const n=7*Math.sin(x*.05)+6*Math.sin(y*.06+x*.02);let d=Math.min(x,660-x,y+8,580-y)+n;if(window.NORTH()&&y<120)d=Math.max(d,70*ss(46,18,Math.abs(x-330)));return 1-ss(12,72,d)};
+const fogAt=(x,y)=>{const n=7*Math.sin(x*.05)+6*Math.sin(y*.06+x*.02);let d=Math.min(x,660-x,y+8,580-y)+n;if(window.NORTH()&&y<120)d=Math.max(d,70*ss(46,18,Math.abs(x-330)));if(window.EAST?.()&&x>520)d=Math.max(d,70*ss(58,14,Math.abs(y-289))*ss(520,570,x)*ss(664,630,x));return 1-ss(12,72,d)};

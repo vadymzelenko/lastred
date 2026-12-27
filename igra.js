@@ -7,7 +7,7 @@ const PL={},ditherDot=(x,y,v)=>v>B4[(y&3)*4+(x&3)];
 /* ---------- сохранение ---------- */
 const CH=window.CHAPTER,KEY='krasny-1',KN=window.UZLY[CH],KALL=Object.assign({},...Object.values(window.UZLY)),MUS=window.MUSIC1;Object.assign(PL,window.PLACES);let F={},K=[],place='hut',me={x:44,y:130,d:0,t:0,mv:0},pet={x:0,y:0,d:0,t:0};
 const pack=()=>({v:3,ch:CH,F,K,place,x:Math.round(me.x),y:Math.round(me.y),ts:Date.now()});
-function clean(s){if(!s||typeof s!='object'||typeof s.F!='object'||!s.F||!Array.isArray(s.K))return null;const ch=[1,2,3].includes(s.ch)?s.ch:1,f={};for(const k in s.F)if(/^\w{1,20}$/.test(k)&&Number.isFinite(s.F[k]))f[k]=s.F[k];const o={v:3,ch,F:f,K:[...new Set(s.K)].filter(k=>k in KALL),place:String(s.place).slice(0,12),x:+s.x||0,y:+s.y||0,ts:+s.ts||0};
+function clean(s){if(!s||typeof s!='object'||typeof s.F!='object'||!s.F||!Array.isArray(s.K))return null;const ch=[1,2,3,4].includes(s.ch)?s.ch:1,f={};for(const k in s.F)if(/^\w{1,20}$/.test(k)&&Number.isFinite(s.F[k]))f[k]=s.F[k];const o={v:3,ch,F:f,K:[...new Set(s.K)].filter(k=>k in KALL),place:String(s.place).slice(0,12),x:+s.x||0,y:+s.y||0,ts:+s.ts||0};
  if(ch!=CH||s.place=='start')return o;if(!(s.place in PL))return null;f.step=cl(f.step|0,0,window.STEPS);const p=PL[s.place];if(!(s.v>=2)&&s.place=='hut'||!(o.x>0&&o.y>-20&&o.x<p.w+5&&o.y<p.h+5))[o.x,o.y]=p.in0;return o}
 const put=(k,o)=>{try{localStorage.setItem(k,JSON.stringify(o));return true}catch{return false}},take=k=>{try{return clean(JSON.parse(localStorage.getItem(k)))}catch{return null}};
 const save=()=>put(KEY,pack()),load=()=>take(KEY);
@@ -44,7 +44,7 @@ const spr=(g,n,x,y)=>{const s=IMG[n];if(s)g.drawImage(s.c,Math.round(x)-s.ax,Mat
 let gnd={},fogC=null,fogS=-1;
 const inv=(g,n,x,y)=>{const s=IMG[n],c=canvas(s.w,s.h),q=c.getContext('2d');q.drawImage(s.c,0,0);const d=q.getImageData(0,0,s.w,s.h),D=d.data;for(let i=0;i<D.length;i+=4){const p=D[i]<100;D[i]=p?250:40;D[i+1]=p?250:38;D[i+2]=p?250:35}q.putImageData(d,0,0);g.drawImage(c,x-s.ax,y-s.ay)};
 function ground(k){if(!gnd[k]){const m=2*(PL[k].m||0),c=canvas(PL[k].w+m,PL[k].h+m);PL[k].ground(c.getContext('2d'));gnd[k]=c}return gnd[k]}
-function fogs(){const s=window.NORTH()?1:0;if(fogC&&fogS==s)return fogC;fogS=s;fogC=[0,1].map(q=>{const W=660,H=580,M=60,c=canvas(W+2*M,H+2*M),g=c.getContext('2d'),d=g.createImageData(W+2*M,H+2*M),D=d.data;for(let y=0;y<H+2*M;y++)for(let x=0;x<W+2*M;x++){const wx=x-M,wy=y-M,out=wx<0||wy<0||wx>=W||wy>=H,v=out?1:fogAt(wx,wy);if(v>0&&(h2(x*3+q*7,y*5+q)<v*1.02||ditherDot(x,y,v))){const j=(y*(W+2*M)+x)*4,p=h2(x+q*31,y*2+q*17)>.52;D[j]=p?250:40;D[j+1]=p?250:38;D[j+2]=p?250:35;D[j+3]=255}}g.putImageData(d,0,0);return c});return fogC}
+function fogs(){const s=(window.NORTH()?1:0)+(window.EAST?.()?2:0);if(fogC&&fogS==s)return fogC;fogS=s;fogC=[0,1].map(q=>{const W=660,H=580,M=60,c=canvas(W+2*M,H+2*M),g=c.getContext('2d'),d=g.createImageData(W+2*M,H+2*M),D=d.data;for(let y=0;y<H+2*M;y++)for(let x=0;x<W+2*M;x++){const wx=x-M,wy=y-M,out=wx<0||wy<0||wx>=W||wy>=H,v=out?1:fogAt(wx,wy);if(v>0&&(h2(x*3+q*7,y*5+q)<v*1.02||ditherDot(x,y,v))){const j=(y*(W+2*M)+x)*4,p=h2(x+q*31,y*2+q*17)>.52;D[j]=p?250:40;D[j+1]=p?250:38;D[j+2]=p?250:35;D[j+3]=255}}g.putImageData(d,0,0);return c});return fogC}
 /* ---------- мир ---------- */
 const wc=$('world'),wg=wc.getContext('2d');let vw=156,vh=200,px=2,clock=0,busy=true,near=null,camx=0,camy=0,DX=0,DY=0,padR=1;
 function size(){const d=devicePixelRatio||1,W=innerWidth,H=innerHeight,por=W<H*.8,deck=por?Math.round(cl(H*.235,150,190)):0,b=document.body;b.className=por?'P':'';b.style.setProperty('--deck',deck+'px');
@@ -65,7 +65,7 @@ function update(dt){
  if(busy||l<.22)dx=dy=l=0;else if(l>1){dx/=l;dy/=l;l=1}
  // плавный разгон, чтобы шаг не дёргался при смене направления
  const k=1-Math.exp(-dt*18);vx+=(dx-vx)*k;vy+=(dy-vy)*k;if(!l&&Math.hypot(vx,vy)<.05||busy)vx=vy=0;
- if(vx||vy){const v=64*dt,ox=me.x,oy=me.y;let a=vx*v,b=vy*v*.86,fx=!hits(ox+a,oy),fy=!hits(ox,oy+b);if(fx)me.x+=a;if(fy&&!hits(me.x,oy+b))me.y+=b;
+ if(vx||vy){const v=64*(P().spd||1)*dt,ox=me.x,oy=me.y;let a=vx*v,b=vy*v*.86,fx=!hits(ox+a,oy),fy=!hits(ox,oy+b);if(fx)me.x+=a;if(fy&&!hits(me.x,oy+b))me.y+=b;
   // мягко обходим углы
   if(!fx&&Math.abs(dx)>.7&&Math.abs(dy)<.35)for(const q of[-1,1])if(!hits(ox+Math.sign(dx)*2,oy+q*7)&&!hits(ox,oy+q*v)){me.y+=q*v*.8;break}
   if(!fy&&Math.abs(dy)>.7&&Math.abs(dx)<.35)for(const q of[-1,1])if(!hits(ox+q*7,oy+Math.sign(dy)*2)&&!hits(ox+q*v,oy)){me.x+=q*v*.8;break}
@@ -81,16 +81,16 @@ function update(dt){
 let aL=null;function btnAct(){const t=near&&!busy?tr(window.HIDEO?.()??near[4]):'';if(t===aL)return;aL=t;$('act').className=t?'':'off';$('act').textContent=t||tr('Действие')}
 function mover(g,n,X,Y){const s=IMG[n];if(!s)return;g.setTransform(px,0,0,px,X-s.ax*px,Y-s.ay*px);g.drawImage(s.c,0,0)}
 function render(){
- const p=P(),g=wg,W=wc.width,H=wc.height,M=p.m||0;g.setTransform(1,0,0,1,0,0);g.fillStyle=INK;g.fillRect(0,0,W,H);
+ const p=P(),g=wg,W=wc.width,H=wc.height,M=p.m||0;g.setTransform(1,0,0,1,0,0);g.fillStyle=p.bg||INK;g.fillRect(0,0,W,H);
  // камера считается в экранных пикселях от рыцаря: он стоит, мир едет ровно
  const mx=Math.round(me.x*px),my=Math.round(me.y*px),lim=(c,size,v,pad)=>{const a=-pad*px,b=(size+pad)*px-v;return b<a?Math.round((a+b)/2):Math.round(cl(c,a,b))};
  DX=lim(mx-Math.round(W/2),p.w,W,(p.pad||[0,0])[0]);DY=lim(my-Math.round(H/2)-10*px,p.h,H,(p.pad||[0,0])[1]);camx=DX/px;camy=DY/px;
  const world=()=>g.setTransform(px,0,0,px,-DX,-DY);world();g.drawImage(ground(place),-M,-M);p.under?.(g);
- const L=[];for(const[n,x,y,,f]of p.props)if(!f||f())L.push([y+(p.flat?.includes(n)||n=='hatch'||n=='bowl'?-30:n=='wings'?6:0),n=='wings'?'wings_'+Math.floor((T.wstop?.()?2:clock*(still?0:7))%8):n,x*px,y*px]);
- for(const[n,x,y]of npcs()){if(n=='dog'){if(!F.dog)L.push([y,'dogsit_'+(Math.sin(clock*5)>0?1:0),x*px,y*px]);continue}const a=me.x-x,b=me.y-y,c=Math.hypot(a,b)<46,d=!c?0:Math.abs(a)>Math.abs(b)*1.2?(a<0?2:3):b<-4?1:0;let X=x,Y=y;L.push([Y,n+'_'+d+'_0',X*px,(Y-(Math.sin(clock*2+x)>.55&&!still?1:0))*px])}
+ const L=[];for(const[n,x,y,,f]of p.props)if(!f||f())L.push([y+(p.flat?.includes(n)||n=='hatch'||n=='bowl'?-30:n=='wings'?6:0),n=='wings'?'wings_'+Math.floor((T.wstop?.()?2:clock*(still?0:7))%8):n=='ogon'?'ogon_'+(still?0:Math.floor(clock*7)%3):n,x*px,y*px]);
+ for(const[n,x,y,d0]of npcs()){if(n=='dog'){if(!F.dog)L.push([y,'dogsit_'+(Math.sin(clock*5)>0?1:0),x*px,y*px]);continue}const a=me.x-x,b=me.y-y,c=Math.hypot(a,b)<46,d=!c?d0||0:Math.abs(a)>Math.abs(b)*1.2?(a<0?2:3):b<-4?1:0;let X=x,Y=y;L.push([Y,n+'_'+d+'_0',X*px,(Y-(Math.sin(clock*2+x)>.55&&!still?1:0))*px])}
  if(F.dog&&p.pet)L.push([pet.y,pet.m?`dog_${pet.d}_${Math.floor(pet.t)%4}`:'dogsit_'+(Math.sin(clock*6)>0?1:0),Math.round(pet.x*px),Math.round(pet.y*px)]);
- L.push([me.y+.1,`knight_${me.d}_${me.mv?Math.floor(me.t)%4+1:0}`,mx,my]);L.sort((a,b)=>a[0]-b[0]);
- for(const[,n,x,y]of L){if(/^(knight|sych|marta|tim|hob|iva|lut|roman|monk)_/.test(n)){g.setTransform(px,0,0,px,x-DX,y-DY);g.fillStyle=INK;for(let i=-7;i<8;i++)for(let j=-1;j<3;j++)if((i+j)&1&&Math.hypot(i/7.5,(j-.5)/2.2)<1)g.fillRect(i+2,j,1,1)}mover(g,n,x-DX,y-DY)}
+ L.push([me.y+.1,`knight_${me.d}_${me.mv?Math.floor(me.t)%4+1:0}`,mx,my]);if(p.carry)L.push([me.y+.2,`mirkr_${me.d}_0`,mx,my-(me.mv&&Math.floor(me.t)%2?18:17)*px]);L.sort((a,b)=>a[0]-b[0]);
+ for(const[,n,x,y]of L){if(!p.nosh&&/^(knight|sych|marta|tim|hob|iva|lut|roman|monk|yan|drov)_/.test(n)){g.setTransform(px,0,0,px,x-DX,y-DY);g.fillStyle=INK;for(let i=-7;i<8;i++)for(let j=-1;j<3;j++)if((i+j)&1&&Math.hypot(i/7.5,(j-.5)/2.2)<1)g.fillRect(i+2,j,1,1)}mover(g,n,x-DX,y-DY)}
  world();
  p.fx?.(g);
  if(near&&!busy){const y=(near[2]||0)-(/tim|dog|bowl|stone|hatch|bucket|chest|table|letters|chute|grave|sack|bed|slab/.test(near[0])?26:38);mark(g,near[1],Math.round(y+Math.sin(clock*5)*1.5),Math.PI/2,4)}
@@ -100,7 +100,7 @@ function mark(g,x,y,a,z=5){for(const[c,r]of[[INK,z+2],[PAP,z]]){g.fillStyle=c;co
 function smoke(g,x0,y0,h,c=INK){g.fillStyle=c;for(let i=0;i<h;i++){const q=i/h,x=x0+Math.sin(i*.17-clock*1.2+x0)*(1+q*4)+q*q*12;for(let k=-3;k<4;k++)if(Math.abs(k)<=1+q*3&&h2((i-Math.floor(clock*8))*5+k*3,x0)>.52+q*.42)g.fillRect(Math.round(x+k),y0-i,1,1)}}
 function ash(g,c=INK){g.fillStyle=c;const R=P().m&&place=='hut';for(let i=0;i<34;i++){const x=((h2(i,5)*vw+clock*(4+h2(i,6)*7)-camx)%vw+vw)%vw+camx,y=((h2(i,7)*vh+clock*(6+h2(i,8)*7)-camy)%vh+vh)%vh+camy;if(R&&x>-6&&x<152&&y>6&&y<224)continue;g.fillRect(Math.round(x),Math.round(y),1,1)}}
 /* ---------- диалоги ---------- */
-const NAMES={monk:'Брат Молчан',krasil:'Красильщик',ilva:'Ильва',girl:'Девочка',roman:'Мельник',sych:'Дед Сыч',knight:'Рыцарь',marta:'Марта',tim:'Тим',hob:'Хоб',iva:'Ива',lut:'Лют'},PITCH={monk:100,krasil:130,ilva:300,girl:420,roman:105,sych:120,knight:95,marta:260,tim:380,hob:80,iva:220,lut:140};
+const NAMES={mirk:'Мирк',yan:'Ян',drov:'Лесоруб',monk:'Брат Молчан',krasil:'Красильщик',ilva:'Ильва',girl:'Девочка',roman:'Мельник',sych:'Дед Сыч',knight:'Рыцарь',marta:'Марта',tim:'Тим',hob:'Хоб',iva:'Ива',lut:'Лют'},PITCH={mirk:400,yan:150,drov:90,monk:100,krasil:130,ilva:300,girl:420,roman:105,sych:120,knight:95,marta:260,tim:380,hob:80,iva:220,lut:140};
 const KT=Object.keys(KN).length,KC=()=>K.filter(k=>k in KN).length;let PCS=['256px','256px'],pWho=null,pT=0,dl=null;
 function show(who,text,opts,pc){return new Promise(res=>{const d=$('dlg');d.hidden=false;d.style.zIndex=$('fade').className?2:'';d.className=who||pc?(pc?'cut':''):'note';if(pc&&pWho!=pc)pT=0;$('pc').style.width=$('pc').style.height=PCS[pc?1:0];pWho=pc||who||null;text=tr(text);$('who').textContent=window.HIDE?.(who)??tr(NAMES[who]||'');$('who').hidden=!$('who').textContent;$('opts').replaceChildren();const L=text.length;if(opts)opts=opts.map(o=>window.EAT?EAT(tr(o)):tr(o));dl={text,n:0,L,who,res,opts,done:false,t:performance.now()};if(still)fin()})}
 function fin(){if(!dl||dl.done)return;dl.done=true;$('txt').textContent=dl.text;const d=dl;$('opts').replaceChildren(...(d.opts||['Дальше']).map((t,i)=>{const b=document.createElement('button');b.textContent=tr(t);if(!d.opts)b.className='main';b.onclick=e=>{e.stopPropagation();if(dl!==d)return;dl=null;d.res(d.opts?i:0)};return b}))}

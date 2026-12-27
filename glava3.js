@@ -281,7 +281,7 @@ async talk(){
   if(F.c_stick) await cut('izba',['Ты достаёшь барабанную палочку и кладёшь на стол.','Сыч гасит свечу раньше, чем ты успеваешь спросить.']);
   F.step=8; save();
   $('fade').className='on'; hideD(); await wait(500); F.end=1; me.x=150; me.y=200; save(); chrome(false);
-  title(['Конец главы 3',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 4, «Белый лес». Она ещё пишется.')}`,[['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
+  title(['Конец главы 3',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 4, «Белый лес»')}.`,[['Глава 4. Белый лес',()=>nextChapter(4)],['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
   $('fade').className=''; await new Promise(()=>{});
 },
 goal(){
