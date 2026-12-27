@@ -199,7 +199,7 @@ async vybor(){
 },
 async konec(){
   $('fade').className='on'; hideD(); await wait(500); F.end=1; me.x=170; me.y=232; me.d=1; save(); mus={k:'',f:'',p:null}; music('end'); chrome(false);
-  title(['Конец главы 6',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше финальная катсцена. Она ещё пишется.')}`,[['Остаться на поле',()=>{$('card').hidden=true;chrome(true);music(PL[place].mus);amb(PL[place].wind);hud();busy=false}],['Вернуться к выбору',()=>{nazad6();me.x=170;me.y=192;me.d=1;$('card').hidden=true;chrome(true);mus={k:'',f:'',p:null};music('tishina');amb(0);hud();save();busy=false}],['Сохранения',()=>openMenu()]]);
+  title(['Конец главы 6',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше финал, пять минут. Лучше со звуком.')}`,[['Смотреть финал',()=>location.replace('final.html')],['Остаться на поле',()=>{$('card').hidden=true;chrome(true);music(PL[place].mus);amb(PL[place].wind);hud();busy=false}],['Вернуться к выбору',()=>{nazad6();me.x=170;me.y=192;me.d=1;$('card').hidden=true;chrome(true);mus={k:'',f:'',p:null};music('tishina');amb(0);hud();save();busy=false}],['Сохранения',()=>openMenu()]]);
   $('fade').className=''; await new Promise(()=>{});
 },
 async izTiho(){ if(F.step<13){ me.y-=10; return note('Сзади только метель. Всё, что нужно, уже здесь.'); } await go('kray',250,58,0); },

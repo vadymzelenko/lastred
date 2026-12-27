@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Последний красный</title>
-<meta name="claude:search" content="Игра «Последний красный»: пролог на шесть минут и три играбельные главы. Последний рыцарь ходит по селу, говорит с жителями, решает задания и ищет красный цветок в мире без цвета. Крупная пиксельная графика в двух цветах, 1-bit adventure, pixel art RPG, visual novel.">
+<meta name="claude:search" content="Игра «Последний красный»: пролог на шесть минут, шесть играбельных глав и цветной финал с тремя концовками. Последний рыцарь ходит по селу, говорит с жителями, решает задания и ищет красный цветок в мире без цвета. Крупная пиксельная графика в двух цветах, 1-bit adventure, pixel art RPG, visual novel.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="fonts.css">
 <style>
@@ -43,7 +43,7 @@ dialog h2{font-size:28px;line-height:1.05;margin:0 0 6px}dialog p{margin:0 0 12p
 </head>
 <body>
 <div id="stage"><canvas id="cv" width="128" height="128" role="img" aria-label="Кадр катсцены"></canvas><div id="title"><span data-t="Последний">Последний</span><span data-t="красный">красный</span></div></div>
-<div id="sub"><div id="go"><p data-t="Пролог, шесть минут. Лучше со звуком."></p><div id="gb"><button class="main ch" id="cont" data-t="Продолжить" hidden></button><button class="main" id="start" data-t="Смотреть"></button><div class="two"><button class="ch" id="skip" data-t="Глава 1"></button><button class="ch" id="skip2" data-t="Глава 2"></button><button class="ch" id="skip3" data-t="Глава 3"></button></div></div><div id="lg"></div></div><div id="fin" hidden><button class="main ch" data-t="Глава 1. Подзолье"></button></div><div id="line" aria-live="polite"></div></div>
+<div id="sub"><div id="go"><p data-t="Пролог, шесть минут. Лучше со звуком."></p><div id="gb"><button class="main ch" id="cont" data-t="Продолжить" hidden></button><button class="main" id="start" data-t="Смотреть"></button><div class="two"><button class="ch" id="skip" data-t="Глава 1"></button><button class="ch" id="skip2" data-t="Глава 2"></button><button class="ch" id="skip3" data-t="Глава 3"></button><button class="ch" id="skip4" data-t="Глава 4"></button><button class="ch" id="skip5" data-t="Глава 5"></button><button class="ch" id="skip6" data-t="Глава 6"></button></div></div><div id="lg"></div></div><div id="fin" hidden><button class="main ch" data-t="Глава 1. Подзолье"></button></div><div id="line" aria-live="polite"></div></div>
 <div id="bar"><button id="play" aria-label="Пауза или продолжить"><svg viewBox="0 0 22 22"><path d="M5 3h4v4h4v4h4v0h-4v4H9v4H5z"/></svg></button><div id="seek" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="360"></div><span id="clock">0:00</span><button id="mus" hidden>Музыка</button></div>
 <dialog id="dlg"><h2>Музыка</h2><p>Выбери свой файл (mp3, wav, ogg), и он сразу зазвучит в этом акте. Выбор хранится в этом браузере. Чтобы заменить трек для всех, положи файл в папку music под тем же именем.</p><div id="rows"></div><button id="close">Закрыть</button></dialog>
 <script src="lang.js"></script>
@@ -110,7 +110,7 @@ function paint(){const i=sceneAt(T),t=T-STORY[i].at;
  $('fill').style.width=T/DUR*100+'%';$('seek').setAttribute('aria-valuenow',Math.round(T));{const k=fmt(T);if(k!=ck)$('clock').innerHTML=(ck=k)+'<i style="font-style:normal"> / '+fmt(DUR)+'</i>'};return true}
 const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 function chapter(hash){playing=false;icon();mSnd?.stop(.3);mNow=-1;lNow.forEach((l,k)=>{l?.stop(.2);lNow[k]=null});shots.forEach(s=>s.stop());els.forEach(a=>a.pause());if(AC)setTimeout(()=>AC.suspend(),400);const f=document.createElement('iframe');f.src=hash||'glava1.html';f.title='Последний красный';f.allow='autoplay';f.onload=()=>{f.contentWindow?.focus()};document.body.append(f)}
-document.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{let n=1;try{n=JSON.parse(localStorage.getItem('krasny-1')).ch||1}catch{}chapter(b.id=='cont'?'glava'+n+'.html#c':b.id=='skip3'?'glava3.html':b.id=='skip2'?'glava2.html':'glava1.html')});
+document.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{let n=1;try{n=JSON.parse(localStorage.getItem('krasny-1')).ch||1}catch{}chapter(b.id=='cont'?'glava'+n+'.html#c':/skip\d/.test(b.id)?'glava'+b.id.slice(4)+'.html':'glava1.html')});
 try{if(localStorage.getItem('krasny-1')){$('cont').hidden=false;$('start').className='';size()}}catch{}
 addEventListener('lang',()=>$('lg').replaceChildren(...LANGS.map((l,i)=>{const b=document.createElement('button');b.textContent=['Русский','Polski','English'][i];b.lang=l;b.setAttribute('aria-pressed',l==LANG);b.onclick=()=>setLang(l);return b})));
 function icon(){$('play').firstElementChild.innerHTML=playing?'<path d="M4 3h5v16H4zM13 3h5v16h-5z"/>':'<path d="M5 2h4v3h4v3h4v6h-4v3H9v3H5z"/>'}
@@ -133,7 +133,7 @@ function hear(i){audio();hush();playing=true;const f=own.get(i);test={i,s:new Sn
 let was=false;$('mus').onclick=()=>{was=playing;playing=false;icon();mSnd?.stop(.2);mNow=-1;lNow.forEach((l,k)=>{l?.stop(.2);lNow[k]=null});rows();$('dlg').showModal()};
 $('close').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{hush();if(begun){sync(T,true);play(was);if(!was)setTimeout(()=>AC.suspend(),50)}};
 /* ---- размеры и цикл ---- */
-function size(){const d=devicePixelRatio||1,w=innerWidth,h=innerHeight,s=Math.min(w,Math.max(120,h-(begun?(h<560?130:h<760?176:190):h<560?188:($('cont').hidden?350:410)+(h>660?45:0))));cv.style.width=cv.style.height=Math.max(1,Math.floor(s*d/N))*N/d+'px'}
+function size(){const d=devicePixelRatio||1,w=innerWidth,h=innerHeight,s=Math.min(w,Math.max(120,h-(begun?(h<560?130:h<760?176:190):h<560?188:($('cont').hidden?404:464)+(h>660?45:0))));cv.style.width=cv.style.height=Math.max(1,Math.floor(s*d/N))*N/d+'px'}
 addEventListener('resize',size);size();icon();
 Promise.all(MUSIC.map(async(_,i)=>{const f=await db('get',i);if(f)own.set(i,f)}));
 let l=0,acc=0;function loop(n){requestAnimationFrame(loop);const dt=Math.min(.25,(n-l)/1000);l=n;if(document.hidden)return;

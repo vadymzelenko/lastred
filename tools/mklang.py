@@ -12,7 +12,7 @@ assert [int(l[0]) for l in L2]==list(range(len(R2))),'порядок 2'
 for l in L2:
     assert len(l)==3,l;o.append((R2[int(l[0])],l[1],l[2]))
 H={x[0] for x in o}
-for l in [*open('tr3.txt'),*open('tr4.txt'),*open('tr5.txt'),*open('tr6.txt'),*open('tr7.txt')]:
+for l in [*open('tr3.txt'),*open('tr4.txt'),*open('tr5.txt'),*open('tr6.txt'),*open('tr7.txt'),*open('tr8.txt')]:
     l=l.rstrip('\n').split('|')
     if l==['']:continue
     assert len(l)==3,l
