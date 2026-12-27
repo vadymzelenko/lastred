@@ -200,7 +200,7 @@ async font(){ return note('Сухой фонтан. На дне лежат мо�
 async stat(){ return note('Королева из камня. На подставке было имя, его срезали. Каменные глаза закрыты. Раньше, говорят, были открыты.'); },
 async toDvor(){
   if(F.step<4) return note('Двери дворца закрыты на засов. Засов уходит в стену, к часовой башне.');
-  if(F.step>=6) return note('Во дворце горит свет. Там сейчас никого не нужно тревожить.');
+  if(F.step>=6){ const a=await ask('','Через дворец теперь можно пройти к Снежному полю.',['Пройти к полю','Остаться в городе']); return a==0?(nextChapter(6),new Promise(()=>{})):0; }
   const r=await dungeon(Object.assign(FL5,{start:F.c_in?null:async()=>{F.c_in=1; await note('Во дворце темно и чисто. Кто-то каждый день вытирает здесь пыль.'); await note('За спиной слышны шаги. Они останавливаются, когда останавливаешься ты.');}}),4,F.c_lico?4:F.c_ten?8:11,0);
   if(r=='tron') return T.final();
   me.x=280; me.y=176; me.d=0; music('gorod');
@@ -287,7 +287,7 @@ async final(){
   F.step=6; place='ploshad'; me.x=280; me.y=182; me.d=0; $('fade').className='on'; ground(place);
   await note('Ты выходишь на площадь. Часы идут. Фонарщик зажигает первый фонарь.');
   hideD(); await wait(500); F.end=1; save(); mus={k:'',f:'',p:null}; music('end'); chrome(false);
-  title(['Конец главы 5',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше последняя глава, «Снежное поле». Она ещё пишется.')}`,[['Вернуться в город',()=>{$('card').hidden=true;chrome(true);music('gorod');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
+  title(['Конец главы 5',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше последняя глава, «Снежное поле»')}.`,[['Глава 6. Снежное поле',()=>nextChapter(6)],['Вернуться в город',()=>{$('card').hidden=true;chrome(true);music('gorod');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
   $('fade').className=''; await new Promise(()=>{});
 },
 goal(){

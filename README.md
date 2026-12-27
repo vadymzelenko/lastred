@@ -6,7 +6,7 @@
 ## Как запустить
 
 Скачай репозиторий и открой `index.html`: сначала пролог, потом глава 1. Установка и сборка не нужны.
-`glava1.html`, `glava2.html`, `glava3.html`, `glava4.html` и `glava5.html` открывают сразу свою главу.
+`glava1.html`, `glava2.html`, `glava3.html`, `glava4.html`, `glava5.html` и `glava6.html` открывают сразу свою главу.
 
 ## Что готово
 
@@ -16,7 +16,8 @@
 - [x] Глава 3 «Красильня»
 - [x] Глава 4 «Белый лес»
 - [x] Глава 5 «Столица»
-- [ ] Глава 6 «Снежное поле»
+- [x] Глава 6 «Снежное поле», три концовки
+- [ ] 6.1, финальная катсцена на 5 минут
 
 ## Что где лежит
 
@@ -24,12 +25,12 @@
 |---|---|
 | `index.html`, `story.js`, `art.js` | Пролог: плеер, текст, картинки |
 | `igra.js`, `igra.css`, `start.js` | Общий движок и вид всех глав |
-| `glava1.js`, `glava2.js`, `glava3.js`, `glava4.js`, `glava5.js` | Реплики, выборы и задания глав |
+| `glava1.js`, `glava2.js`, `glava3.js`, `glava4.js`, `glava5.js`, `glava6.js` | Реплики, выборы и задания глав |
 | `zadaniya.js` | Задания, которые можно закончить в следующей главе |
-| `mesta1.js`, `mesta2.js`, `mesta3.js`, `mesta4.js`, `mesta5.js` | Карты и места |
-| `zagadki.js`, `zagadki3.js`, `zagadki4.js`, `zagadki5.js` | Мини-игры и подсказки к ним |
+| `mesta1.js`, `mesta2.js`, `mesta3.js`, `mesta4.js`, `mesta5.js`, `mesta6.js` | Карты и места |
+| `zagadki.js`, `zagadki3.js`, `zagadki4.js`, `zagadki5.js`, `zagadki6.js` | Мини-игры и подсказки к ним |
 | `uzly.js` | Тексты узелков |
-| `art1.js`, `art2.js`, `art3.js`, `art4.js`, `art5.js` | Спрайты, портреты, катсцены |
+| `art1.js`, `art2.js`, `art3.js`, `art4.js`, `art5.js`, `art6.js` | Спрайты, портреты, катсцены |
 | `lang.js` | Переводы: строка на реплику, `[русский, польский, английский]` |
 | `music/`, `sounds/` | Музыка и звуки. Файл можно заменить своим с тем же именем |
 | `fonts/` | Alegreya и Ruslan Display, лицензия SIL OFL |

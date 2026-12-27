@@ -1,7 +1,7 @@
 Последний красный
 
 Открой index.html двойным щелчком: пролог, после него глава 1.
-Файлы glava1.html, glava2.html, glava3.html, glava4.html и glava5.html открывают сразу свою главу.
+Файлы glava1.html, glava2.html, glava3.html, glava4.html, glava5.html и glava6.html открывают сразу свою главу.
 
 МУЗЫКА
 Замени файлы в папке music своими с теми же именами:
@@ -20,13 +20,15 @@
   13-stolitsa.mp3  глава 5, столица (по кругу)
   14-dvorets.mp3   глава 5, дворец (по кругу)
   15-ilva.mp3      глава 5, память и разговор с Ильвой (по кругу)
-Имена, громкость и время: story.js (пролог), glava1.js, glava2.js, glava3.js, glava4.js, glava5.js (главы).
+  16-pole.mp3      глава 6, поле и метель (по кругу)
+  17-tishina.mp3   глава 6, тихое место (по кругу)
+Имена, громкость и время: story.js (пролог), glava1.js, glava2.js, glava3.js, glava4.js, glava5.js, glava6.js (главы).
 В прологе клавиша M открывает примерку своих треков.
 
 ТЕКСТ
-Реплики пролога в story.js, реплики и задания глав в glava1.js, glava2.js, glava3.js, glava4.js, glava5.js.
+Реплики пролога в story.js, реплики и задания глав в glava1.js, glava2.js, glava3.js, glava4.js, glava5.js, glava6.js.
 Задания, которые переходят из главы в главу, в zadaniya.js.
-Тексты узелков в uzly.js, загадки и подсказки к ним в zagadki.js, zagadki3.js, zagadki4.js и zagadki5.js.
+Тексты узелков в uzly.js, загадки и подсказки к ним в zagadki.js, zagadki3.js, zagadki4.js, zagadki5.js и zagadki6.js.
 
 ЯЗЫКИ
 Русский, польский и английский лежат в lang.js, по строке на реплику:
