@@ -22,12 +22,12 @@ baraban:{t:'Барабан',p:'Послушай ритм и повтори ег�
  init:()=>({r:0}),ok:s=>s.r>=0&&s.r<RT4.length,
  play(A){A.m='слушай';A.t0=A.t+.6;A.n=0},
  btn:A=>[['Послушать ещё раз',()=>{ZG.baraban.play(A);A.msg('Слушай.')}]],
- down(A){if(A.fin)return;const R=RT4[A.S.r];if(A.m=='слушай')return A.msg('Сначала дослушай.');A.hit=A.t;sfx('drum',.55);
+ down(A){if(A.fin)return;const RT=this.RT||RT4,R=RT[A.S.r];if(A.m=='слушай')return A.msg('Сначала дослушай.');A.hit=A.t;sfx('drum',.55);
   if(A.m=='ждём'){A.m='мы';A.t0=A.t;A.n=1;A.ok=[1];return}
-  const now=(A.t-A.t0)*1000,q=R.findIndex((b,i)=>!A.ok[i]&&Math.abs(b*BU-now)<BU*.49);if(q<0)return this.bad(A,'Лишний удар.');A.ok[q]=1;if(R.every((b,i)=>A.ok[i])){A.S.r++;if(A.S.r>=RT4.length){A.S.r=RT4.length-1;A.fin=1;A.msg('Лес отвечает.');A.win()}else{A.msg('Верно. Он стучит дальше.');A.m='пауза';A.t0=A.t+.9}}},
+  const now=(A.t-A.t0)*1000,q=R.findIndex((b,i)=>!A.ok[i]&&Math.abs(b*BU-now)<BU*.49);if(q<0)return this.bad(A,'Лишний удар.');A.ok[q]=1;if(R.every((b,i)=>A.ok[i])){A.S.r++;if(A.S.r>=RT.length){A.S.r=RT.length-1;A.fin=1;A.msg('Лес отвечает.');A.win()}else{A.msg('Верно. Он стучит дальше.');A.m='пауза';A.t0=A.t+.9}}},
  bad(A,t){sfx('step',.4);A.m='пауза';A.t0=A.t+1.1;A.msg(t+'')},
  key(A,c){if(c=='Space'||c=='Enter')this.down(A)},
- draw(A,g){const R=RT4[A.S.r];if(!A.m)this.play(A);const el=(A.t-A.t0)*1000;
+ draw(A,g){const RT=this.RT||RT4,R=RT[A.S.r];if(!A.m)this.play(A);const el=(A.t-A.t0)*1000;
   if(A.m=='пауза'&&el>0){this.play(A);A.msg('Слушай.')}
   if(A.m=='слушай'){while(A.n<R.length&&el>=R[A.n]*BU){sfx('drum',.5);A.him=A.t;A.n++}if(el>R.at(-1)*BU+500){A.m='ждём';A.msg('Теперь ты.')}}
   if(A.m=='мы'){const i=R.findIndex((b,i)=>!A.ok[i]);if(i>=0&&el>R[i]*BU+BU*.52)this.bad(A,'Пропущен удар.')}
@@ -37,7 +37,7 @@ baraban:{t:'Барабан',p:'Послушай ритм и повтори ег�
   // верёвка с точками
   const X=b=>14+b*(122/Math.max(6,R.at(-1)));for(let x=8;x<143;x++)px1(g,PAP,x,76+Math.round(Math.sin(x*.4)*.6),1,1);R.forEach((b,i)=>{const on=A.m=='мы'?A.ok[i]:A.m=='слушай'?i<A.n:0;disc(g,INK,X(b),76,6);disc(g,PAP,X(b),76,5);if(!on)disc(g,INK,X(b),76,3)});
   if((A.m=='мы'||A.m=='слушай')&&el>=0){const x=X(Math.min(el/BU,R.at(-1)+.4));px1(g,PAP,x-1,66,3,4);px1(g,PAP,x,64,1,2)}
-  for(let i=0;i<RT4.length;i++){frame(g,57+i*10,86,7,7);if(i<A.S.r||A.fin)px1(g,PAP,59+i*10,88,3,3)}
+  for(let i=0;i<RT.length;i++){frame(g,57+i*10,86,7,7);if(i<A.S.r||A.fin)px1(g,PAP,59+i*10,88,3,3)}
   // дупло: сюда стучим
   const q=A.hit!=null?A.t-A.hit:9,z=q<.12?2:0;for(let y=98;y<160;y++){const w=38+((y-98)/62)**2*16+Math.sin(y*.3)*1;px1(g,PAP,75-w,y,w*2,1)}for(let i=0;i<16;i++){const x=42+h2(i,3)*66,y=100+h2(i,4)*56;if(Math.hypot(x-75,(y-128)*.8)>25)px1(g,INK,x,y,5+h2(i,5)*7,2)}
   for(let y=-24;y<25;y++){const w=Math.sqrt(1-(y/24.5)**2)*(17+z);px1(g,INK,75-w,128+y,w*2,1)}if(q<.5)for(const k of[0,.1])if(q>k)ring(g,PAP,75,128,3+(q-k)*34);if(A.m=='ждём'&&(A.t*2|0)&1)ring(g,PAP,75,128,9)}},

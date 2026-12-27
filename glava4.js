@@ -192,7 +192,7 @@ async zveri(){
 async stena(){ me.x-=8; return note('Берёзы стоят так плотно, что между ними не пройти. Стук идёт из дупла большого дерева.'); },
 async lesBack(){ await go('village',632,288,2); },
 async dalshe(){
-  if(F.step>=8){ me.x-=10; return note('Дальше столица. Эта дорога подождёт до следующей главы.'); }
+  if(F.step>=8){ me.x-=10; return await ask('','Дальше столица.',['Идти в столицу','Ещё побыть здесь'])==0?(nextChapter(5),new Promise(()=>{})):0; }
   if(F.step==3){ F.c_k=0; gnd.krug=null; await go('krug',26,140,3); return F.c_ks?0:(F.c_ks=1,note('Со всех сторон одинаковые берёзы. Барабан стучит только с одной. От него по снегу идут круги.')); }
   if(F.step==4) return go('chasha',30,206,3);
   if(F.step==5) return go('reka',210,392,1);
@@ -310,7 +310,7 @@ async kray(){
     await show('',a?'Варежка качается на ветке. Издалека кажется, что кто-то машет.':'Левая рука, которую ты почти не чувствовал, чувствует шерсть.',null,'kray'); }
   mus={k:'',f:'',p:null}; music('end');
   F.step=8; $('fade').className='on'; hideD(); await wait(500); F.end=1; place='village'; me.x=620; me.y=288; me.d=2; save(); chrome(false);
-  title(['Конец главы 4',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 5, «Столица». Она ещё пишется.')}`,[['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
+  title(['Конец главы 4',''],()=>`${tr('Узелки')}: ${KC()}/${KT}. ${tr('Дальше глава 5, «Столица»')}.`,[['Глава 5. Столица',()=>nextChapter(5)],['Вернуться в село',()=>{$('card').hidden=true;chrome(true);music('village');amb(1);hud();busy=false}],['Сохранения',()=>openMenu()]]);
   $('fade').className=''; await new Promise(()=>{});
 },
 goal(){

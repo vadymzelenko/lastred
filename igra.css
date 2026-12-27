@@ -80,6 +80,6 @@ textarea{width:100%;font:16px/1.3 ui-monospace,Menlo,monospace;color:var(--p);ba
 /* загадки */
 #pz{position:fixed;inset:0;background:var(--i);display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;justify-items:center;align-items:center;padding:12px 6px calc(14px + var(--sb));gap:10px;text-align:center}
 #pz h2{font-size:26px}#pz p{margin:0;font-size:21px;line-height:1.2;min-height:3.6em;max-width:34ch;display:grid;place-items:center}
-#pz canvas{touch-action:none;cursor:pointer}#pzb{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:min(100% - 14px,520px)}#pzb button{flex:1;text-align:center;min-height:50px;padding:6px 3px;font-size:18px;line-height:1.05}
+#pzb:has(button:nth-child(4):not([hidden])) button{flex:1 1 40%}#pz canvas{touch-action:none;cursor:pointer}#pzb{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:min(100% - 14px,520px)}#pzb button{flex:1;text-align:center;min-height:50px;padding:6px 3px;font-size:18px;line-height:1.05}
 @media(min-aspect-ratio:4/5){#pz{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) minmax(250px,34vw);padding:12px 20px;column-gap:18px}#pz canvas{grid-area:1/1/4/2}#pz h2{grid-area:1/2}#pz p{grid-area:2/2}#pzb{grid-area:3/2;flex-direction:column}#pzb button{flex:none}}
 #ca[hidden]{display:block!important;visibility:hidden}
